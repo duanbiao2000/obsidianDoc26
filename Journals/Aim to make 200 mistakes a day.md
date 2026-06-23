@@ -1,14 +1,25 @@
 ---
-title:
-date:
+title: "Aim to make 200 mistakes a day: 语言学习中的积极犯错策略"
+date: 2026-06-19
 tags:
+  - 语言学习
+  - 学习策略
+  - 积极犯错
+  - 口语练习
+  - 克服焦虑
 aliases:
-cssclasses:
-status: in-progress
-rating:
-completed: false
-due:
-source:
+  - 200 Mistakes a Day
+  - Embrace Mistakes
+  - Active Language Practice
+status: completed
+rating: 5
+source: 语言学习方法 / 个人经验
+domain: 语言学习 / 个人成长
+core_concepts:
+  - 犯错目标设定 (Error-making Goal)
+  - 公开场合练习 (Public Practice)
+  - 克服语言焦虑 (Overcoming Language Anxiety)
+  - 反馈驱动学习 (Feedback-driven Learning)
 ---
 公开场合练习	Practice in public places	"he'll go to some public place and just see if he can find some foreigners and practice the language with them."
 

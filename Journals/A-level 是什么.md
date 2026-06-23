@@ -1,3 +1,27 @@
+---
+title: A-level 全景指南：定义、学科体系与自学资源
+date: 2026-06-19
+tags:
+  - important
+  - 教育
+  - 留学
+  - 知识体系
+aliases:
+  - Advanced Level
+  - 英国高考
+cssclasses: 
+status: completed
+rating: 5
+due: 
+source: 综合整理
+domain: 国际教育 / 学术成长
+core_concepts:
+  - 深度思维训练
+  - 早期专业化
+  - 考试局 (Exam Boards)
+  - 真题导向学习
+---
+
 ## A-level 是什么
 
 A-level（Advanced Level）是**英格兰、威尔士和北爱尔兰**的高中毕业资格考试体系，通常在16-18岁完成，是进入大学的主要门槛。可以理解为英国版的"高考科目"，但逻辑完全不同。
@@ -57,15 +81,15 @@ A-level 的重要性不只是"敲门砖"，它在三个层面塑造人：
 
 自学资源：Edexcel官方教材是最直接的选择；YouTube上的 _examsolutions.net_ 频道逐题讲解历年真题，覆盖率极高；_Physics & Maths Tutor_（physicsandmathstutor.com）提供海量分章节练习题和mark scheme。
 
-**物理（Physics）**内容涵盖力学、电磁学、波动、粒子物理、核物理。相比数学更依赖概念理解和公式应用的结合。
+**物理（Physics）** 内容涵盖力学、电磁学、波动、粒子物理、核物理。相比数学更依赖概念理解和公式应用的结合。
 
 自学资源：_Isaac Physics_（由剑桥大学支持）提供从A-level到大学物理的题库，难度梯度清晰；YouTube频道 _Doc Schuster_ 和 _Khan Academy_ 的AP Physics部分与A-level高度重合。
 
-**化学（Chemistry）**分有机化学、无机化学、物理化学三块，记忆量大但逻辑性强。医学、药学、化工方向必选。
+**化学（Chemistry）** 分有机化学、无机化学、物理化学三块，记忆量大但逻辑性强。医学、药学、化工方向必选。
 
 自学资源：_Chemrevise.org_ 是专为A-level化学复习设计的免费笔记网站，按考试局分类整理，质量极高；_Organic Chemistry Tutor_（YouTube）讲有机反应机理非常清楚。
 
-**生物（Biology）**内容庞杂，从细胞分子到生态系统，记忆负担最重的理科之一。医学、生物技术方向必选。
+**生物（Biology）** 内容庞杂，从细胞分子到生态系统，记忆负担最重的理科之一。医学、生物技术方向必选。
 
 自学资源：_Biology Corner_ 和 _Cognito_（YouTube）做了系统的A-level生物动画讲解；PMT（physicsandmathstutor.com）同样覆盖生物历年真题。
 
@@ -73,19 +97,19 @@ A-level 的重要性不只是"敲门砖"，它在三个层面塑造人：
 
 ## 人文社科方向
 
-**经济学（Economics）**是近年增长最快的热门科目，内容分微观经济学和宏观经济学两部分。思维训练价值极高，也是申请PPE（哲学、政治、经济）的必选。
+**经济学（Economics）** 是近年增长最快的热门科目，内容分微观经济学和宏观经济学两部分。思维训练价值极高，也是申请PPE（哲学、政治、经济）的必选。
 
 自学资源：_EconplusDal_（YouTube）是专门针对A-level经济的频道，讲解清晰且完全免费；_tutor2u_ 网站提供大量图解笔记，适合概念理解。
 
-**心理学（Psychology）**近十年选择人数暴增，内容涵盖社会心理学、认知、发展、生物心理学等。入门门槛低，但考试要求对研究方法有深入理解。
+**心理学（Psychology）** 近十年选择人数暴增，内容涵盖社会心理学、认知、发展、生物心理学等。入门门槛低，但考试要求对研究方法有深入理解。
 
 自学资源：_Psychboost_（YouTube）和 _Simply Psychology_ 网站的A-level专区内容详尽；Seneca Learning平台有免费的交互式心理学复习模块。
 
-**历史（History）**要求大量论文写作，培养论证和史料分析能力。顶尖大学人文专业非常看重这一科。内容因考试局差异较大，通常包括一个英国史模块和一个世界史模块。
+**历史（History）** 要求大量论文写作，培养论证和史料分析能力。顶尖大学人文专业非常看重这一科。内容因考试局差异较大，通常包括一个英国史模块和一个世界史模块。
 
 自学资源：_Revisely_ 和 _GCSE History_ 频道有针对性的论文结构指导；直接阅读对应历史时期的学术书籍是最有效的补充，比如研究纳粹德国就读 Richard Evans 的第三帝国三部曲。
 
-**英语文学（English Literature）**需要精读指定文本并写出有个人见解的分析性文章，是培养批判性写作能力的核心科目。
+**英语文学（English Literature）** 需要精读指定文本并写出有个人见解的分析性文章，是培养批判性写作能力的核心科目。
 
 自学资源：_Litcharts_ 和 _SparkNotes_ 是文本分析的基础参考；_Mr Bruff_（YouTube）专门讲A-level文学的考试技巧和文本解读。
 
@@ -106,3 +130,12 @@ _Khan Academy_ 的数学和科学内容与A-level高度重合，且完全免费�
 ---
 
 一个实用建议：如果是纯自学备考，优先级应该是**真题 > 教材 > 辅助视频**，而不是反过来。很多人花大量时间看视频但从不做真题，结果对考试格式和评分标准完全陌生——A-level 的 mark scheme 有非常特定的答题逻辑，只有大量练习真题才能内化。
+
+==⚠  Switch to EXCALIDRAW VIEW in the MORE OPTIONS menu of this document. ⚠== You can decompress Drawing data with the command palette: 'Decompress current Excalidraw file'. For more info check in plugin settings under 'Saving'
+
+
+## Drawing
+```json
+{"type":"excalidraw","version":2,"source":"https://github.com/zsviczian/obsidian-excalidraw-plugin/releases/tag2.23.7","elements":[],"appState":{"gridSize":null,"viewBackgroundColor":"#ffffff"}}
+```
+%%
