@@ -1,3 +1,25 @@
+---
+title: YouTube 认知提取：高阶提示词与追问逻辑
+date: 2026-06-19
+tags:
+  - Prompt-Engineering
+  - 学习系统
+  - Meta-Cognition
+  - 知识提取
+aliases:
+  - 追问逻辑
+  - YouTube提示词增强
+  - 认知内化框架
+status: completed
+rating: 5
+source: 提示词实验 / 认知科学
+domain: 提示词工程 / 终身学习
+core_concepts:
+  - 中央赌注 (Central Bet)
+  - 承重墙逻辑 (Load-bearing vs. Decorative)
+  - 双端校验 (Understanding depth check)
+  - 证伪思维 (Falsification)
+---
 **开场句（定锚）**
 
 - `What is this video's central bet — and what would falsify it?`

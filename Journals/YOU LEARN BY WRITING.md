@@ -1,3 +1,27 @@
+---
+title: "YOU LEARN BY WRITING: 写作驱动学习与思维重构"
+date: 2026-06-19
+tags:
+  - 写作方法
+  - 学习策略
+  - 认知科学
+  - 雅思备考
+aliases:
+  - 写作即学习
+  - Writing-to-Learn
+  - 思维重构
+status: completed
+rating: 5
+source: Youtube视频《You Have to Write Every Day》
+domain: 个人成长 / 学习效率
+core_concepts:
+  - 主动写作 (Active Writing)
+  - 思维精确性 (Lexical Precision)
+  - 元认知监控 (Metacognitive Monitoring)
+  - 生成性思维 (Generative Thinking)
+  - 认知冲突 (Cognitive Conflict)
+---
+
 ![](https://www.youtube.com/watch?v=D6nvyilkTF0)
 
 # Key Points & Verb Phrases
@@ -173,7 +197,7 @@ From the video: *You Have to Write Every Day. ChatGPT Won’t Save You.*
     - 把单向论证**改多维**（"它好" → "它好在X，但有Y代价"）
 3. **风格意识**
     
-    - 对比不同版本，培养**"品味"**
+    - 对比不同版本，培养 **"品味"**
     - 积累"好表达"的神经模式
 
 ---

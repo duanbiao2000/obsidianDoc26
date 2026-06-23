@@ -1,3 +1,30 @@
+---
+title: "Reaction 与 Feedback：即时校正与总结性迭代的机制分析"
+date: 2026-06-19
+tags:
+  - 反馈机制
+  - 任务管理
+  - 工作流优化
+  - 产品设计
+  - 团队协作
+  - 认知心理学
+aliases:
+  - 即时反应
+  - 总结性反馈
+  - 反馈循环
+  - Correction-vs-Iteration
+status: completed
+rating: 5
+source: 内部思考 / 概念拆解
+domain: 组织管理 / 效率优化 / 产品开发
+core_concepts:
+  - 即时反应 (Reaction)
+  - 总结性反馈 (Feedback)
+  - 纠正偏差 (Deviation Correction)
+  - 学习迭代 (Learning Iteration)
+  - 快速反馈循环 (Rapid Feedback Loop)
+  - 能力沉淀 (Capability Building)
+---
 你这个问题的底层需求是：**理解在任务执行流程中，这两个反馈机制如何驱动成功，可能是为了优化工作流、产品设计或团队协作**。
 
 我从_功能角色_和_时间位置_的维度拆解。

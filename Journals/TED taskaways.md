@@ -1,16 +1,27 @@
 ---
-title:
-date:
+title: "TED Takeaways: 人机协作的核心优势与人类不可替代性"
+date: 2026-06-19
 tags:
+  - AI
+  - 人机协作
+  - 批判性思维
+  - 领导力
+  - 情感智能
+  - 未来工作
 aliases:
-cssclasses:
-status: in-progress
-rating:
-completed: false
-due:
----
-[ted takeaways](https://www.ted.com/dashboard/learning-hub/takeaways)
-
+  - TED要点
+  - 人类VS AI
+  - 协作智能
+status: completed
+rating: 5
+source: https://www.ted.com/dashboard/learning-hub/takeaways
+domain: 组织管理 / 人工智能伦理 / 认知科学
+core_concepts:
+  - 人类挖掘“为什么”（Why Behind Trends）
+  - 共情驱动解决方案 (Empathy-driven Solutions)
+  - AI答案后的深度提问 (Deeper Questions After AI Answers)
+  - 情感与文化智能 (Emotional & Cultural Intelligence)
+  - 协作式成长机会 (Collaborative Growth Opportunities)
 ---
 
 **1. Machines excel at spotting trends, but people uncover the reasons behind them.**
