@@ -30,9 +30,7 @@ tags:
   - [[raw/02_Areas/transcript/IELTS_Speaking_Learning_Guide|Speaking Learning Guide]]
 - 🧠 Anki / 卡片化学习
   - [[raw/01_Projects/Anki-Cards/IELTS-Super-Cards-The-Harvard-Edition|IELTS Super Cards]]
-  - [[raw/01_Projects/Anki-Cards/IELTS-Super-Cards-The-Harvard-Edition|IELTS Super Cards]]
   - [[raw/01_Projects/Anki-Cards/从LLM历史中提取高价值内容0530_雅思口语超级卡|雅思口语超级卡]]
-  - [[先Grill设计再细化需求]]
 - 💻 开发 / Codex
   - [[raw/01_Projects/Software-Dev/MOC-Software-Dev|Software Dev]]
   - [[raw/01_Projects/Codex/obsidianDoc26整体目录结构|Codex 结构]]
