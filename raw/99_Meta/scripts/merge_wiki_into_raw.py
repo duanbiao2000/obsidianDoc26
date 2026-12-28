@@ -92,8 +92,10 @@ def plan_moves():
             if p.is_file():
                 add(p, ROOT / dest / p.relative_to(d))
 
-    # meta root files
+    # meta root files (MOC-PKM is handled by the stub-replacement rule above)
     for p in sorted((WIKI / "meta").glob("*.md")):
+        if p.name == "MOC-PKM.md":
+            continue
         add(p, ROOT / "raw/99_Meta" / p.name)
 
     # special: newer SOP wins; old draft archived
@@ -206,17 +208,21 @@ def main():
         print("\nDRY RUN. Re-run with --apply to execute.")
         return 0
 
-    # remove wiki if empty
-    leftovers = [p for p in WIKI.rglob("*") if p.is_file()]
-    print(f"\nfiles left in wiki/: {len(leftovers)}")
-    for p in leftovers[:20]:
-        print("  ", rel(p))
-    if not leftovers:
-        ok, msg = git("rmdir", "wiki") if (WIKI / ".").exists() else (True, "")
-        # git doesn't have rmdir; use rmdir via subprocess
-        if WIKI.exists() and not any(WIKI.rglob("*")):
-            WIKI.rmdir()
-            print("removed empty wiki/")
+    # remove wiki/ and any now-empty subdirectories
+    if WIKI.exists():
+        dirs = sorted([p for p in WIKI.rglob("*") if p.is_dir()], key=lambda p: len(p.parts), reverse=True)
+        for d in dirs:
+            try:
+                if not any(d.iterdir()):
+                    d.rmdir()
+            except OSError:
+                pass
+        try:
+            if not any(WIKI.iterdir()):
+                WIKI.rmdir()
+                print("removed empty wiki/")
+        except OSError:
+            pass
     return 0
 
 
