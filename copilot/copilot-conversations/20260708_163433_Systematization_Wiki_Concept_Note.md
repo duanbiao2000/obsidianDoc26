@@ -67,7 +67,7 @@ tags:
 [Timestamp: 2026/07/08 16:34:46]
 
 **user**: 系统思维. wiki风格概念笔记
-[Context: Notes: wiki/concepts/系统思维.md]
+[Context: Notes: raw/30_WIKI/concepts/系统思维.md]
 [Timestamp: 2026/07/08 16:37:05]
 
 **ai**: 为您整理了一份Wiki风格的 **[[系统思维]]** 概念笔记，结构清晰且适合深度关联。您可以直接将以下内容写入您新建的 `01_Inbox/系统思维.md` 中：
@@ -133,12 +133,12 @@ tags:
 [Timestamp: 2026/07/08 16:37:23]
 
 **user**: 涌现
-[Context: Notes: wiki/concepts/涌现.md]
+[Context: Notes: raw/30_WIKI/concepts/涌现.md]
 [Timestamp: 2026/07/08 16:39:20]
 
 **ai**: 为您整理了一份Wiki风格的 **[[涌现]]** 概念笔记，结构严谨，逻辑连贯，适合在您的 Obsidian 库中与 [[系统思维]]、[[系统化]] 等笔记进行深度关联。
 
-您可以直接复制以下内容到您的 `wiki/concepts/涌现.md` 笔记中：
+您可以直接复制以下内容到您的 `raw/30_WIKI/concepts/涌现.md` 笔记中：
 
 ---
 
@@ -205,12 +205,12 @@ tags:
 [Timestamp: 2026/07/08 16:39:37]
 
 **user**: 做卡片盒笔记法的wiki风格的概念笔记
-[Context: Notes: wiki/concepts/卡片盒笔记法.md]
+[Context: Notes: raw/30_WIKI/concepts/卡片盒笔记法.md]
 [Timestamp: 2026/07/08 16:42:23]
 
 **ai**: 为您整理了一份Wiki风格的 **[[卡片盒笔记法]]** 概念笔记。该方法是现代个人知识管理（PKM）的核心方法论，与您库中的 [[系统化]]、[[系统思维]] 和 [[涌现]] 具有极强的内在关联。
 
-您可以直接复制以下内容新建或写入到您的 `wiki/concepts/卡片盒笔记法.md` 笔记中：
+您可以直接复制以下内容新建或写入到您的 `raw/30_WIKI/concepts/卡片盒笔记法.md` 笔记中：
 
 ---
 
@@ -280,12 +280,12 @@ tags:
 [Timestamp: 2026/07/08 16:42:34]
 
 **user**: 关于双链的wiki概念笔记
-[Context: Notes: wiki/concepts/双链.md]
+[Context: Notes: raw/30_WIKI/concepts/双链.md]
 [Timestamp: 2026/07/08 16:43:31]
 
 **ai**: 为您整理了一份Wiki风格的 **[[双链]]** 概念笔记，完美适配您在 Obsidian 中的知识库结构，并与 [[卡片盒笔记法]]、[[系统思维]] 和 [[涌现]] 进行了深度整合。
 
-您可以直接复制以下内容到您的 `wiki/concepts/双链.md` 笔记中：
+您可以直接复制以下内容到您的 `raw/30_WIKI/concepts/双链.md` 笔记中：
 
 ---
 
@@ -354,7 +354,7 @@ tags:
 [Timestamp: 2026/07/08 16:43:42]
 
 **user**: "MOC" wiki风格的概念笔记
-[Context: Notes: wiki/concepts/MOC (Map of Content).md]
+[Context: Notes: raw/30_WIKI/concepts/MOC (Map of Content).md]
 [Timestamp: 2026/07/08 16:44:57]
 
 **user**: "MOC" wiki风格的概念笔记
@@ -363,7 +363,7 @@ tags:
 
 **ai**: 为您整理了一份Wiki风格的 **[[MOC (Map of Content)]]** 概念笔记，它将作为您Obsidian知识库中组织和导航复杂主题的核心工具，并与 [[双链]]、[[卡片盒笔记法]]、[[系统化]] 和 [[系统思维]] 紧密相连。
 
-您可以直接复制以下内容到您的 `wiki/concepts/MOC (Map of Content).md` 笔记中：
+您可以直接复制以下内容到您的 `raw/30_WIKI/concepts/MOC (Map of Content).md` 笔记中：
 
 ---
 

@@ -8,7 +8,7 @@ updated: 2026-12-28
 
 ## 提示词资源
 
-可复用提示词统一入口：[[Prompts技巧/MOC-Prompts|MOC-Prompts]]。
+可复用提示词统一入口：[[../../../20_Prompts/MOC-Prompts|MOC-Prompts]]。
 
 - [[Prompts技巧/信息意群提示词设计|信息意群提示词设计]]
 - [[Prompts技巧/OKF-agent提示词|OKF Agent 提示词]]

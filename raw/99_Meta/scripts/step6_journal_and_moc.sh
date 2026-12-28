@@ -360,21 +360,13 @@ echo "  ✅ HOME.md"
 # ───────────────────────────────────
 
 write_multi_moc "$ROOT/01_Projects/IELTS-Prep/MOC-IELTS.md" \
-
   "🎯 IELTS 备考 MOC" "moc, ielts" \
-
   "🗣️ Speaking|01_Projects/IELTS-Prep/Speaking" \
-
   "✍️ Writing|01_Projects/IELTS-Prep/Writing" \
-
   "👂 Listening|01_Projects/IELTS-Prep/Listening" \
-
   "📖 Reading|01_Projects/IELTS-Prep/Reading" \
-
   "📝 Vocabulary|01_Projects/IELTS-Prep/Vocabulary" \
-
   "📐 Grammar|01_Projects/IELTS-Prep/Grammar" \
-
   "🎯 General|01_Projects/IELTS-Prep/General"
 
 
@@ -400,9 +392,7 @@ printf '%s\n' '- [[30_WIKI/QuickRef/IELTS-Writing-速查]]'
 # ───────────────────────────────────
 
 write_simple_moc "$ROOT/02_Areas/Coding/MOC-Coding.md" \
-
   "⚙️ 编程与技术 MOC" "moc, coding" "02_Areas/Coding" \
-
   "## 相关
 
 - [[01_Projects/Software-Dev/MOC-Software-Dev]]
@@ -412,9 +402,7 @@ write_simple_moc "$ROOT/02_Areas/Coding/MOC-Coding.md" \
 
 
 write_simple_moc "$ROOT/02_Areas/Philosophy/MOC-Philosophy.md" \
-
   "🧘 哲学与心性 MOC" "moc, philosophy" "02_Areas/Philosophy" \
-
   "## 道德经专题
 
 - [[01_Projects/道德经/MOC-道德经]]"
@@ -422,39 +410,32 @@ write_simple_moc "$ROOT/02_Areas/Philosophy/MOC-Philosophy.md" \
 
 
 write_simple_moc "$ROOT/02_Areas/PKM/MOC-PKM.md" \
-
   "📝 知识管理 MOC" "moc, pkm" "02_Areas/PKM"
 
 
 
 write_simple_moc "$ROOT/02_Areas/Career/MOC-Career.md" \
-
   "💼 职业发展 MOC" "moc, career" "02_Areas/Career"
 
 
 
 write_simple_moc "$ROOT/03_Resources/Research/People/MOC-People.md" \
-
   "👤 人物笔记 MOC" "moc, people" "03_Resources/Research/People"
 
 
 
 write_simple_moc "$ROOT/03_Resources/Research/books/MOC-Books.md" \
-
   "📖 书籍笔记 MOC" "moc, books" "03_Resources/Research/books"
 
 
 
 write_simple_moc "$ROOT/03_Resources/Tools/MOC-Tools.md" \
-
   "🔧 工具箱 MOC" "moc, tools" "03_Resources/Tools"
 
 
 
 write_simple_moc "$ROOT/01_Projects/Anki-Cards/MOC-Anki.md" \
-
   "🃏 Anki 卡片 MOC" "moc, anki" "01_Projects/Anki-Cards" \
-
   "## 相关提示词
 
 - [[20_Prompts/copilot/custom/FSRS增强版Anki抽认卡生成器]]
@@ -466,15 +447,12 @@ write_simple_moc "$ROOT/01_Projects/Anki-Cards/MOC-Anki.md" \
 
 
 write_simple_moc "$ROOT/01_Projects/道德经/MOC-道德经.md" \
-
   "☯ 道德经专题 MOC" "moc, 道德经, philosophy" "01_Projects/道德经"
 
 
 
 write_simple_moc "$ROOT/01_Projects/Software-Dev/MOC-Software-Dev.md" \
-
   "💻 软件开发项目 MOC" "moc, software-dev" "01_Projects/Software-Dev" \
-
   "## 相关
 
 - [[02_Areas/Coding/MOC-Coding|→ 编程与技术 MOC]]"
@@ -488,17 +466,11 @@ write_simple_moc "$ROOT/01_Projects/Software-Dev/MOC-Software-Dev.md" \
 # ───────────────────────────────────
 
 write_multi_moc "$ROOT/02_Areas/English/MOC-English.md" \
-
   "🗣️ 英语提升 MOC" "moc, english" \
-
   "Expression / 表达|02_Areas/English/Expression" \
-
   "Pronunciation / 发音|02_Areas/English/Pronunciation" \
-
   "Style & Register / 风格与语域|02_Areas/English/Style-Register" \
-
   "TED 提取|02_Areas/English/TED-Extraction" \
-
   "Transcript|02_Areas/transcript"
 
 
@@ -520,9 +492,7 @@ printf '%s\n' '- [[30_WIKI/QuickRef/English-Expression-速查]]'
 # ───────────────────────────────────
 
 write_simple_moc "$ROOT/03_Resources/Research/Travel/MOC-Travel.md" \
-
   "✈️ 旅行内容 MOC" "moc, travel" "03_Resources/Research/Travel" \
-
   "## 模板
 
 - [[10_Templates/环球旅行口播稿模板]]"
