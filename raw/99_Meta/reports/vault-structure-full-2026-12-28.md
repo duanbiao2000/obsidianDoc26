@@ -416,7 +416,7 @@
 │       │   ├── openartifacts-publish.sh
 │       │   └── SKILL.md
 │       └── _Index_of_skills.md
-├── ielts-75/  [116 files]
+├── ielts-75/  [历史快照；已迁移至 raw/01_Projects/IELTS-Prep/IELTS-7.5/，116 files]
 │   ├── learning-records/  [3 files]
 │   │   ├── 0001-initial-state.md
 │   │   ├── 0002-course-full-generated.md
@@ -1629,7 +1629,7 @@
 │       │   ├── openartifacts-publish.sh
 │       │   └── SKILL.md
 │       └── _Index_of_skills.md
-├── ielts-75/  [116 files]
+├── ielts-75/  [历史快照；已迁移至 raw/01_Projects/IELTS-Prep/IELTS-7.5/，116 files]
 │   ├── learning-records/  [3 files]
 │   │   ├── 0001-initial-state.md
 │   │   ├── 0002-course-full-generated.md
