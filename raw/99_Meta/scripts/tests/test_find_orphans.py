@@ -30,6 +30,20 @@ class FindOrphansTests(unittest.TestCase):
                 ["Unlinked"],
             )
 
+    def test_wiki_note_with_outgoing_link_is_not_an_orphan(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            vault_root = Path(temp_dir) / "vault"
+            wiki_root = vault_root / "raw" / "30_WIKI"
+            wiki_root.mkdir(parents=True)
+            (wiki_root / "Source.md").write_text("[[Target]]", encoding="utf-8")
+            (wiki_root / "Target.md").write_text("Target", encoding="utf-8")
+            (wiki_root / "Unlinked.md").write_text("Unlinked", encoding="utf-8")
+
+            self.assertEqual(
+                find_orphans_module.find_orphans(wiki_root, vault_root),
+                ["Unlinked"],
+            )
+
     def test_missing_wiki_root_fails_explicitly(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             missing_root = Path(temp_dir) / "missing"

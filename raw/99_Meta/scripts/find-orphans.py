@@ -49,6 +49,17 @@ def find_orphans(wiki_root: Path = WIKI_ROOT, vault_root: Path = VAULT_ROOT):
 
     for md_file in markdown_sources(vault_root):
         content = md_file.read_text(encoding="utf-8", errors="replace")
+        try:
+            source_key = (
+                md_file.relative_to(wiki_root)
+                .with_suffix("")
+                .as_posix()
+                .casefold()
+            )
+        except ValueError:
+            source_key = None
+        source_note = notes_by_path.get(source_key) if source_key else None
+
         for raw_target in re.findall(r"\[\[([^\]]+)\]\]", content):
             target = raw_target.split("|", 1)[0].split("#", 1)[0].strip().replace("\\", "/")
             if not target:
@@ -70,6 +81,8 @@ def find_orphans(wiki_root: Path = WIKI_ROOT, vault_root: Path = VAULT_ROOT):
                     match = notes_by_path.get(key)
                     if match is not None:
                         linked_notes.add(match)
+                        if source_note is not None:
+                            linked_notes.add(source_note)
                         break
                 else:
                     continue
@@ -77,6 +90,8 @@ def find_orphans(wiki_root: Path = WIKI_ROOT, vault_root: Path = VAULT_ROOT):
             else:
                 matches = notes_by_stem.get(target_path.stem.casefold(), [])
                 linked_notes.update(matches)
+                if matches and source_note is not None:
+                    linked_notes.add(source_note)
 
     orphans = set(all_notes) - linked_notes
 
