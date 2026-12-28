@@ -1,5 +1,9 @@
 # Full Batch Conversion Plan (Karpathy Wiki)
 
+> [!warning] 历史计划
+> 本计划按旧的独立 `wiki/` 工作流编写，待办批次和命令不代表当前工作状态。
+> 仅供查阅；当前转换规则见 `raw/99_Meta/skills/wiki-conversion.skill.md`。
+
 **Date**: 2026-06-29  
 **Goal**: Systematic conversion of all high-value notes into the LLM Wiki using incremental manual batches.
 

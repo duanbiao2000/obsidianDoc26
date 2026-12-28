@@ -1,5 +1,6 @@
 
 #!/usr/bin/env zsh
+# LEGACY: historical WSL workflow with obsolete paths. Use weekly_maintenance.ps1 instead.
 
 ROOT="/mnt/d/MyDocs/obsidianDoc26"
 

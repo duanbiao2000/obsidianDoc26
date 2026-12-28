@@ -1,5 +1,10 @@
 # Wiki Architecture
 
+> [!warning] 历史设计
+> 本文描述 2026-07 的独立 `wiki/` 目录方案，已被当前 PARA 结构取代。
+> 当前目录与转换规则请看 [[目录结构说明]]、[[Onboarding]] 和 `skills/wiki-conversion.skill.md`；
+> 不要按下方旧目录树创建文件。
+
 **Version**: 1.0  
 **Date**: 2026-07-01  
 **Purpose**: 说明整个 Wiki 的设计理念、目录职责和知识组织结构。

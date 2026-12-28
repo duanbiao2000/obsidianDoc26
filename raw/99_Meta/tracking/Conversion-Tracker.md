@@ -1,13 +1,13 @@
 # Conversion Tracker
 
-**Purpose**: Track which raw notes have been processed into the wiki.  
-**Rule**: Never re-process a file marked as `done`.
+**Purpose**: Track which source notes have already been converted into useful derived notes.
+**Rule**: Do not repeat work marked `done` unless the source or intended output has materially changed.
 
 **Status Legend**:
 
 - `pending` — Not yet processed
 - `in-progress` — Currently being converted
-- `done` — Successfully converted to wiki
+- `done` — Successfully converted to a current Vault destination
 - `skipped` — Intentionally left in raw only
 
 ---
@@ -17,17 +17,17 @@
 | Status    | Count |
 |-----------|-------|
 | pending   | 0     |
-| done      | 6     |
+| done      | 15    |
 | skipped   | 0     |
 | in-progress | 0   |
 
-**Last Updated**: 2026-06-29
+**Last Updated**: 2026-12-28
 
 ---
 
 ## Processed Files
 
-| Raw Path | Wiki Page(s) Created | Status | Date | Notes |
+| Source Path | Derived note(s) | Status | Date | Notes |
 |----------|----------------------|--------|------|-------|
 | `raw/20_Prompts/copilot/custom/KM-万能笔记重构引擎.md` | `raw/20_Prompts/KM-Universal-Note-Restructuring-Engine.md` | done | 2026-06-29 | First batch - Prompts |
 | `raw/20_Prompts/copilot/custom/提示词质量评估标准.md` | `raw/20_Prompts/Prompt-Quality-Assessment-Standard.md` | done | 2026-06-29 | First batch - Prompts |
@@ -57,4 +57,4 @@ When ingesting a file:
 
 ---
 
-*This file is the single source of truth for incremental conversion.*
+*This file is the single source of truth for conversion status. Output destinations follow the current Vault structure, not the historical root-level `wiki/` design.*

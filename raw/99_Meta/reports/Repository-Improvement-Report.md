@@ -1,5 +1,9 @@
 # Repository Improvement Report
 
+> [!warning] 历史报告
+> 本报告记录 2026-06 的独立 `wiki/` 方案；其中目录与规则已被当前 `raw/` 结构取代。
+> 请勿将它作为当前架构或待办状态的依据。
+
 **Date**: 2026-06-29  
 **Status**: Completed
 

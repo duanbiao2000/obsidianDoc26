@@ -1,48 +1,31 @@
 # Scripts
 
-本目录存放 Wiki 维护相关的辅助脚本。
+本目录的当前维护入口是 PowerShell；脚本根据自身位置推导 Vault 根目录，不要在命令中填写个人机器路径。
 
-## 可用脚本
+## 当前脚本
+
+### `weekly_maintenance.ps1`
+
+从 Vault 根目录运行：
+
+```powershell
+.\raw\99_Meta\scripts\weekly_maintenance.ps1
+```
+
+递归统计 `01_Inbox/` 的 Markdown 笔记（所有 `_Index_of_*.md` 索引文件不计入阈值）并提示是否超过 15 条；默认调用 `gen_vault_tree.py` 生成 4 层概览和全量结构报告。只检查 Inbox 时加 `-SkipStructureReport`。该脚本不会移动、修改或删除笔记。
+
+### `gen_vault_tree.py`
+
+只读扫描 Vault，默认生成 4 层概览和全量目录报告。直接运行时自动从脚本路径定位 Vault：
+
+```powershell
+py -3 .\raw\99_Meta\scripts\gen_vault_tree.py
+```
 
 ### `update-moc.py`
 
-**功能**：扫描 `wiki/` 目录，检测未被 MOC 收录的新页面，并给出更新建议。
+扫描 `raw/30_WIKI/` 中带有 `type` 属性的页面，并对照现存的 `MOC-Concepts.md` 与 `MOC-Meta.md` 输出待补链接建议；只报告，不自动修改 MOC。
 
-**使用方法**：
+## 历史脚本
 
-```bash
-cd /home/user
-python raw/99_Meta/scripts/update-moc.py
-```
-
-**输出示例**：
-
-```
-📌 需要更新: MOC-Concepts.md (concept)
-   发现 3 个未收录页面：
-
-   - [[Oral-Fluency-First-Principles]] — Oral-Fluency-First-Principles
-     (concepts/Oral-Fluency-First-Principles.md)
-```
-
-**当前支持的 MOC**：
-
-- `concept` → `concepts/MOC-Concepts.md`
-- `method` / `template` / `quickref` → `meta/MOC-Meta.md`
-
-**注意事项**：
-
-- 脚本采用**建议模式**，不会自动修改 MOC 文件。
-- 建议每月或在批量添加内容后运行一次。
-
----
-
-## 未来扩展方向
-
-- 增加自动将页面链接写入 MOC 的功能（需谨慎设计）
-- 支持更多 MOC 类型（如 `area`、`project`）
-- 结合 Git 做变更检测
-
----
-
-*维护者：Wiki Maintainer*
+现有 `.sh` 文件属于早期 WSL 工作流，部分仍含旧机器路径或 `00_Inbox`，不作为当前维护入口。Windows 用户请使用上方 PowerShell 脚本。

@@ -1,21 +1,20 @@
 #!/usr/bin/env python3
-"""
-MOC Update Scanner (Optimized)
-更准确地扫描 wiki 目录，检测未被 MOC 收录的新页面。
-"""
+"""Scan the migrated Wiki folders and suggest missing MOC links."""
 
 import re
+import sys
 from pathlib import Path
 from collections import defaultdict
 
-WIKI_ROOT = Path("wiki")
+VAULT_ROOT = Path(__file__).resolve().parents[3]
+WIKI_ROOT = VAULT_ROOT / "raw" / "30_WIKI"
 
 # MOC 文件与对应类型的映射
 MOC_MAPPING = {
-    "concept": WIKI_ROOT / "concepts/MOC-Concepts.md",
-    "method": WIKI_ROOT / "meta/MOC-Meta.md",
-    "template": WIKI_ROOT / "meta/MOC-Meta.md",
-    "quickref": WIKI_ROOT / "meta/MOC-Meta.md",
+    "concept": WIKI_ROOT / "concepts" / "MOC-Concepts.md",
+    "method": VAULT_ROOT / "raw" / "99_Meta" / "MOC-Meta.md",
+    "template": VAULT_ROOT / "raw" / "99_Meta" / "MOC-Meta.md",
+    "quickref": VAULT_ROOT / "raw" / "99_Meta" / "MOC-Meta.md",
 }
 
 # 明确排除的文件和目录
@@ -113,7 +112,13 @@ def check_moc_coverage(moc_path: Path, pages: list[Path]) -> list[Path]:
 
 
 def main():
-    print("=== MOC 更新扫描器 (Optimized) ===\n")
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+
+    if not WIKI_ROOT.is_dir():
+        raise FileNotFoundError(f"Wiki directory not found: {WIKI_ROOT}")
+
+    print(f"=== MOC 更新扫描器: {WIKI_ROOT} ===\n")
 
     pages_by_type = scan_pages()
 
@@ -131,7 +136,7 @@ def main():
             continue
 
         has_updates = True
-        print(f"\n📌 需要更新: {moc_path.name} ({ptype})")
+        print(f"\n[MOC] 需要更新: {moc_path.name} ({ptype})")
         print(f"   路径: {moc_path}")
         print(f"   发现 {len(missing)} 个未收录页面：\n")
 

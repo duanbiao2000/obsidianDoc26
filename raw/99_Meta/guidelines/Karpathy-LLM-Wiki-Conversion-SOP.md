@@ -7,6 +7,9 @@
 
 > **Important**: This document serves as **strategic overview and planning reference** only.  
 > For real-time agent instructions and operational rules, always refer to **`raw/99_Meta/SCHEMA.md`**.
+>
+> **迁移说明**：本文中的独立根级 `wiki/` 目录是历史目标结构，已并入 `raw/`。
+> 不要按旧目录树执行；当前输出路径以 `raw/99_Meta/SCHEMA.md` 和转换 Skill 为准。
 
 ---
 
