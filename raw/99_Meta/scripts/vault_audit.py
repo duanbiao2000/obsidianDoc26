@@ -31,6 +31,7 @@ Method notes:
 from __future__ import annotations
 
 import argparse
+import errno
 import hashlib
 import json
 import os
@@ -43,7 +44,7 @@ from datetime import date
 from pathlib import Path
 
 TOOL_DIRS = {
-    ".git", ".omo", ".sisyphus", ".agent-state", ".claude",
+    ".git", ".omo", ".sisyphus", ".agent-state", ".claude", "copilot",
     ".claude-skills", ".opencode", ".agents", ".copilot", ".obsidian",
 }
 NOTE_EXTS = {".md", ".canvas"}
@@ -66,15 +67,59 @@ def human(n: float) -> str:
     return f"{n:.1f}GB"
 
 
+def io_path(path: Path) -> str:
+    value = os.path.abspath(os.fspath(path))
+    if os.name != "nt" or len(value) < 248 or value.startswith("\\\\?\\"):
+        return value
+    if value.startswith("\\\\"):
+        return "\\\\?\\UNC\\" + value[2:]
+    return "\\\\?\\" + value
+
+
+def absolute_path(path: Path) -> Path:
+    return Path(os.path.abspath(os.fspath(path)))
+
+
+def path_exists(path: Path) -> bool:
+    try:
+        os.stat(io_path(path))
+        return True
+    except FileNotFoundError:
+        return False
+    except OSError as exc:
+        if getattr(exc, "winerror", None) in {123, 161, 267} or exc.errno in {
+            errno.EINVAL,
+            errno.ENOTDIR,
+        }:
+            return False
+        raise OSError(f"Cannot access vault path {path}: {exc}") from exc
+
+
+def stat_path(path: Path):
+    try:
+        return os.stat(io_path(path))
+    except OSError as exc:
+        raise OSError(f"Cannot stat vault path {path}: {exc}") from exc
+
+
+def read_bytes(path: Path) -> bytes:
+    try:
+        with open(io_path(path), "rb") as f:
+            return f.read()
+    except OSError as exc:
+        raise OSError(f"Cannot read vault path {path}: {exc}") from exc
+
+
 def strip_code(text: str) -> str:
     return CODE_BLOCK_RE.sub("", INLINE_CODE_RE.sub("", text))
 
 
 def read_text(path: Path) -> str:
     try:
-        return path.read_text(encoding="utf-8", errors="replace")
-    except OSError:
-        return ""
+        with open(io_path(path), encoding="utf-8", errors="replace") as f:
+            return f.read()
+    except OSError as exc:
+        raise OSError(f"Cannot read vault path {path}: {exc}") from exc
 
 
 def walk_files(root: Path, exclude: set[str]):
@@ -135,8 +180,11 @@ class Vault:
             return None, "heading-only"
         cands = [src.parent / t, self.root / t]
         for cand in cands:
-            if cand.exists() and cand.suffix.lower() in NOTE_EXTS:
-                return cand.resolve(), "ok"
+            if path_exists(cand) and cand.suffix.lower() in NOTE_EXTS:
+                resolved = absolute_path(cand)
+                if resolved in self.rel:
+                    return resolved, "ok"
+                return None, "out-of-scope"
         # no extension -> try .md / .canvas
         b = Path(t)
         if b.suffix.lower() not in NOTE_EXTS:
@@ -144,8 +192,11 @@ class Vault:
                 cand = b.with_suffix(ext)
                 for base in (src.parent, self.root):
                     c = base / cand
-                    if c.exists() and c.suffix.lower() in NOTE_EXTS:
-                        return c.resolve(), "ok"
+                    if path_exists(c) and c.suffix.lower() in NOTE_EXTS:
+                        resolved = absolute_path(c)
+                        if resolved in self.rel:
+                            return resolved, "ok"
+                        return None, "out-of-scope"
         stem = Path(t).stem.lower()
         hits = self.by_stem.get(stem, [])
         if len(hits) == 1:
@@ -156,12 +207,16 @@ class Vault:
 
     def resolve_attachment(self, src: Path, target: str):
         t = target.split("#", 1)[0].split("|", 1)[0].strip()
+        if t.startswith("<") and t.endswith(">"):
+            t = t[1:-1].strip()
         if not t:
             return None, "heading-only"
+        if t.lower().startswith(("http://", "https://", "data:")):
+            return None, "external"
         for base in (src.parent, self.root):
             cand = base / t
-            if cand.exists():
-                return cand.resolve(), "ok"
+            if path_exists(cand):
+                return absolute_path(cand), "ok"
         hits = self.att_by_name.get(Path(t).name.lower(), [])
         if len(hits) == 1:
             return hits[0].resolve(), "ok"
@@ -171,7 +226,7 @@ class Vault:
 
     # ---- link scan --------------------------------------------------
     def scan_links(self):
-        total = ok = missing = ambiguous = heading_only = external = 0
+        total = ok = missing = ambiguous = heading_only = external = out_of_scope = 0
         att_refs = att_missing = 0
         missing_by_target = Counter()
         missing_examples = {}
@@ -198,7 +253,7 @@ class Vault:
                 if Path(target).suffix.lower() in ATT_EXTS:
                     att_refs += 1
                     resolved, why = self.resolve_attachment(n, target)
-                    if why == "ok":
+                    if why in ("ok", "external"):
                         pass
                     else:
                         att_missing += 1
@@ -210,6 +265,8 @@ class Vault:
                     dst = self.rel[resolved]
                     outgoing[src_rel].add(dst)
                     inbound[dst] += 1
+                elif why == "out-of-scope":
+                    out_of_scope += 1
                 elif why.startswith("ambiguous"):
                     ambiguous += 1
                     ambiguous_list.append((src_rel, m.group(1), why))
@@ -222,13 +279,13 @@ class Vault:
             for m in MD_IMAGE_RE.finditer(text):
                 att_refs += 1
                 resolved, why = self.resolve_attachment(n, m.group(1))
-                if why != "ok":
+                if why not in ("ok", "external"):
                     att_missing += 1
                     unresolved_attachments.append((src_rel, m.group(1)))
 
         return {
             "total": total, "ok": ok, "missing": missing, "ambiguous": ambiguous,
-            "heading_only": heading_only, "external": external,
+            "heading_only": heading_only, "external": external, "out_of_scope": out_of_scope,
             "attachments_refs": att_refs, "attachments_missing": att_missing,
             "missing_by_target": missing_by_target,
             "missing_examples": missing_examples,
@@ -245,7 +302,7 @@ class Vault:
         for p in self.files:
             top = p.relative_to(self.root).parts[0] if len(p.relative_to(self.root).parts) > 1 else "(root)"
             by_top[top] += 1
-            size_by_top[top] += p.stat().st_size
+            size_by_top[top] += stat_path(p).st_size
         return by_top, size_by_top
 
     def frontmatter(self):
@@ -269,10 +326,7 @@ class Vault:
     def duplicates(self):
         hashes = defaultdict(list)
         for n in self.content_notes:
-            try:
-                h = hashlib.sha1(n.read_bytes()).hexdigest()
-            except OSError:
-                continue
+            h = hashlib.sha1(read_bytes(n)).hexdigest()
             hashes[h].append(n)
         exact = {h: v for h, v in hashes.items() if len(v) > 1}
         stems = defaultdict(list)
@@ -295,7 +349,7 @@ class Vault:
         return orphans, floating
 
     def tiny_and_orphan_attachments(self):
-        tiny = [n for n in self.content_notes if n.stat().st_size < 200]
+        tiny = [n for n in self.content_notes if stat_path(n).st_size < 200]
         referenced = set()
         for n in self.content_notes:
             text = strip_code(read_text(n)) if not self.include_code else read_text(n)
@@ -313,7 +367,7 @@ class Vault:
         for n in self.content_notes:
             if not re.search(r"(^|[_-])MOC([_-]|$)|MOC-", n.name):
                 continue
-            if n.stat().st_size > 8192:
+            if stat_path(n).st_size > 8192:
                 continue
             text = read_text(n)
             if re.search(r"FROM\s+[\"']\s*[\"']", text) or "FROM \"\"" in text:
@@ -329,12 +383,9 @@ class Vault:
                 issues.append(".gitignore contains unresolved merge conflict markers")
         crlf = []
         for p in self.files:
-            if p.suffix.lower() in (".sh", ".ps1", ".cmd") and p.stat().st_size < 2_000_000:
-                try:
-                    if b"\r\n" in p.read_bytes():
-                        crlf.append(self.rel[p])
-                except OSError:
-                    pass
+            if p.suffix.lower() in (".sh", ".ps1", ".cmd") and stat_path(p).st_size < 2_000_000:
+                if b"\r\n" in read_bytes(p):
+                    crlf.append(self.rel[p])
         if crlf:
             issues.append(f"{len(crlf)} text files use CRLF (scripts may fail under bash/zsh)")
         stale = []
@@ -347,7 +398,7 @@ class Vault:
         if stale:
             issues.append(f"{len(stale)} files contain stale absolute paths (/mnt/d/ or D:\\MyDocs)")
         backups = [p for p in self.content_files
-                   if p.stat().st_size < 4096
+                   if stat_path(p).st_size < 4096
                    and "backup" in p.name.lower()
                    and p.suffix.lower() in (".gz", ".zip", ".tar", ".bak", ".backup", ".rar")]
         if backups:
@@ -432,13 +483,13 @@ def main():
             "canvases": len(v.canvases), "attachments": len(v.attachments),
             "frontmatter": {"with": with_fm, "without": without_fm},
             "links": {k: links[k] for k in ("total", "ok", "missing", "ambiguous",
-                                             "heading_only", "external", "attachments_refs",
+                                             "heading_only", "external", "out_of_scope", "attachments_refs",
                                              "attachments_missing")},
             "top_missing": links["missing_by_target"].most_common(30),
             "ambiguous": links["ambiguous_list"][:50],
             "orphans": len(orphans), "floating": len(floating),
             "tiny": len(tiny), "orphan_attachments": len(orphan_atts),
-            "orphan_attachment_bytes": sum(p.stat().st_size for p in orphan_atts),
+            "orphan_attachment_bytes": sum(stat_path(p).st_size for p in orphan_atts),
             "stub_mocs": [[str(p.relative_to(root)), q] for p, q in stubs],
             "config_issues": issues,
             "root_pages_with_broken_links": root_bad,
@@ -451,7 +502,7 @@ def main():
     A(f"# Vault audit — `{root}`")
     A("")
     A(f"Generated: __DATE__  •  files: **{len(v.files)}**  •  notes: **{len(v.notes)}**  •  "
-      f"canvases: {len(v.canvases)}  •  attachments: {len(v.attachments)} ({human(sum(p.stat().st_size for p in v.attachments))})")
+      f"canvases: {len(v.canvases)}  •  attachments: {len(v.attachments)} ({human(sum(stat_path(p).st_size for p in v.attachments))})")
     A("")
     A("## Verdict")
     A("")
@@ -471,7 +522,7 @@ def main():
         ns = [p for p in v.notes if pred(p)]
         cs = [p for p in v.canvases if pred(p)]
         at = [p for p in v.attachments if pred(p)]
-        sz = sum(p.stat().st_size for p in v.files if pred(p))
+        sz = sum(stat_path(p).st_size for p in v.files if pred(p))
         return f"| {label} | {len(ns)} | {len(cs)} | {len(at)} | {human(sz)} |"
     A(row("Content (excludes tool/state + .trash)", lambda p: not is_tool(p) and ".trash" not in p.relative_to(root).parts))
     A(row(".trash (deleted/backup, counted separately)", lambda p: p.relative_to(root).parts[0] == ".trash"))
@@ -486,7 +537,8 @@ def main():
     A("## Links")
     A("")
     A(f"- total wikilinks: **{links['total']}** — ok: **{links['ok']}**, missing: **{links['missing']}**, "
-      f"ambiguous: **{links['ambiguous']}**, heading-only: {links['heading_only']}, external: {links['external']}")
+      f"ambiguous: **{links['ambiguous']}**, heading-only: {links['heading_only']}, external: {links['external']}, "
+      f"out-of-scope: {links['out_of_scope']}")
     A(f"- attachment refs: {links['attachments_refs']} (missing: {links['attachments_missing']})")
     if links["missing_by_target"]:
         A("")
@@ -519,7 +571,7 @@ def main():
     if tiny:
         A(f"- notes < 200 bytes: **{len(tiny)}**")
     if orphan_atts:
-        A(f"- unreferenced attachments: **{len(orphan_atts)}** ({human(sum(p.stat().st_size for p in orphan_atts))})")
+        A(f"- unreferenced attachments: **{len(orphan_atts)}** ({human(sum(stat_path(p).st_size for p in orphan_atts))})")
     A("")
     A("## Duplicates")
     A("")
@@ -534,7 +586,7 @@ def main():
     A("")
     if stubs:
         for p, qs in stubs:
-            A(f"- `{v.rel[p]}` — {p.stat().st_size}B: " + " ; ".join(f"`{q}`" for q in qs))
+            A(f"- `{v.rel[p]}` — {stat_path(p).st_size}B: " + " ; ".join(f"`{q}`" for q in qs))
     else:
         A("- none found")
     A("")
