@@ -1,5 +1,9 @@
 # Final Structure Guide
 
+> [!warning] 历史快照
+> 本文描述早期独立 `wiki/` 方案，不是当前 Vault 结构。当前目录规则请看
+> [[目录结构说明]]；新手入口请看 [[Onboarding]]。
+
 **Version**: 1.0  
 **Date**: 2026-07-01  
 **Purpose**: 本文档总结当前 Wiki 的最终目录结构、设计理念和使用方式，供长期参考。

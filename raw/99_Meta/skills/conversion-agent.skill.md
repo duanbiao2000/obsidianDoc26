@@ -14,7 +14,7 @@ This skill combines three specialized skills into one comprehensive agent capabi
 
 **Critical Rule**: When performing Knowledge Explosion, **you must first use `write_file` to save all generated pages to the workspace before responding to the user or generating the report.**
 
-**MOC Maintenance**: After creating new pages, consider updating the corresponding MOC files (`MOC-Concepts.md`, `MOC-Meta.md`, `MOC-Areas.md`) using the script `raw/99_Meta/scripts/update-moc.py`.
+**MOC Maintenance**: After creating a meaningful note, consider updating the corresponding existing MOC. Concepts are indexed by `raw/30_WIKI/concepts/MOC-Concepts.md`; meta notes by `raw/99_Meta/MOC-Meta.md`; areas by the MOC inside that Area. The scanner `raw/99_Meta/scripts/update-moc.py` only reports suggestions.
 
 ## 1. Core Conversion Process
 
@@ -24,13 +24,14 @@ This skill combines three specialized skills into one comprehensive agent capabi
 2. Decide page type(s) using the decision framework below.
 3. Create high-quality wiki page(s) with correct YAML frontmatter.
 4. Add 2–4 meaningful wikilinks per page.
-5. Update `Conversion-Tracker.md`, `INDEX.md`, and `LOG.md`.
+5. Update `raw/99_Meta/tracking/Conversion-Tracker.md` when the source is tracked, and update a relevant existing MOC when appropriate.
 6. Report results clearly.
 
 **Golden Rules**:
 
-- Never modify anything in `raw/`.
-- All work happens in `wiki/`.
+- Keep the source note unchanged; create derived notes only in the existing Vault folders.
+- Never create or write to a root-level `wiki/` directory.
+- Use `raw/30_WIKI/` for concepts/methods, `raw/20_Prompts/` for prompts, `raw/10_Templates/` for templates, and existing PARA folders for area/project/resource material.
 - One note can generate multiple page types.
 
 ---

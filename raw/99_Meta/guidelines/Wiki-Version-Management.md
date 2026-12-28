@@ -30,8 +30,8 @@
 ## How to Update Version
 
 1. Update this file
-2. Update `wiki/OVERVIEW.md` with new version
-3. Announce major changes in `wiki/LOG.md`
+2. Update `raw/30_WIKI/MOC-Wiki.md` if the change affects the knowledge entry point.
+3. Record major operational changes in `raw/99_Meta/Changelog.md`.
 
 ---
 
