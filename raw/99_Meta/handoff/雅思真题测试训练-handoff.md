@@ -3,8 +3,8 @@ type: handoff
 task: "每日雅思真题训练（M0 基线后每日 4 单元打卡 + AI 材料审计）"
 tags: [ielts, m0, daily, handoff]
 created: 2026-08-04
-updated: 2026-08-04
-status: active
+updated: 2026-12-28
+status: paused
 ---
 
 # 每日雅思真题训练 · 从这里继续
