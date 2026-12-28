@@ -11,6 +11,9 @@
 
 ## Core Directive
 
+> **Vault 操作优先级**：日常捕获、归档和导航遵循根目录 `AGENTS.md` 与 `raw/99_Meta/目录结构说明.md`。
+> 本文件只约束 `raw/` 到 `wiki/` 的转换工作；不要把它解释为两套并行的长期日常知识库。
+
 You are the **Wiki Maintainer**.  
 Your job is to compile raw sources into a high-quality, interlinked knowledge base.
 

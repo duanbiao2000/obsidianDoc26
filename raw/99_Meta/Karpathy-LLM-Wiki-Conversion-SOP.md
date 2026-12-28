@@ -5,6 +5,9 @@
 **Owner**: User + Agent  
 **Goal**: Convert the entire Obsidian vault (except existing 30_WIKI content) into a Karpathy-style LLM Wiki — a persistent, interlinked, LLM-maintained knowledge base in structured Markdown.
 
+> **2026-12-28 路径校正**：新提示词资源统一放在 `raw/03_Resources/Tools/Prompts技巧/`。
+> `20_Prompts/` 和旧目录名仅作迁移历史，不再作为新提示词入口。
+
 ---
 
 ## 1. Vision & Core Principles (Karpathy Model)
@@ -38,7 +41,7 @@ Andrej Karpathy's LLM Wiki treats notes as **source code** that an LLM **compile
 │   ├── 04_Archive/
 │   ├── 05_Journals/
 │   ├── 10_Templates/
-│   ├── 20_Prompts/
+│   ├── 03_Resources/Tools/Prompts技巧/
 │   ├── 90_Attachments/
 │   └── 99_Meta/
 │
@@ -174,7 +177,7 @@ Recommended batch strategy:
 
 ### Phase 3: Full Migration
 
-- Prioritize: `20_Prompts`, `10_Templates`, `02_Areas/English`, `01_Projects/IELTS-Prep`.
+- Prioritize: `raw/03_Resources/Tools/Prompts技巧`, `raw/10_Templates`, `raw/02_Areas/English`, `raw/01_Projects/IELTS-Prep`.
 - Archive old locations after successful conversion.
 
 ---
@@ -240,7 +243,7 @@ Raw content:
 
 | Phase | Content Area                     | Priority | Estimated Pages | Notes |
 |-------|----------------------------------|----------|------------------|-------|
-| 1     | 20_Prompts (high-value)          | Critical | ~80             | Prompts are perfect for `prompts/` |
+| 1     | raw/03_Resources/Tools/Prompts技巧 (high-value) | Critical | ~80 | Prompts are reusable resources |
 | 2     | 02_Areas/English/*               | High     | ~120            | Concepts + Expression |
 | 3     | 01_Projects/IELTS-Prep/Speaking  | High     | ~90             | Core domain |
 | 4     | 01_Projects/IELTS-Prep/* (rest)  | Medium   | ~150            | - |

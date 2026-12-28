@@ -12,7 +12,7 @@ TABLE
   dateformat(file.mtime, "MM-dd HH:mm") AS "最后修改",
   length(file.outlinks) AS "出链",
   length(file.tasks) AS "任务"
-FROM "00_Inbox"
+FROM "01_Inbox"
 WHERE file.ext = "md"
 SORT file.mtime DESC
 LIMIT 20

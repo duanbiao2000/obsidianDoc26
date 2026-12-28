@@ -5,12 +5,12 @@ created: 2026-06-26
 
 ## ✍️ 快速捕获
 
-> 💡 选中下方任一占位符 → 按 Enter 跳转新建 → 写完移入 00_Inbox
+> 💡 选中下方任一占位符 → 按 Enter 跳转新建 → 写完移入 01_Inbox
 
-- 📝 [[00_Inbox/temp_idea|快速想法]]
-- 🎯 [[00_Inbox/temp_task|临时任务]]
-- 💬 [[00_Inbox/temp_quote|金句摘录]]
-- 🔗 [[00_Inbox/temp_link|链接收藏]]
+- 📝 [[01_Inbox/temp_idea|快速想法]]
+- 🎯 [[01_Inbox/temp_task|临时任务]]
+- 💬 [[01_Inbox/temp_quote|金句摘录]]
+- 🔗 [[01_Inbox/temp_link|链接收藏]]
 
 ### 终端快捷命令
 
