@@ -2,7 +2,7 @@
 title: "MOC-Meta"
 type: overview
 created: 2026-07-01
-updated: 2026-07-01
+updated: 2026-12-28
 status: active
 tags: [moc, meta]
 confidence: high
@@ -32,7 +32,7 @@ related:
 - [[Daily-30-Minute-Oral-Training]]
 - [[Wiki-Note-Quality-Checklist]]
 
-### 页面模板（孤岛处理 - P1）
+### 页面模板
 
 - [[Concept-Page-Template]]
 - [[Prompt-Page-Template]]
@@ -59,34 +59,16 @@ related:
 - [[MOC-Maintenance-Guide]]
 - [[scripts/README]]
 
-### Wiki 管理与规范（孤岛处理 - P0）
+### Wiki 管理与规范
 
 - [[Karpathy-LLM-Wiki-Conversion-SOP]]
 - [[Wiki-Page-Type-Guide]]
 - [[Wiki-Version-Management]]
-- [[MOC-Maintenance-Guide]]
-- [[Knowledge-Explosion-Workflow]]
-- [[Knowledge-Explosion-Constraints]]
 - [[Note-to-Wiki-Pipeline]]
-
-### 页面模板（孤岛处理 - P1）
-
-- [[Concept-Page-Template]]
-- [[Prompt-Page-Template]]
-- [[Entity-Page-Template]]
-- [[Synthesis-Page-Template]]
-- [[QuickRef-Page-Template]]
-
-### Wiki 管理文档（孤岛处理 - P3）
-
 - [[raw/99_Meta/skills/README]]
 - [[SCHEMA]]
 - [[Area-Overview-Creation-Guide]]
 - [[Conversion-Workflow-Guide]]
-- [[KM-Knowledge-Graph-Synapse-Builder]]
-
-### 报告与规划（孤岛处理 - P2）
-
 - [[Knowledge-Explosion-Report-Template]]
 - [[Full-Batch-Conversion-Plan]]
 

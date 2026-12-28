@@ -16,11 +16,10 @@ Vault 根目录/
 │   │   ├── Atomic/      ← 原子笔记 + 主索引（英语口语/默会知识/LLM-Agentic/技能路由/基础工具）
 │   │   ├── Career/  Coding/  English/  Philosophy/  PKM/  transcript/
 │   ├── 03_Resources/    ← 参考资料/外部输入
-│   │   ├── Research/    ← books/ People/ Places/ Travel/ youtube/ Clippings/ Glasp/ Economics/
+│   │   ├── Research/    ← books/ Examples/ People/ Places/ Travel/ youtube/ Clippings/ Glasp/ Economics/ time-as-a-partner/
 │   │   ├── Tools/       ← 工具笔记（含 Prompts技巧/）
-│   │   └── time-as-a-partner/
 │   ├── 04_Archive/      ← 已完结/一次性内容
-│   ├── 05_Journals/     ← Daily/（YYYY-MM-DD.md）+ Reflection/
+│   ├── 05_Journals/     ← Attachments/ + Daily/（YYYY-MM-DD.md）+ Reflection/
 │   ├── 10_Templates/    ← 仅模板
 │   ├── 20_Prompts/      ← 可复用提示词资源入口
 │   ├── 20_Skills/       ← Skill 与知识工作流
@@ -34,14 +33,14 @@ Vault 根目录/
 
 每次会话开始，先做这一步，再处理用户的其他请求：
 
-1. 扫描 `raw/99_Meta/handoff/` 下所有 frontmatter `type: handoff` 且 `status: active` 的文件。（忽略文件名以 `_` 开头的模板文件，如 `_模板.md`）
-2. 若有：在本会话第一条回复的最开头，列出所有 handoff 任务清单（文件名 + frontmatter `task` 字段 + 该文件里的「下一步」），提示用户回复"继续 <任务名>"即可接上。
+1. 扫描 `raw/99_Meta/handoff/` 下所有 frontmatter `type: handoff` 且 `status: active` 的文件。（忽略文件名以 `_` 开头的模板文件，如 `_模板.md`；`status: paused` 的任务不提醒。）
+2. 若有：在本会话第一条回复的最开头，列出所有 handoff 任务清单（文件名 + frontmatter `task` 字段 + 该文件里的「下一步」），提示用户回复"继续 <任务名>"即可接上。用户已说明暂停或不再继续的任务，应先将其状态更新为 `paused`，不得继续提醒。
 3. 若没有：无需提醒，正常开始。
 
 ## 2. Handoff 约定（适用于任何长期任务）
 
 - 位置：`raw/99_Meta/handoff/`；命名 `<任务名>-handoff.md`（中英文均可）。
-- frontmatter 必填：`type: handoff`、`task: <一句话描述>`、`status: active|completed`、`created`、`updated`。
+- frontmatter 必填：`type: handoff`、`task: <一句话描述>`、`status: active|paused|completed`、`created`、`updated`。`paused` 表示保留接续信息但暂不推进，也不触发启动提醒；恢复时由用户明确提出后再改为 `active`。
 - 正文结构：当前位置 / 下一步 / 之后 / 关联文件。
 - 任务完成时把 `status` 改为 `completed` 或删除文件，提醒自动失效。
 - 模板见 `raw/99_Meta/handoff/_模板.md`；未来任何长期任务都按此创建，agent 启动时自动发现并提醒。
@@ -56,7 +55,7 @@ Vault 根目录/
 ## 4. 文件操作守则（加固）
 
 - **移动/归档**：
-  - 批量移动前先向用户给出清单（源 → 目标），一次性确认后执行。
+  - 任何批量或多文件移动（包括 Inbox 分流）前，先向用户给出完整清单（源 → 目标），获得确认后再执行。用户明确要求移动单个文件时可直接执行；不得把“分流”解释为批量移动的免确认例外。
   - 使用原生 PowerShell `Move-Item -LiteralPath`；逐个校验解析后的绝对路径在 vault 根目录内，杜绝跨目录误移。
   - 归档按主题归位到 `raw/` 对应区：02_Areas 按领域、03_Resources 按资源类型、一次性内容进 04_Archive、元文档进 99_Meta。
   - 完成后汇报：移动数量 + 源→目标映射表；如有跳过（文件名不匹配）要说明原因并补办。
@@ -85,3 +84,4 @@ Vault 根目录/
 - 2026-08-27：整体加固——新增目录结构（第 0 节）、阅读与检索守则、文件操作守则、Inbox 纪律；保留原 handoff 启动提醒与约定。
 - 2026-12-28：结构收敛——旧 `wiki/` 已并入 `raw/`；根级导航补 `raw/` 前缀；可复用提示词以 `raw/20_Prompts/` 为资源入口，工具专用提示词保留在 `copilot/copilot-custom-prompts/`；导航与 Inbox 规则统一为 `01_Inbox/`。
 - 2026-12-28：下一轮熵减——目录快照改为与工作区无关的逻辑根目录，移除过时机器路径提示。
+- 2026-12-28：规则核查——handoff 增加 paused 状态并停止提醒；明确 Inbox 批量分流需先确认；校正目录快照。

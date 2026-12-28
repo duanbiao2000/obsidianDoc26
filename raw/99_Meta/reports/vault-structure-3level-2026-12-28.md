@@ -3,7 +3,7 @@
 - 生成：2026-12-28
 - 脚本：`gen_vault_tree.py`（只读，可重复运行）
 - 范围：Vault 根目录；排除 `.git`、`.obsidian` 及 agent/工具状态目录（`.claude*`、`.agents`、`.opencode`、`.omo`、`.sisyphus`、`.agent-state`、`.copilot`）；.trash 单列附录
-- 内容文件：**2262** 个（含 `.md`、附件、脚本、zip 等）
+- 内容文件：**2260** 个（含 `.md`、附件、脚本、zip 等）
 - 概览深度：3（root=0），该深度目录下的直接文件均列出
 - 排序：目录在前、文件在后，各组按名称不区分大小写排序
 - 格式：`├──` / `└──`；目录后 `[N files]` 为该目录及其子目录的文件总数
@@ -393,8 +393,8 @@
 │       │   ├── openartifacts-publish.sh
 │       │   └── SKILL.md
 │       └── _Index_of_skills.md
-├── raw/  [1889 files]
-│   ├── 01_Projects/  [331 files]
+├── raw/  [1888 files]
+│   ├── 01_Projects/  [330 files]
 │   │   ├── Anki-Cards/  [2 files]
 │   │   │   ├── IELTS-Super-Cards-The-Harvard-Edition.md
 │   │   │   └── 从LLM历史中提取高价值内容0530_雅思口语超级卡.md
@@ -404,7 +404,7 @@
 │   │   │   ├── MOC-Decision-Profile.md
 │   │   │   ├── Profile.md
 │   │   │   └── README.md
-│   │   ├── IELTS-Prep/  [291 files]
+│   │   ├── IELTS-Prep/  [290 files]
 │   │   │   └── MOC-IELTS.md
 │   │   ├── Software-Dev/  [6 files]
 │   │   │   ├── 2026-08-05-代码模型训练数据集.md
@@ -1181,7 +1181,6 @@
 ├── .markdownlint.json
 ├── AGENTS.md
 ├── AI-Agent-Tips-Batch-02.md
-├── BBC听力.md
 ├── CLAUDE.md
 ├── Dashboard++.md
 ├── HOME.md
