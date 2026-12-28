@@ -1,4 +1,6 @@
 # Obsidian
+.obsidian/
+.obsidian.vimrc
 
 # Claude Code
 .claude/cache/
@@ -6,6 +8,19 @@
 .claude/plugins/installed_plugins.json
 .claude/history/
 .claude/*settings.local.json
+
+# Agent tooling / local state (kept out of the vault)
+.agents/
+.opencode/
+.claude-skills/
+.copilot/model-catalog-cache.json
+.smart-env
+.makemd/
+.agent-state/
+.omo/
+.sisyphus/
+.space/
+.trash/
 
 # OS
 .DS_Store
@@ -18,29 +33,9 @@ Desktop.ini
 *.swp
 *.swo
 
-# Temporary files
+# Temporary / caches
 *.tmp
 *.temp
 ~$*
-
-.obsidian/
-.obsidian.vimrc
-/.agents/skills/ljg-xray-article
-
-
-
-# Ignore Smart Environment folder
-<<<<<<< HEAD
-.smart-env
-=======
-.smart-env
-
-# Local application state, caches, and generated workspaces
-.agent-state/
-.copilot/model-catalog-cache.json
-.makemd/
-.omo/
-.sisyphus/
-.space/
-.trash/
->>>>>>> origin/main
+__pycache__/
+*.pyc

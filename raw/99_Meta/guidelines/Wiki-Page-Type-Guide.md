@@ -111,6 +111,6 @@
 
 *Maintained by Wiki Maintainer.*
 
-**Recommended Templates**: Use the templates in `wiki/meta/templates/` when creating pages to maintain structural consistency.
+**Recommended Templates**: Use the templates in `raw/10_Templates/` when creating pages to maintain structural consistency.
 
-**Knowledge Explosion**: When a note contains multiple high-value dimensions, consider triggering the Knowledge Explosion process (see `wiki/meta/guidelines/Knowledge-Explosion-Workflow.md`).
+**Knowledge Explosion**: When a note contains multiple high-value dimensions, consider triggering the Knowledge Explosion process (see `raw/99_Meta/guidelines/Knowledge-Explosion-Workflow.md`).

@@ -35,4 +35,4 @@
 
 ---
 
-*请将此报告保存至 `wiki/meta/tracking/` 或对应笔记目录下。*
+*请将此报告保存至 `raw/99_Meta/tracking/` 或对应笔记目录下。*

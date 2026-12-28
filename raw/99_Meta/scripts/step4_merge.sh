@@ -78,17 +78,11 @@ echo ""
 echo "--- 组1: grep.app 合并 ---"
 
 merge_files \
-
   "$ROOT/02_Areas/Coding/grep.app搜索指南.md" \
-
   "coding, tools, search" \
-
   "grep.app 代码搜索指南" \
-
   "$ROOT/02_Areas/Coding/grep.app代码搜索引擎使用策略.md" \
-
   "$ROOT/02_Areas/Coding/grep.app-使用策略.md" \
-
   "$ROOT/02_Areas/Coding/grep.app-vs-github-search.md"
 
 echo "✅ grep.app 合并完成"
@@ -102,15 +96,10 @@ echo ""
 echo "--- 组2: Sourcegraph 合并 ---"
 
 merge_files \
-
   "$ROOT/02_Areas/Coding/Sourcegraph搜索指南.md" \
-
   "coding, tools, search" \
-
   "Sourcegraph 代码搜索指南" \
-
   "$ROOT/02_Areas/Coding/Sourcegraph-代码搜索指南.md" \
-
   "$ROOT/02_Areas/Coding/Sourcegraph进阶.md"
 
 echo "✅ Sourcegraph 合并完成"
@@ -124,15 +113,10 @@ echo ""
 echo "--- 组3: Collocation 合并 ---"
 
 merge_files \
-
   "$ROOT/01_Projects/IELTS-Prep/Vocabulary/Collocation搭配系统.md" \
-
   "ielts, vocabulary, collocation" \
-
   "Collocation 搭配系统" \
-
   "$ROOT/01_Projects/IELTS-Prep/Vocabulary/Collocation固定搭配.md" \
-
   "$ROOT/01_Projects/IELTS-Prep/Vocabulary/Collocation-的系统分类.md"
 
 echo "✅ Collocation 合并完成"
@@ -146,15 +130,10 @@ echo ""
 echo "--- 组4: 语域合并 ---"
 
 merge_files \
-
   "$ROOT/02_Areas/English/Style-Register/语域系统.md" \
-
   "english, register, style" \
-
   "语域系统 (Register)" \
-
   "$ROOT/02_Areas/English/Style-Register/语域切换-(Register).md" \
-
   "$ROOT/02_Areas/English/Style-Register/语域差异.md"
 
 echo "✅ 语域合并完成"
@@ -190,13 +169,9 @@ see_also='
 
 
 for f in \
-
   "$ROOT/01_Projects/IELTS-Prep/Speaking/纽约客风格.md" \
-
   "$ROOT/02_Areas/English/Expression/纽约客_既聪明又诚实的气质.md" \
-
   "$ROOT/02_Areas/English/Expression/聪明且诚实表达示例.md" \
-
   "$ROOT/01_Projects/IELTS-Prep/Writing/纽约客写作风格.md"; do
 
   if [[ -f "$f" ]]; then
@@ -248,9 +223,7 @@ bias_see='
 
 
 for f in \
-
   "$ROOT/02_Areas/PKM/认知偏差列表.md" \
-
   "$ROOT/02_Areas/PKM/认知偏差-村上春树风格.md"; do
 
   if [[ -f "$f" ]]; then

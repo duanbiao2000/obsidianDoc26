@@ -54,7 +54,7 @@ related:
 
 ### Wiki 管理与维护
 
-- [[wiki/meta/Changelog]]
+- [[raw/99_Meta/Changelog]]
 - [[Final-Structure-Guide]]
 - [[MOC-Maintenance-Guide]]
 - [[scripts/README]]
@@ -79,7 +79,7 @@ related:
 
 ### Wiki 管理文档（孤岛处理 - P3）
 
-- [[wiki/meta/skills/README]]
+- [[raw/99_Meta/skills/README]]
 - [[SCHEMA]]
 - [[Area-Overview-Creation-Guide]]
 - [[Conversion-Workflow-Guide]]

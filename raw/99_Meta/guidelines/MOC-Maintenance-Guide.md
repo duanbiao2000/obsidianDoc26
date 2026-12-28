@@ -43,7 +43,7 @@
 
 ```dataview
 TABLE WITHOUT ID file.link AS "未收录页面"
-FROM "wiki/concepts"
+FROM "raw/30_WIKI/concepts"
 WHERE !contains(outgoing([[]]), [MOC-Concepts])
 ```
 
@@ -66,12 +66,12 @@ WHERE !contains(outgoing([[]]), [MOC-Concepts])
 推荐使用脚本辅助 MOC 维护：
 
 ```bash
-python wiki/meta/scripts/update-moc.py
+python raw/99_Meta/scripts/update-moc.py
 ```
 
 该脚本会自动扫描未被收录的新页面，并给出更新建议。
 
-详细说明请参考：`wiki/meta/scripts/README.md`
+详细说明请参考：`raw/99_Meta/scripts/README.md`
 
 ## 6. 长期建议
 

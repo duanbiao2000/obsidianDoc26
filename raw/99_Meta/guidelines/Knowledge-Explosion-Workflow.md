@@ -215,4 +215,4 @@
 ### 10.4 质量检查清单
 
 详细的日常检查清单请参考独立文档：  
-`wiki/meta/guidelines/Wiki-Note-Quality-Checklist.md`
+`raw/99_Meta/guidelines/Wiki-Note-Quality-Checklist.md`

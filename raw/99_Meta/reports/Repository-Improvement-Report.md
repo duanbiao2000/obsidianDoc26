@@ -11,9 +11,9 @@ All identified issues in the previous review have been addressed.
 
 | # | Issue | Fix Applied |
 |---|-------|-------------|
-| 1 | SOP and guidelines scattered | Moved SOP to `wiki/meta/guidelines/` |
+| 1 | SOP and guidelines scattered | Moved SOP to `raw/99_Meta/guidelines/` |
 | 2 | Type Guide version inconsistency | Created `Wiki-Page-Type-Guide.md` v1.2 with full definitions |
-| 3 | No Skill changelog | Created `wiki/meta/skills/CHANGELOG.md` |
+| 3 | No Skill changelog | Created `raw/99_Meta/skills/CHANGELOG.md` |
 | 4 | Missing `area`/`overview` rules | Added dedicated section + new guide file |
 
 ### Medium Priority Issues (Fixed)
@@ -23,7 +23,7 @@ All identified issues in the previous review have been addressed.
 | 5 | Manual Tracker updates | Created `Conversion-Update-Script.md` protocol |
 | 6 | No examples for `synthesis`/`qa`/`entity` | Created 3 template files |
 | 7 | `raw/` immutability unclear | Reinforced in multiple guidelines |
-| 8 | Skill loading not explicit | Updated `wiki/SCHEMA.md` with Skill instructions |
+| 8 | Skill loading not explicit | Updated `raw/99_Meta/SCHEMA.md` with Skill instructions |
 | 9 | No entity management | Created `Entity-Page-Template.md` |
 
 ### Low Priority Issues (Addressed)
@@ -41,7 +41,7 @@ All identified issues in the previous review have been addressed.
 ## New Directory Structure
 
 ```
-wiki/meta/
+raw/99_Meta/
 ├── guidelines/                    # ← 新增
 │   ├── Wiki-Page-Type-Guide.md
 │   ├── Area-Overview-Creation-Guide.md
@@ -70,16 +70,16 @@ wiki/meta/
 
 **Created (12 files)**:
 
-- `wiki/meta/guidelines/` (4 files)
-- `wiki/meta/tracking/` (1 file)
-- `wiki/meta/templates/` (2 files)
-- `wiki/meta/skills/` (4 files + CHANGELOG + README)
-- `wiki/meta/Repository-Improvement-Report.md`
+- `raw/99_Meta/guidelines/` (4 files)
+- `raw/99_Meta/tracking/` (1 file)
+- `raw/10_Templates/` (2 files)
+- `raw/99_Meta/skills/` (4 files + CHANGELOG + README)
+- `raw/99_Meta/Repository-Improvement-Report.md`
 
 **Modified (2 files)**:
 
-- `wiki/SCHEMA.md` (v1.0 → v1.1)
-- `99_Meta/Karpathy-LLM-Wiki-Conversion-SOP.md` → moved to `wiki/meta/guidelines/`
+- `raw/99_Meta/SCHEMA.md` (v1.0 → v1.1)
+- `99_Meta/Karpathy-LLM-Wiki-Conversion-SOP.md` → moved to `raw/99_Meta/guidelines/`
 
 ---
 

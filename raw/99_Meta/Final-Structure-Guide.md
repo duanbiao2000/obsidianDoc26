@@ -54,10 +54,10 @@ wiki/
 
 | MOC | 作用 | 路径 |
 |-----|------|------|
-| `MOC-Wiki` | 总入口 | `wiki/MOC-Wiki.md` |
-| `MOC-Concepts` | 概念聚合 | `wiki/concepts/MOC-Concepts.md` |
-| `MOC-Meta` | 方法/模板/Skill 聚合 | `wiki/meta/MOC-Meta.md` |
-| `MOC-Areas` | 领域聚合 | `wiki/areas/MOC-Areas.md` |
+| `MOC-Wiki` | 总入口 | `raw/30_WIKI/MOC-Wiki.md` |
+| `MOC-Concepts` | 概念聚合 | `raw/30_WIKI/concepts/MOC-Concepts.md` |
+| `MOC-Meta` | 方法/模板/Skill 聚合 | `raw/99_Meta/MOC-Meta.md` |
+| `MOC-Areas` | 领域聚合 | `raw/02_Areas/MOC-Areas.md` |
 
 ---
 
@@ -75,12 +75,12 @@ wiki/
 ### 更新 MOC
 
 ```bash
-python wiki/meta/scripts/update-moc.py
+python raw/99_Meta/scripts/update-moc.py
 ```
 
 ### 知识爆炸操作
 
-参考：`wiki/meta/guidelines/Knowledge-Explosion-Workflow.md`
+参考：`raw/99_Meta/guidelines/Knowledge-Explosion-Workflow.md`
 
 ### 新建页面规范
 

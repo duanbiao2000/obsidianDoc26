@@ -154,7 +154,7 @@ related:
 
 1. Create the `raw/` and `wiki/` directories.
 2. Move/copy all non-`30_WIKI` content into `raw/`.
-3. Create `wiki/SCHEMA.md` (copy this SOP into it).
+3. Create `raw/99_Meta/SCHEMA.md` (copy this SOP into it).
 4. Create initial `INDEX.md`, `LOG.md`, `OVERVIEW.md`.
 5. Update `HOME.md` and dashboards to point to `wiki/INDEX.md`.
 
@@ -214,7 +214,7 @@ Recommended batch strategy:
 ## 7. Conversion Prompt Template (for Claude Code)
 
 ```markdown
-You are following the Karpathy LLM Wiki SOP (see wiki/SCHEMA.md).
+You are following the Karpathy LLM Wiki SOP (see raw/99_Meta/SCHEMA.md).
 
 Task: Convert the following raw note into the wiki.
 
@@ -270,13 +270,13 @@ Raw content:
 ## 11. Next Actions (Immediate)
 
 1. Create `raw/` and `wiki/` directories.
-2. Copy this SOP into `wiki/SCHEMA.md`.
+2. Copy this SOP into `raw/99_Meta/SCHEMA.md`.
 3. Run a pilot conversion on 5 notes.
 4. Iterate on SCHEMA.md based on results.
 
 ---
 
-**This document itself will live in `wiki/meta/Karpathy-LLM-Wiki-Conversion-SOP.md` once the wiki is initialized.**
+**This document itself will live in `raw/99_Meta/Karpathy-LLM-Wiki-Conversion-SOP.md` once the wiki is initialized.**
 
 ---
 

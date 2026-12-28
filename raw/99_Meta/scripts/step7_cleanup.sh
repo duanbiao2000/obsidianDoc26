@@ -86,9 +86,7 @@ echo "--- 2. 归档合并后的原始文件 ---"
 # Collocation 原始文件
 
 for f in \
-
   "$ROOT/01_Projects/IELTS-Prep/Vocabulary/Collocation固定搭配.md" \
-
   "$ROOT/01_Projects/IELTS-Prep/Vocabulary/Collocation-的系统分类.md"; do
 
   if [[ -f "$f" ]]; then
@@ -106,9 +104,7 @@ done
 # 语域原始文件
 
 for f in \
-
   "$ROOT/02_Areas/English/Style-Register/语域切换-(Register).md" \
-
   "$ROOT/02_Areas/English/Style-Register/语域差异.md"; do
 
   if [[ -f "$f" ]]; then
@@ -126,11 +122,8 @@ done
 # grep.app 原始文件
 
 for f in \
-
   "$ROOT/02_Areas/Coding/grep.app代码搜索引擎使用策略.md" \
-
   "$ROOT/02_Areas/Coding/grep.app-使用策略.md" \
-
   "$ROOT/02_Areas/Coding/grep.app-vs-github-search.md"; do
 
   if [[ -f "$f" ]]; then
@@ -148,9 +141,7 @@ done
 # Sourcegraph 原始文件
 
 for f in \
-
   "$ROOT/02_Areas/Coding/Sourcegraph-代码搜索指南.md" \
-
   "$ROOT/02_Areas/Coding/Sourcegraph进阶.md"; do
 
   if [[ -f "$f" ]]; then
@@ -182,9 +173,7 @@ mkdir -p "$ROOT/90_Attachments/Books"
 
 
 find "$ROOT" -type f \( -name '*.pdf' -o -name '*.epub' \) \
-
   -not -path '*/90_Attachments/*' \
-
   -not -path '*/.obsidian/*' | while IFS= read -r f; do
 
   mv -v "$f" "$ROOT/90_Attachments/Books/"

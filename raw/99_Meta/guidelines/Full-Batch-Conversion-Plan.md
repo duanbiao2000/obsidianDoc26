@@ -35,7 +35,7 @@
 - All remaining files in `copilot/custom/` except the 4 already converted
 - Focus on `KM-*`, `TH-*`, `WR-*`, `RL-*`, `TD-*` series
 
-**Target Wiki Folder**: `wiki/prompts/`
+**Target Wiki Folder**: `raw/20_Prompts/`
 
 ---
 
@@ -53,7 +53,7 @@
 - `最小语言单元Track-every-step.md`
 - `纽约客既聪明又诚实的气质.md`
 
-**Target**: `wiki/areas/English/` + `wiki/concepts/`
+**Target**: `raw/02_Areas/English/` + `raw/30_WIKI/concepts/`
 
 ---
 
@@ -75,7 +75,7 @@
 - `高频串题通用框架库.md`
 - `每日口语笔记.md`
 
-**Target**: `wiki/areas/English/` + `wiki/concepts/`
+**Target**: `raw/02_Areas/English/` + `raw/30_WIKI/concepts/`
 
 ---
 
@@ -134,7 +134,7 @@ WIKI_PAGE="$2"
 STATUS="${3:-done}"
 DATE=$(date +%Y-%m-%d)
 
-echo "| \`$RAW_PATH\` | \`$WIKI_PAGE\` | $STATUS | $DATE | Batch conversion |" >> wiki/meta/Conversion-Tracker.md
+echo "| \`$RAW_PATH\` | \`$WIKI_PAGE\` | $STATUS | $DATE | Batch conversion |" >> raw/99_Meta/Conversion-Tracker.md
 
 echo "✅ Tracker updated"
 ```
@@ -151,7 +151,7 @@ BATCH_FILE="$1"
 OUTPUT="conversion-prompt-$(basename $BATCH_FILE .txt).md"
 
 cat > "$OUTPUT" << EOF
-You are following the Karpathy LLM Wiki rules in wiki/SCHEMA.md.
+You are following the Karpathy LLM Wiki rules in raw/99_Meta/SCHEMA.md.
 
 Task: Convert the following raw notes into the wiki.
 
@@ -185,14 +185,14 @@ find wiki -name "*.md" | wc -l
 
 echo ""
 echo "Files by type:"
-echo "prompts:     $(find wiki/prompts -name "*.md" 2>/dev/null | wc -l)"
-echo "concepts:    $(find wiki/concepts -name "*.md" 2>/dev/null | wc -l)"
-echo "areas:       $(find wiki/areas -name "*.md" 2>/dev/null | wc -l)"
+echo "prompts:     $(find raw/20_Prompts -name "*.md" 2>/dev/null | wc -l)"
+echo "concepts:    $(find raw/30_WIKI/concepts -name "*.md" 2>/dev/null | wc -l)"
+echo "areas:       $(find raw/02_Areas -name "*.md" 2>/dev/null | wc -l)"
 echo "sources:     $(find wiki/sources -name "*.md" 2>/dev/null | wc -l)"
 
 echo ""
 echo "Tracker status:"
-grep -E "done|pending" wiki/meta/Conversion-Tracker.md | wc -l
+grep -E "done|pending" raw/99_Meta/Conversion-Tracker.md | wc -l
 ```
 
 ---
@@ -214,6 +214,6 @@ Would you like me to:
 
 1. Generate the **detailed file list** for `Prompts-Batch-02`?
 2. Create a ready-to-use **conversion prompt** for the next batch?
-3. Generate shell scripts as actual executable files in `wiki/meta/scripts/`?
+3. Generate shell scripts as actual executable files in `raw/99_Meta/scripts/`?
 
 Just say which batch or action you want to start with.
