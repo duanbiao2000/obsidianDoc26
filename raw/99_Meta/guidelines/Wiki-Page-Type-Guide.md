@@ -8,19 +8,19 @@
 
 ## 1. Page Types Overview
 
-| Type          | Purpose                                      | Can Generate Multiple? | Recommended Location     |
-|---------------|----------------------------------------------|------------------------|--------------------------|
-| `concept`     | Reusable ideas, frameworks, principles       | Yes (strongly encouraged) | `concepts/`             |
-| `prompt`      | Ready-to-use instruction templates           | Yes                    | `prompts/`               |
-| `entity`      | People, tools, organizations, exams          | Rarely                 | `entities/`              |
-| `project`     | Specific projects with goals & timeline      | Yes                    | `projects/`              |
-| `template`    | Reusable note structures                     | Rarely                 | `templates/`             |
-| `source`      | Faithful 1:1 summary of a raw note           | Yes                    | `sources/`               |
-| `synthesis`   | Cross-source analysis & integration          | No                     | `syntheses/`             |
-| `qa`          | High-quality Q&A records                     | Rarely                 | `qa/`                    |
-| `quickref`    | Tables, lists, comparisons, cheat sheets     | Rarely                 | `quickref/`              |
-| `area`        | Domain homepage (MOC)                        | No                     | `areas/`                 |
-| `overview`    | High-level strategic summary of a domain     | No                     | `areas/` or root         |
+| Type          | Purpose                                      | Can Generate Multiple? | Recommended Location |
+|---------------|----------------------------------------------|------------------------|----------------------|
+| `concept`     | Reusable ideas, frameworks, principles       | Yes, when distinct     | `raw/30_WIKI/concepts/` |
+| `prompt`      | Ready-to-use instruction templates          | Yes, when distinct     | `raw/20_Prompts/` |
+| `entity`      | People, tools, organizations, exams          | Rarely                 | Existing Resource or Area folder |
+| `project`     | Specific projects with goals & timeline     | Yes, when distinct     | `raw/01_Projects/` |
+| `template`    | Reusable note structures                     | Rarely                 | `raw/10_Templates/` |
+| `source`      | Faithful summary of a source                 | Rarely                 | Keep with the relevant Resource |
+| `synthesis`   | Cross-source analysis & integration          | When useful            | `raw/30_WIKI/concepts/` or `raw/30_WIKI/methods/` |
+| `qa`          | High-quality Q&A records                     | Rarely                 | Relevant existing Area or Resource folder |
+| `quickref`    | Tables, lists, comparisons, cheat sheets     | Rarely                 | `raw/30_WIKI/QuickRef/` |
+| `area`        | Domain homepage (MOC)                        | No                     | Existing `raw/02_Areas/` folder |
+| `overview`    | High-level strategic summary of a domain     | No                     | Existing Area or Project folder |
 
 ---
 
@@ -72,7 +72,7 @@
 | Vocabulary / Comparison       | 1 `quickref`                               | 近义词替换表 |
 | Long Technical Note           | 1 `source` + 1 `concept`                   | 复杂系统笔记 |
 
-**Rule**: Always create at least one `concept` when the content contains reusable knowledge.
+**Rule**: Create a concept note only when it adds a distinct, reusable explanation; do not make a second copy solely to satisfy a type rule.
 
 ---
 
@@ -87,8 +87,8 @@
 
 ## 5. Version Management
 
-**Current Wiki Version**: 1.1  
-**Last Major Update**: 2026-06-29
+**Guide version**: 1.2
+**Last reviewed**: 2026-12-28
 
 ### Versioning Rules
 
@@ -104,8 +104,8 @@
 ### How to Update Version
 
 1. Update this section
-2. Update `wiki/OVERVIEW.md` with new version
-3. Announce major changes in `wiki/LOG.md`
+2. Update `raw/30_WIKI/MOC-Wiki.md` if the change affects the knowledge entry point.
+3. Record major operational changes in `raw/99_Meta/Changelog.md`.
 
 ---
 

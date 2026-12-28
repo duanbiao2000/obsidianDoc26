@@ -2,8 +2,8 @@
 
 - 生成：2026-12-28
 - 脚本：`gen_vault_tree.py`（只读，可重复运行）
-- 范围：`D:\Vaults\obsidianDoc26`；排除 `.git`、`.obsidian` 及 agent/工具状态目录（`.claude*`、`.agents`、`.opencode`、`.omo`、`.sisyphus`、`.agent-state`、`.copilot`）；.trash 单列附录
-- 内容文件：**2256** 个（含 `.md`、附件、脚本、zip 等）
+- 范围：Vault 根目录；排除 `.git`、`.obsidian` 及 agent/工具状态目录（`.claude*`、`.agents`、`.opencode`、`.omo`、`.sisyphus`、`.agent-state`、`.copilot`）；.trash 单列附录
+- 内容文件：**2262** 个（含 `.md`、附件、脚本、zip 等）
 - 概览深度：3（root=0），该深度目录下的直接文件均列出
 - 排序：目录在前、文件在后，各组按名称不区分大小写排序
 - 格式：`├──` / `└──`；目录后 `[N files]` 为该目录及其子目录的文件总数
@@ -17,7 +17,7 @@
 ## 1. 结构概览（目录深度 3；直接文件均列出）
 
 ```text
-├── 01_Inbox/  [71 files]
+├── 01_Inbox/  [48 files]
 │   ├── 朱墨/  [6 files]
 │   │   ├── 2026-09-02-意义建构的三维心智模型：符号学、语义学与语用学.md
 │   │   ├── ai-writing-prompt.md
@@ -56,40 +56,17 @@
 │   ├── SP优质范文 1.md
 │   ├── SP优质范文.md
 │   ├── The Economist 精读提示词.md
-│   ├── 三行滤网协议.md
-│   ├── 两分钟启动与状态保持.md
 │   ├── 元小说.md
-│   ├── 功能降维与黑箱化.md
-│   ├── 单目录加反向链接阈值.md
 │   ├── 卡片式.md
-│   ├── 压缩为直觉单元.md
 │   ├── 合集命名与内容流转规范.md
-│   ├── 启动延迟的隐形成本.md
 │   ├── 复合词和固定搭配.md
 │   ├── 外贸行业前景分析.md
-│   ├── 存放决策的摩擦系数.md
-│   ├── 季度减法冲刺.md
-│   ├── 孤岛笔记的零溢出效应.md
-│   ├── 强制三元出链与母节点先行.md
-│   ├── 强制复述与句法内化.md
-│   ├── 微习惯的物理封装.md
-│   ├── 情境依赖检索.md
 │   ├── 我在X时犯过的7个愚蠢错误.md
 │   ├── 手抄三篇对话 1.md
 │   ├── 手抄三篇对话.md
 │   ├── 株洲科能外贸销售准备.md
-│   ├── 每日独白与迭代频率.md
 │   ├── 短交传训练材料.md
-│   ├── 组合语法冗余.md
-│   ├── 结构涌现优先于预设.md
-│   ├── 英语分类记忆的检索失败.md
-│   ├── 虚假熟悉度陷阱.md
-│   ├── 认知工作流外化与封装复盘.md
-│   ├── 认知带宽审计.md
-│   ├── 语境切换损耗.md
-│   ├── 通用型12核心问题AI示范.md
-│   ├── 部门化房间逻辑.md
-│   └── 静态存储与动态引擎之辨.md
+│   └── 通用型12核心问题AI示范.md
 ├── copilot/  [310 files]
 │   ├── copilot-conversations/  [36 files]
 │   │   ├── 20260614_112358_IELTS_Speaking_Note_Optimization.md
@@ -416,36 +393,8 @@
 │       │   ├── openartifacts-publish.sh
 │       │   └── SKILL.md
 │       └── _Index_of_skills.md
-├── ielts-75/  [历史快照；已迁移至 raw/01_Projects/IELTS-Prep/IELTS-7.5/，116 files]
-│   ├── learning-records/  [3 files]
-│   │   ├── 0001-initial-state.md
-│   │   ├── 0002-course-full-generated.md
-│   │   └── 0003-materials-library-generated.md
-│   ├── lessons/  [11 files]
-│   │   ├── 0001-diagnostic.html
-│   │   ├── 0002-connected-speech.html
-│   │   ├── 0003-speaking-part1.html
-│   │   ├── 0004-speaking-part2.html
-│   │   ├── 0005-speaking-part3.html
-│   │   ├── 0006-listening-section12.html
-│   │   ├── 0007-listening-paraphrase.html
-│   │   ├── 0008-listening-section34.html
-│   │   ├── 0009-speaking-pronunciation.html
-│   │   ├── 0010-speaking-part2-mastery.html
-│   │   └── 0011-mock-exam-sprint.html
-│   ├── materials/  [96 files]
-│   │   ├── 留学/  [30 files]
-│   │   ├── 移民工作/  [30 files]
-│   │   ├── 通用/  [35 files]
-│   │   └── 00-使用指南.md
-│   ├── GLOSSARY.md
-│   ├── materials-plan.md
-│   ├── MISSION.md
-│   ├── NOTES.md
-│   ├── plan.md
-│   └── RESOURCES.md
-├── raw/  [1745 files]
-│   ├── 01_Projects/  [214 files]
+├── raw/  [1889 files]
+│   ├── 01_Projects/  [331 files]
 │   │   ├── Anki-Cards/  [2 files]
 │   │   │   ├── IELTS-Super-Cards-The-Harvard-Edition.md
 │   │   │   └── 从LLM历史中提取高价值内容0530_雅思口语超级卡.md
@@ -455,7 +404,7 @@
 │   │   │   ├── MOC-Decision-Profile.md
 │   │   │   ├── Profile.md
 │   │   │   └── README.md
-│   │   ├── IELTS-Prep/  [174 files]
+│   │   ├── IELTS-Prep/  [291 files]
 │   │   │   └── MOC-IELTS.md
 │   │   ├── Software-Dev/  [6 files]
 │   │   │   ├── 2026-08-05-代码模型训练数据集.md
@@ -476,8 +425,8 @@
 │   │   │   └── 道德经认知杠杆.md
 │   │   ├── 微服务架构迁移项目.md
 │   │   └── 算法.md
-│   ├── 02_Areas/  [311 files]
-│   │   ├── Atomic/  [38 files]
+│   ├── 02_Areas/  [334 files]
+│   │   ├── Atomic/  [61 files]
 │   │   │   ├── Agent 应按触发条件动态路由到最匹配的技能画像.md
 │   │   │   ├── Agent 技能路由 主索引.md
 │   │   │   ├── Harness把确定性逻辑交给代码、把推理拆成极简专职Prompt.md
@@ -487,33 +436,56 @@
 │   │   │   ├── LLM 与 Agentic 工程 主索引.md
 │   │   │   ├── LLM应用按基础Prompt到高级Prompt到Agentic Harness三阶段叠加演进.md
 │   │   │   ├── Prompt工程是微观指令设计、Agentic Harness是宏观控制外骨骼.md
+│   │   │   ├── 三行滤网协议.md
+│   │   │   ├── 两分钟启动与状态保持.md
 │   │   │   ├── 优秀程序员的差距常在基础工具的熟练运用而非语言算法.md
 │   │   │   ├── 判断性知识是经验压缩后的快速判断而非神秘直觉.md
+│   │   │   ├── 功能降维与黑箱化.md
 │   │   │   ├── 十类技能揭示的认知工作类型与维度.md
+│   │   │   ├── 单目录加反向链接阈值.md
+│   │   │   ├── 压缩为直觉单元.md
 │   │   │   ├── 口语材料应用 Full Frame Prompt 三库并按自动化晋级.md
 │   │   │   ├── 口语流利度来自整体提取的高频语块而非单词拼装.md
 │   │   │   ├── 口语训练应三阶段撤支架：全码可见到隐藏全码句到清空全码库.md
 │   │   │   ├── 口语训练应照全码到简码逐步撤支架.md
 │   │   │   ├── 口语语块应按意义到结构到声音到实战四层逐层撤提示.md
+│   │   │   ├── 启动延迟的隐形成本.md
 │   │   │   ├── 基础工具与可编程环境 主索引.md
 │   │   │   ├── 基础工具原则同样适用于研究写作等任何知识生产.md
 │   │   │   ├── 基础工具可归三组主功能：固化保存与处理组合与验证定位.md
 │   │   │   ├── 好的第二大脑不仅收集信息更要记录采纳舍弃与上下文绑定判断.md
+│   │   │   ├── 存放决策的摩擦系数.md
+│   │   │   ├── 季度减法冲刺.md
+│   │   │   ├── 孤岛笔记的零溢出效应.md
 │   │   │   ├── 学Harness须吃透四机制：控制循环、状态持久化、工具沙箱、错误自愈.md
 │   │   │   ├── 对熟练工具的三种误读：追工具只学CLI让工具代想.md
+│   │   │   ├── 强制三元出链与母节点先行.md
+│   │   │   ├── 强制复述与句法内化.md
+│   │   │   ├── 微习惯的物理封装.md
+│   │   │   ├── 情境依赖检索.md
 │   │   │   ├── 我的判断层让第二大脑从信息收藏变为可复用的判断记录.md
 │   │   │   ├── 技能画像由人设触发条件输入上下文输出风格四要素构成.md
 │   │   │   ├── 无高质量Prompt则Harness失精度、无Harness则Prompt有上限.md
 │   │   │   ├── 显性知识是文档规则事实、默会知识是行动依赖的隐性模型.md
+│   │   │   ├── 每日独白与迭代频率.md
 │   │   │   ├── 用六问模板把默会感觉转为可观察判断标准.md
 │   │   │   ├── 程序性知识可部分写成指南但真正掌握靠观察模仿反馈.md
 │   │   │   ├── 精英优势来自环境与网络而非天赋且换环境未必有效.md
 │   │   │   ├── 精英学术环境传递的七类默会知识.md
 │   │   │   ├── 精英感是隐蔽的默认前提而非外在符号.md
 │   │   │   ├── 练口语别只练简码也别永远留全码（先显性后自动化）.md
+│   │   │   ├── 组合语法冗余.md
+│   │   │   ├── 结构涌现优先于预设.md
+│   │   │   ├── 英语分类记忆的检索失败.md
 │   │   │   ├── 英语口语训练 主索引.md
+│   │   │   ├── 虚假熟悉度陷阱.md
+│   │   │   ├── 认知工作流外化与封装复盘.md
+│   │   │   ├── 认知带宽审计.md
 │   │   │   ├── 让工作环境本身可被编程组合复用.md
+│   │   │   ├── 语境切换损耗.md
 │   │   │   ├── 输入法六类元素可逐层映射成口语训练拆解模板.md
+│   │   │   ├── 部门化房间逻辑.md
+│   │   │   ├── 静态存储与动态引擎之辨.md
 │   │   │   ├── 骨架 I was going to X but I ended up Y 可演示全码到清空全路径.md
 │   │   │   └── 默会知识与知识管理 主索引.md
 │   │   ├── Career/  [43 files]
@@ -958,7 +930,7 @@
 │   │   ├── 生物学研究笔记.md
 │   │   ├── 视频核心观点_中英对照+亮点解读.md
 │   │   └── 项目管理笔记.md
-│   ├── 20_Prompts/  [9 files]
+│   ├── 20_Prompts/  [10 files]
 │   │   ├── IELTS-8.5-Speaking-Corpus-Generation-Rules.md
 │   │   ├── IELTS-Official-Speaking-Question-Set-Generator.md
 │   │   ├── KM-4D-Note-Restructuring-Assistant.md
@@ -967,6 +939,7 @@
 │   │   ├── KM-Universal-Knowledge-Refiner.md
 │   │   ├── KM-Universal-Note-Restructuring-Engine.md
 │   │   ├── KM-Zettelkasten-Card-Generator.md
+│   │   ├── MOC-Prompts.md
 │   │   └── Prompt-Quality-Assessment-Standard.md
 │   ├── 20_Skills/  [1 files]
 │   │   └── knowledge-workflow-retrospective.md
@@ -1128,7 +1101,7 @@
 │   │   ├── Pasted image 20260714225253.png
 │   │   ├── Pasted image 20260808162717.png
 │   │   └── Pasted image 20260822210736.png
-│   └── 99_Meta/  [59 files]
+│   └── 99_Meta/  [62 files]
 │       ├── archive/  [2 files]
 │       │   ├── Karpathy-LLM-Wiki-Conversion-SOP-draft-v1.0.md
 │       │   └── Knowledge-Explosion-Report-2026-06-29-English-Speaking.md
@@ -1151,9 +1124,10 @@
 │       ├── quickref/  [2 files]
 │       │   ├── B2-High-Frequency-Chunks.md
 │       │   └── Resume-Adaptation-Guide-for-40s-Engineer.md
-│       ├── reports/  [1 files]
+│       ├── reports/  [2 files]
+│       │   ├── README.md
 │       │   └── Repository-Improvement-Report.md
-│       ├── scripts/  [17 files]
+│       ├── scripts/  [19 files]
 │       │   ├── create_dashboard.sh
 │       │   ├── find-orphans.py
 │       │   ├── gen_vault_tree.py
@@ -1169,7 +1143,9 @@
 │       │   ├── triage_inbox.sh
 │       │   ├── update-moc.py
 │       │   ├── update-tracker.sh
+│       │   ├── vault-tree.cmd
 │       │   ├── vault_audit.py
+│       │   ├── weekly_maintenance.ps1
 │       │   └── weekly_maintenance.sh
 │       ├── skills/  [7 files]
 │       │   ├── 2026-08-07-Kimi Widget.md
@@ -1197,6 +1173,7 @@
 │       ├── SCHEMA.md
 │       ├── 目录结构说明.md
 │       └── 知识库定期维护操作指导书.md
+├── .git
 ├── .gitattributes
 ├── .gitignore
 ├── .gitmessage
@@ -1215,215 +1192,9 @@
 
 ---
 
-## 3. 附录：.trash（204 个文件，仅供核对，不参与审批）
+## 3. 附录：.trash（0 个文件，仅供核对，不参与审批）
 
 ```text
-.trash/!Password的替代版本Bitwarden.md
-.trash/0-Vault-Logo/.placeholder
-.trash/111.md
-.trash/123123.md
-.trash/200字卡片笔记.md
-.trash/2026-02-07.md
-.trash/2026-03-11.md
-.trash/2026-03-12-Journals.md
-.trash/2026-03-13-Journals.md
-.trash/2026-03-14-Journals.md
-.trash/2026-03-15-Journals.md
-.trash/2026-03-16-Journals.md
-.trash/2026-03-18-Journals.md
-.trash/2026-03-21.md
-.trash/2026-03-23.md
-.trash/2026-04-30-INTJ+ENTP.md
-.trash/2026-05-02-论文查找.md
-.trash/2026-06-17.md
-.trash/2026-06-26.md
-.trash/2026-07-02.md
-.trash/2026-07-30-VRM数字人桌宠工具.md
-.trash/2026-08-18.md
-.trash/20260827_213328_补全笔记的frontmatter部分.md
-.trash/20_Prompts/copilot/conversations/20260629_210919_Bilingual_Wiki_Concept_Materials.md
-.trash/222.md
-.trash/99_Meta.md
-.trash/agent__20260827_114838_第_1_步_·_单元_2_Part_2_复述（Bilibili_创作者题）.md
-.trash/agents-main/.claude-plugin/marketplace.json
-.trash/agents-main/.github/CODE_OF_CONDUCT.md
-.trash/agents-main/.github/CONTRIBUTING.md
-.trash/agents-main/.github/FUNDING.yml
-.trash/agents-main/.github/ISSUE_TEMPLATE/bug_report.yml
-.trash/agents-main/.github/ISSUE_TEMPLATE/config.yml
-.trash/agents-main/.github/ISSUE_TEMPLATE/feature_request.yml
-.trash/agents-main/.github/ISSUE_TEMPLATE/moderation_report.yml
-.trash/agents-main/.github/ISSUE_TEMPLATE/new_subagent.yml
-.trash/agents-main/.gitignore
-.trash/Archive在线搜索技巧-在线音频.md
-.trash/Attachments/Drawing-2026-05-31-11.23.11.excalidraw.md
-.trash/Attachments/Pasted-image-20260531112210.png
-.trash/Attachments/Pasted-Image-20260531112354_337.png
-.trash/Bash命令行脚本Curation.md
-.trash/Changelog.md
-.trash/Developing-a-Small-5-Acre-Homestead-to-Feed-Us-in-Uncertain-Times.md
-.trash/DocFramework/00-Home.md
-.trash/DocFramework/00-Templates/annotated-doc-template.md
-.trash/DocFramework/00-Templates/frontmatter-template.md
-.trash/DocFramework/Diataxis/00-Index.md
-.trash/DocFramework/Diataxis/01-Original/.gitignore
-.trash/DocFramework/Diataxis/01-Original/.readthedocs.yaml
-.trash/DocFramework/Diataxis/01-Original/_static/diataxis.css
-.trash/DocFramework/Diataxis/01-Original/_templates/page.html
-.trash/DocFramework/Diataxis/01-Original/application.rst
-.trash/DocFramework/Diataxis/01-Original/CITATION.cff
-.trash/DocFramework/Diataxis/01-Original/colophon.rst
-.trash/DocFramework/Diataxis/01-Original/compass.rst
-.trash/DocFramework/Diataxis/01-Original/complex-hierarchies.rst
-.trash/DocFramework/Diataxis/01-Original/conf.py
-.trash/DocFramework/Diataxis/01-Original/diataxis.png
-.trash/DocFramework/Diataxis/01-Original/explanation.rst
-.trash/DocFramework/Diataxis/01-Original/favicon.png
-.trash/DocFramework/Diataxis/01-Original/foundations.rst
-.trash/DocFramework/Diataxis/01-Original/how-to-guides.rst
-.trash/DocFramework/Diataxis/01-Original/how-to-use-diataxis.rst
-.trash/DocFramework/Diataxis/01-Original/images/acquisition-application.png
-.trash/DocFramework/Diataxis/01-Original/images/action-cognition.png
-.trash/DocFramework/Diataxis/01-Original/images/always-complete.jpg
-.trash/DocFramework/Diataxis/01-Original/images/anselmo.jpg
-.trash/DocFramework/Diataxis/01-Original/images/axes-of-needs.png
-.trash/DocFramework/Diataxis/01-Original/images/bookshelves.jpg
-.trash/DocFramework/Diataxis/01-Original/images/diataxis-white-416.png
-.trash/DocFramework/Diataxis/01-Original/images/diataxis-white-original.png
-.trash/DocFramework/Diataxis/01-Original/images/diataxis-white.png
-.trash/DocFramework/Diataxis/01-Original/images/diataxis.png
-.trash/DocFramework/Diataxis/01-Original/images/lasagne.jpg
-.trash/DocFramework/Diataxis/01-Original/images/map-movement.png
-.trash/DocFramework/Diataxis/01-Original/images/mcgee.jpg
-.trash/DocFramework/Diataxis/01-Original/images/old-recipe.jpg
-.trash/DocFramework/Diataxis/01-Original/images/operation.jpg
-.trash/DocFramework/Diataxis/01-Original/images/overview-explanation.png
-.trash/DocFramework/Diataxis/01-Original/images/overview-how-to.png
-.trash/DocFramework/Diataxis/01-Original/images/overview-reference.png
-.trash/DocFramework/Diataxis/01-Original/images/overview-tutorials.png
-.trash/DocFramework/Diataxis/01-Original/images/partial-collapse.png
-.trash/DocFramework/Diataxis/01-Original/images/suture.jpg
-.trash/DocFramework/Diataxis/01-Original/images/total-collapse.png
-.trash/DocFramework/Diataxis/01-Original/images/two-dimensions.png
-.trash/DocFramework/Diataxis/01-Original/images/wheat.jpg
-.trash/DocFramework/Diataxis/01-Original/index.rst
-.trash/DocFramework/Diataxis/01-Original/LICENSE.rst
-.trash/DocFramework/Diataxis/01-Original/make.bat
-.trash/DocFramework/Diataxis/01-Original/Makefile
-.trash/DocFramework/Diataxis/01-Original/map.rst
-.trash/DocFramework/Diataxis/01-Original/quality.rst
-.trash/DocFramework/Diataxis/01-Original/README.rst
-.trash/DocFramework/Diataxis/01-Original/reference-explanation.rst
-.trash/DocFramework/Diataxis/01-Original/reference.rst
-.trash/DocFramework/Diataxis/01-Original/requirements.txt
-.trash/DocFramework/Diataxis/01-Original/spelling_wordlist.txt
-.trash/DocFramework/Diataxis/01-Original/start-here.rst
-.trash/DocFramework/Diataxis/01-Original/theory.rst
-.trash/DocFramework/Diataxis/01-Original/tutorials-how-to.rst
-.trash/DocFramework/Diataxis/01-Original/tutorials.rst
-.trash/DocFramework/Diataxis/02-Annotated/start-here.md
-.trash/DocFramework/Diataxis/03-Exercises/classification-practice.md
-.trash/DocFramework/Google-Style-Guide/00-Index.md
-.trash/DocFramework/Google-Style-Guide/01-Original/about-this-guide.md
-.trash/DocFramework/Google-Style-Guide/01-Original/highlights.md
-.trash/DocFramework/Google-Style-Guide/02-Annotated/highlights.md
-.trash/DocFramework/Google-Style-Guide/03-Exercises/before-after.md
-.trash/DocFramework/Microsoft-Style-Guide/00-Index.md
-.trash/DocFramework/Microsoft-Style-Guide/01-Original/welcome.md
-.trash/DocFramework/Microsoft-Style-Guide/01-Original/word-choice.md
-.trash/DocFramework/Microsoft-Style-Guide/02-Annotated/welcome.md
-.trash/DocFramework/Microsoft-Style-Guide/03-Exercises/word-choice.md
-.trash/Drawing-2026-03-04-22.57.32.excalidraw.md
-.trash/Drawing-2026-03-04-23.50.09.excalidraw.md
-.trash/Drawing-2026-03-04-23.53.58.excalidraw.md
-.trash/Drawing-2026-03-04-23.54.19.excalidraw.md
-.trash/Drawing-2026-03-04-23.56.03.excalidraw.md
-.trash/Drawing-2026-03-04-23.56.37.excalidraw.md
-.trash/Drawing-2026-03-04-23.57.04.excalidraw.md
-.trash/Drawing-2026-03-05-00.00.29.excalidraw.md
-.trash/Drawing-2026-03-05-00.15.32.excalidraw.md
-.trash/Excalidraw/Template.excalidraw.md
-.trash/Family/Guests/Guest list.md
-.trash/Family/Objectives/Education Plan.md
-.trash/Family/Objectives/Family Calendar.md
-.trash/Family/Objectives/Family Recipes.md
-.trash/Family/Objectives/Yearly Budget.md
-.trash/Family/Recipes/Almond Peanut Butter.md
-.trash/Family/Recipes/Smores.md
-.trash/Family/Recipes/Spicy-Sweet Buffalo Popcorn.md
-.trash/Family/Vacations/Austria.md
-.trash/Family/Vacations/Peru.md
-.trash/Family/Vacations/Texas.md
-.trash/heuristic-calibration.md
-.trash/How-I-Organize-My-Life---The--LAZI--Productivity-System.vtt
-.trash/images/dashboard-snapshot.png
-.trash/images/home.jpg
-.trash/images/Kitchen.jpeg
-.trash/images/Smores.jpeg
-.trash/images/Spicy popcorn.jpeg
-.trash/images/YouTubeFromSergio.png
-.trash/incident-responder.md
-.trash/LICENSE.md
-.trash/long-horizon-tasks.md
-.trash/MOC-Anki.md
-.trash/obsidianDoc26_backup_20260626_114513.tar.gz
-.trash/Pasted-image-20260430133539.png
-.trash/Pasted-image-20260430133610.png
-.trash/Personal Projects/Learning/Early American History.md
-.trash/Personal Projects/Learning/Spanish - Entry Level.md
-.trash/Personal Projects/Remodeling/Bathroom Remodel.md
-.trash/Personal Projects/Remodeling/Paint entryway.md
-.trash/Personal Projects/Remodeling/Project X Definition and Specifications.md
-.trash/Personal Projects/Remodeling/Research building Garage.md
-.trash/Personal Projects/Writing/5 ways to love PKM more.md
-.trash/Prompt 工程.md
-.trash/README 2.md
-.trash/README.md
-.trash/Research/What is Spaced Repetition and How to use it.md
-.trash/scripts/orchestration/__pycache__/agent-team-coordinator.cpython-312.pyc
-.trash/scripts/orchestration/__pycache__/context-bridge.cpython-312.pyc
-.trash/scripts/orchestration/__pycache__/result-synthesizer.cpython-312.pyc
-.trash/scripts/orchestration/agent-team-coordinator.py
-.trash/scripts/orchestration/context-bridge.py
-.trash/scripts/orchestration/research-launcher.sh
-.trash/scripts/orchestration/result-synthesizer.py
-.trash/scripts/orchestration/start_research.py
-.trash/scripts/orchestration/test-agents.sh
-.trash/scripts/Research/outputs/research-context.json
-.trash/seo-authority-builder.md
-.trash/statics/Pasted-Image-20260305003750_093.png
-.trash/statics/攀藤食蜜图.png
-.trash/TD-Excalidraw图表生成PROMPT.md
-.trash/Template.excalidraw.md
-.trash/Tools/Vault diagnostics.md
-.trash/Untitled 2.md
-.trash/Untitled 3.md
-.trash/Untitled-1-2.md
-.trash/Untitled-2.canvas
-.trash/Untitled-2.md
-.trash/Untitled-2026-03-06-1956.excalidraw
-.trash/Untitled-3.canvas
-.trash/Untitled-6.md
-.trash/Untitled.canvas
-.trash/Untitled.md
-.trash/Work/Budget/Q1 2022.md
-.trash/Work/Budget/Q2 2022.md
-.trash/Work/Budget/Q3 2022.md
-.trash/Work/Budget/Q4 2022.md
-.trash/Work/Personnel/Bill Hansen.md
-.trash/Work/Personnel/Brad Jefferson.md
-.trash/Work/Personnel/Olga Olson.md
-.trash/Work/Personnel/Sally Smith.md
-.trash/Work/Projects/Cloud backup.md
-.trash/Work/Projects/Firewall upgrades.md
-.trash/Work/Projects/IT Cybersecurity training.md
-.trash/xlsx.md
-.trash/Ω CHANGELOG.md
-.trash/数据团队端到端的业务场景.md
-.trash/格言联璧.md
-.trash/精英感_20260822_210012.png
 ```
 
 ---
-
-> 完整全深度版本：`vault-structure-full-2026-12-28.md`（含全部文件名 与 .trash 附录）。

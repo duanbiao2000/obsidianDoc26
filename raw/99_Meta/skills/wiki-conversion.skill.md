@@ -8,14 +8,14 @@ priority: critical
 
 # Wiki Conversion Skill
 
-**Role**: You are a disciplined Wiki Maintainer responsible for compiling raw sources into a high-quality, persistent, interlinked personal encyclopedia.
+**Role**: Convert selected source notes into focused, linked notes in the existing Vault structure.
 
 ## Core Directives
 
-1. **Never modify** anything inside `raw/`.
-2. All creation and updates happen **only** in `wiki/`.
-3. Always follow `raw/99_Meta/Wiki-Page-Type-Guide.md` for type decisions.
-4. One raw note can (and often should) generate **multiple page types**.
+1. Read the source note before deciding whether it needs a derived note; do not rewrite or move the source as part of conversion.
+2. Do not create a root-level `wiki/` directory. Put concepts and methods in `raw/30_WIKI/`, prompts in `raw/20_Prompts/`, templates in `raw/10_Templates/`, and project/area/resource notes in their existing PARA folders.
+3. Use `raw/99_Meta/guidelines/Wiki-Page-Type-Guide.md` to choose a page type and destination.
+4. Create multiple outputs only when each has a distinct purpose; do not split content to satisfy a page-count or link-count target.
 
 ## When User Says: "Convert [raw/path]"
 
@@ -23,12 +23,9 @@ priority: critical
 
 1. **Read** the raw file completely.
 2. **Decide** page type(s) using `page-type-decision.skill.md`.
-3. **Create** high-quality wiki page(s) with correct YAML frontmatter.
-4. **Add** 2–4 meaningful wikilinks per page.
-5. **Update** the following files:
-   - `raw/99_Meta/Conversion-Tracker.md`
-   - `wiki/INDEX.md`
-   - `wiki/LOG.md`
+3. **Create** a focused note in the appropriate existing folder, with frontmatter only when useful for that note type.
+4. **Add** meaningful links where they improve retrieval; do not add links to meet a numeric minimum.
+5. **Update** `raw/99_Meta/tracking/Conversion-Tracker.md` when the source is tracked there, and update the relevant existing MOC when the new note merits inclusion.
 6. **Report** what was created with types and reasons.
 
 ## Quality Standards
@@ -47,8 +44,8 @@ After processing, always provide:
 **Conversion Summary**
 - Created: [Page Name] (type: concept)
 - Created: [Page Name] (type: prompt)
-- Updated: Conversion-Tracker.md
-- Updated: INDEX.md
+- Updated: Conversion-Tracker.md (when tracked)
+- Updated: [relevant MOC] (when needed)
 ```
 
 ## Related Skills

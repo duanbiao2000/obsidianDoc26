@@ -9,7 +9,8 @@ confidence: high
 related:
   - "[[MOC-Concepts]]"
   - "[[MOC-Meta]]"
-  - "[[MOC-Areas]]"
+  - "[[MOC-English]]"
+  - "[[MOC-Career]]"
 ---
 
 # MOC-Wiki
@@ -21,7 +22,8 @@ related:
 
 - [[MOC-Concepts]]
 - [[MOC-Meta]]
-- [[MOC-Areas]]
+- [[MOC-English]]
+- [[MOC-Career]]
 
 ## 代表性页面（高价值节点）
 
@@ -74,7 +76,7 @@ related:
 
 ```dataview
 TABLE type, tags
-FROM "wiki"
+FROM "raw/30_WIKI"
 WHERE type != null
 SORT type ASC
 ```

@@ -4,20 +4,20 @@
 gen_vault_tree.py — generate a stable, reviewable directory inventory of an Obsidian vault.
 
 Outputs (default: <vault>/raw/99_Meta/reports/):
-    vault-structure-3level-<YYYY-MM-DD>.md   overview: directories up to 3 levels + their files
+    vault-structure-L4-<YYYY-MM-DD>.md       default overview: directories up to 4 levels
     vault-structure-full-<YYYY-MM-DD>.md     full depth, all filenames, + .trash appendix
-    (for --levels N != 3 the overview is named vault-structure-L<N>-<date>.md)
+    (use --levels 3 for the compact vault-structure-3level-<date>.md)
 
 Usage:
     python3 gen_vault_tree.py
-    python3 gen_vault_tree.py --levels 3 --stdout
+    python3 gen_vault_tree.py --levels 4 --stdout
     python3 gen_vault_tree.py --vault "D:/Vaults/obsidianDoc26" --out-dir "D:/Vaults/.../reports"
     python3 gen_vault_tree.py --no-full          # only the overview
     python3 gen_vault_tree.py --no-trash          # omit the .trash appendix
 
 Defaults:
     vault  = auto-detect from this file's location (<vault>/raw/99_Meta/scripts/)
-    levels = 3
+    levels = 4
     date   = today (local)
     out    = <vault>/raw/99_Meta/reports
 
@@ -126,13 +126,13 @@ def trash_files(root: Path) -> list[str]:
 
 
 def header(date_str: str, total_files: int, levels: int,
-           include_trash: bool, vault: Path) -> list[str]:
+           include_trash: bool) -> list[str]:
     return [
         "# 仓库目录：结构报告",
         "",
         f"- 生成：{date_str}",
         "- 脚本：`gen_vault_tree.py`（只读，可重复运行）",
-        f"- 范围：`{vault}`；排除 `.git`、`.obsidian` 及 agent/工具状态目录"
+        "- 范围：Vault 根目录；排除 `.git`、`.obsidian` 及 agent/工具状态目录"
         "（`.claude*`、`.agents`、`.opencode`、`.omo`、`.sisyphus`、`.agent-state`、`.copilot`）"
         f"{'；.trash 单列附录' if include_trash else ''}",
         f"- 内容文件：**{total_files}** 个（含 `.md`、附件、脚本、zip 等）",
@@ -207,7 +207,7 @@ def build_report(root: Path, levels: int, include_full: bool, include_trash: boo
     total = sum(len(e["files"]) for e in entries.values())
     tcount = len(trash_files(root)) if include_trash else 0
 
-    parts = header(date_str, total, levels, include_trash, root)
+    parts = header(date_str, total, levels, include_trash)
     parts.extend(overview_section(entries, levels))
     if include_full:
         parts.extend(full_section(entries))
@@ -223,7 +223,7 @@ def main() -> int:
     ap.add_argument("--vault", default=None, help="vault root (default: auto-detect from script location)")
     ap.add_argument("--out-dir", default=None, help="output dir (default: <vault>/raw/99_Meta/reports)")
     ap.add_argument("--date", default=None, help="YYYY-MM-DD (default: today)")
-    ap.add_argument("--levels", type=int, default=3, help="directory depth for the overview (default: 3)")
+    ap.add_argument("--levels", type=int, default=4, help="directory depth for the overview (default: 4)")
     ap.add_argument("--no-full", action="store_true", help="only generate the overview")
     ap.add_argument("--no-trash", action="store_true", help="omit the .trash appendix")
     ap.add_argument("--stdout", action="store_true", help="print the overview to stdout instead of writing")

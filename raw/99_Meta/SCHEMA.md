@@ -1,18 +1,34 @@
-# Karpathy LLM Wiki - SCHEMA (Agent Instructions)
+# Wiki 转换规范（历史设计与当前规则）
 
-**Version**: 1.2  
-**Last Updated**: 2026-06-29  
-**Purpose**: This is the **single source of truth** for all LLM Wiki maintenance rules. Any Agent or human performing conversion work **must** follow this document.
+**Status**: The separate `wiki/` directory design below is historical and superseded.
 
-> **Critical**: Before any conversion work, load:
-> `raw/99_Meta/skills/conversion-agent.skill.md`
+> [!warning] 当前规则
+> Vault 只有一个内容根目录 `raw/`，不要创建或写入根级 `wiki/`。目录职责以
+> [[目录结构说明]] 为准；转换规则以 `raw/99_Meta/skills/wiki-conversion.skill.md`
+> 和 `raw/99_Meta/skills/conversion-agent.skill.md` 为准。
+
+## 当前输出位置
+
+- 概念与方法：`raw/30_WIKI/concepts/`、`raw/30_WIKI/methods/`
+- 速查：`raw/30_WIKI/QuickRef/`
+- 提示词：`raw/20_Prompts/`
+- 模板：`raw/10_Templates/`
+- 项目、领域与资源：分别归入 `raw/01_Projects/`、`raw/02_Areas/`、`raw/03_Resources/`
+- 转换记录：`raw/99_Meta/tracking/Conversion-Tracker.md`
+- 导航：`raw/30_WIKI/MOC-Wiki.md`、`raw/30_WIKI/concepts/MOC-Concepts.md`、
+  `raw/99_Meta/MOC-Meta.md`；领域导航使用各 Area 自己的 MOC
+
+原始笔记保持不变；只在需要时创建有明确用途的派生笔记，不为了满足旧目录树而新建分类目录。
+
+## 历史规范：独立 `wiki/` 目录方案（2026-06-29）
+
+以下内容记录旧方案，仅用于理解历史，不作为当前操作指令。
 
 ---
 
 ## Core Directive
 
-> **Vault 操作优先级**：日常捕获、归档和导航遵循根目录 `AGENTS.md` 与 `raw/99_Meta/目录结构说明.md`。
-> 本文件只约束 `raw/` 到 `wiki/` 的转换工作；不要把它解释为两套并行的长期日常知识库。
+> **Historical statement**: The original version applied only to a separate `wiki/` conversion layer. That workflow has been superseded by the current rules at the top of this file.
 
 You are the **Wiki Maintainer**.  
 Your job is to compile raw sources into a high-quality, interlinked knowledge base.

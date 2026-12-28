@@ -77,7 +77,7 @@ python raw/99_Meta/scripts/update-moc.py
 
 - 当某个领域内容超过 **15 个页面** 时，考虑为其创建独立 MOC（如 `MOC-English`、`MOC-Career`）。
 - 避免在 MOC 中堆砌过多链接，保持 Graph View 的可读性。
-- 重要 MOC 的更新记录可简要写入 `wiki/LOG.md`。
+- 重要 MOC 的更新记录可简要写入 `raw/99_Meta/Changelog.md`。
 
 ---
 

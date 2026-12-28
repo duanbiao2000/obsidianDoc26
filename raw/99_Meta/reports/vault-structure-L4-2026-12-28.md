@@ -2,8 +2,8 @@
 
 - 生成：2026-12-28
 - 脚本：`gen_vault_tree.py`（只读，可重复运行）
-- 范围：`D:\Vaults\obsidianDoc26`；排除 `.git`、`.obsidian` 及 agent/工具状态目录（`.claude*`、`.agents`、`.opencode`、`.omo`、`.sisyphus`、`.agent-state`、`.copilot`）；.trash 单列附录
-- 内容文件：**2259** 个（含 `.md`、附件、脚本、zip 等）
+- 范围：Vault 根目录；排除 `.git`、`.obsidian` 及 agent/工具状态目录（`.claude*`、`.agents`、`.opencode`、`.omo`、`.sisyphus`、`.agent-state`、`.copilot`）；.trash 单列附录
+- 内容文件：**2262** 个（含 `.md`、附件、脚本、zip 等）
 - 概览深度：4（root=0），该深度目录下的直接文件均列出
 - 排序：目录在前、文件在后，各组按名称不区分大小写排序
 - 格式：`├──` / `└──`；目录后 `[N files]` 为该目录及其子目录的文件总数
@@ -17,7 +17,7 @@
 ## 1. 结构概览（目录深度 4；直接文件均列出）
 
 ```text
-├── 01_Inbox/  [71 files]
+├── 01_Inbox/  [48 files]
 │   ├── 朱墨/  [6 files]
 │   │   ├── 2026-09-02-意义建构的三维心智模型：符号学、语义学与语用学.md
 │   │   ├── ai-writing-prompt.md
@@ -56,40 +56,17 @@
 │   ├── SP优质范文 1.md
 │   ├── SP优质范文.md
 │   ├── The Economist 精读提示词.md
-│   ├── 三行滤网协议.md
-│   ├── 两分钟启动与状态保持.md
 │   ├── 元小说.md
-│   ├── 功能降维与黑箱化.md
-│   ├── 单目录加反向链接阈值.md
 │   ├── 卡片式.md
-│   ├── 压缩为直觉单元.md
 │   ├── 合集命名与内容流转规范.md
-│   ├── 启动延迟的隐形成本.md
 │   ├── 复合词和固定搭配.md
 │   ├── 外贸行业前景分析.md
-│   ├── 存放决策的摩擦系数.md
-│   ├── 季度减法冲刺.md
-│   ├── 孤岛笔记的零溢出效应.md
-│   ├── 强制三元出链与母节点先行.md
-│   ├── 强制复述与句法内化.md
-│   ├── 微习惯的物理封装.md
-│   ├── 情境依赖检索.md
 │   ├── 我在X时犯过的7个愚蠢错误.md
 │   ├── 手抄三篇对话 1.md
 │   ├── 手抄三篇对话.md
 │   ├── 株洲科能外贸销售准备.md
-│   ├── 每日独白与迭代频率.md
 │   ├── 短交传训练材料.md
-│   ├── 组合语法冗余.md
-│   ├── 结构涌现优先于预设.md
-│   ├── 英语分类记忆的检索失败.md
-│   ├── 虚假熟悉度陷阱.md
-│   ├── 认知工作流外化与封装复盘.md
-│   ├── 认知带宽审计.md
-│   ├── 语境切换损耗.md
-│   ├── 通用型12核心问题AI示范.md
-│   ├── 部门化房间逻辑.md
-│   └── 静态存储与动态引擎之辨.md
+│   └── 通用型12核心问题AI示范.md
 ├── copilot/  [310 files]
 │   ├── copilot-conversations/  [36 files]
 │   │   ├── 20260614_112358_IELTS_Speaking_Note_Optimization.md
@@ -428,7 +405,7 @@
 │       │   ├── openartifacts-publish.sh
 │       │   └── SKILL.md
 │       └── _Index_of_skills.md
-├── raw/  [1864 files]
+├── raw/  [1889 files]
 │   ├── 01_Projects/  [331 files]
 │   │   ├── Anki-Cards/  [2 files]
 │   │   │   ├── IELTS-Super-Cards-The-Harvard-Edition.md
@@ -667,8 +644,8 @@
 │   │   │   └── 道德经认知杠杆.md
 │   │   ├── 微服务架构迁移项目.md
 │   │   └── 算法.md
-│   ├── 02_Areas/  [311 files]
-│   │   ├── Atomic/  [38 files]
+│   ├── 02_Areas/  [334 files]
+│   │   ├── Atomic/  [61 files]
 │   │   │   ├── Agent 应按触发条件动态路由到最匹配的技能画像.md
 │   │   │   ├── Agent 技能路由 主索引.md
 │   │   │   ├── Harness把确定性逻辑交给代码、把推理拆成极简专职Prompt.md
@@ -678,33 +655,56 @@
 │   │   │   ├── LLM 与 Agentic 工程 主索引.md
 │   │   │   ├── LLM应用按基础Prompt到高级Prompt到Agentic Harness三阶段叠加演进.md
 │   │   │   ├── Prompt工程是微观指令设计、Agentic Harness是宏观控制外骨骼.md
+│   │   │   ├── 三行滤网协议.md
+│   │   │   ├── 两分钟启动与状态保持.md
 │   │   │   ├── 优秀程序员的差距常在基础工具的熟练运用而非语言算法.md
 │   │   │   ├── 判断性知识是经验压缩后的快速判断而非神秘直觉.md
+│   │   │   ├── 功能降维与黑箱化.md
 │   │   │   ├── 十类技能揭示的认知工作类型与维度.md
+│   │   │   ├── 单目录加反向链接阈值.md
+│   │   │   ├── 压缩为直觉单元.md
 │   │   │   ├── 口语材料应用 Full Frame Prompt 三库并按自动化晋级.md
 │   │   │   ├── 口语流利度来自整体提取的高频语块而非单词拼装.md
 │   │   │   ├── 口语训练应三阶段撤支架：全码可见到隐藏全码句到清空全码库.md
 │   │   │   ├── 口语训练应照全码到简码逐步撤支架.md
 │   │   │   ├── 口语语块应按意义到结构到声音到实战四层逐层撤提示.md
+│   │   │   ├── 启动延迟的隐形成本.md
 │   │   │   ├── 基础工具与可编程环境 主索引.md
 │   │   │   ├── 基础工具原则同样适用于研究写作等任何知识生产.md
 │   │   │   ├── 基础工具可归三组主功能：固化保存与处理组合与验证定位.md
 │   │   │   ├── 好的第二大脑不仅收集信息更要记录采纳舍弃与上下文绑定判断.md
+│   │   │   ├── 存放决策的摩擦系数.md
+│   │   │   ├── 季度减法冲刺.md
+│   │   │   ├── 孤岛笔记的零溢出效应.md
 │   │   │   ├── 学Harness须吃透四机制：控制循环、状态持久化、工具沙箱、错误自愈.md
 │   │   │   ├── 对熟练工具的三种误读：追工具只学CLI让工具代想.md
+│   │   │   ├── 强制三元出链与母节点先行.md
+│   │   │   ├── 强制复述与句法内化.md
+│   │   │   ├── 微习惯的物理封装.md
+│   │   │   ├── 情境依赖检索.md
 │   │   │   ├── 我的判断层让第二大脑从信息收藏变为可复用的判断记录.md
 │   │   │   ├── 技能画像由人设触发条件输入上下文输出风格四要素构成.md
 │   │   │   ├── 无高质量Prompt则Harness失精度、无Harness则Prompt有上限.md
 │   │   │   ├── 显性知识是文档规则事实、默会知识是行动依赖的隐性模型.md
+│   │   │   ├── 每日独白与迭代频率.md
 │   │   │   ├── 用六问模板把默会感觉转为可观察判断标准.md
 │   │   │   ├── 程序性知识可部分写成指南但真正掌握靠观察模仿反馈.md
 │   │   │   ├── 精英优势来自环境与网络而非天赋且换环境未必有效.md
 │   │   │   ├── 精英学术环境传递的七类默会知识.md
 │   │   │   ├── 精英感是隐蔽的默认前提而非外在符号.md
 │   │   │   ├── 练口语别只练简码也别永远留全码（先显性后自动化）.md
+│   │   │   ├── 组合语法冗余.md
+│   │   │   ├── 结构涌现优先于预设.md
+│   │   │   ├── 英语分类记忆的检索失败.md
 │   │   │   ├── 英语口语训练 主索引.md
+│   │   │   ├── 虚假熟悉度陷阱.md
+│   │   │   ├── 认知工作流外化与封装复盘.md
+│   │   │   ├── 认知带宽审计.md
 │   │   │   ├── 让工作环境本身可被编程组合复用.md
+│   │   │   ├── 语境切换损耗.md
 │   │   │   ├── 输入法六类元素可逐层映射成口语训练拆解模板.md
+│   │   │   ├── 部门化房间逻辑.md
+│   │   │   ├── 静态存储与动态引擎之辨.md
 │   │   │   ├── 骨架 I was going to X but I ended up Y 可演示全码到清空全路径.md
 │   │   │   └── 默会知识与知识管理 主索引.md
 │   │   ├── Career/  [43 files]
@@ -2105,7 +2105,7 @@
 │   │   ├── Pasted image 20260714225253.png
 │   │   ├── Pasted image 20260808162717.png
 │   │   └── Pasted image 20260822210736.png
-│   └── 99_Meta/  [60 files]
+│   └── 99_Meta/  [62 files]
 │       ├── archive/  [2 files]
 │       │   ├── Karpathy-LLM-Wiki-Conversion-SOP-draft-v1.0.md
 │       │   └── Knowledge-Explosion-Report-2026-06-29-English-Speaking.md
@@ -2128,9 +2128,10 @@
 │       ├── quickref/  [2 files]
 │       │   ├── B2-High-Frequency-Chunks.md
 │       │   └── Resume-Adaptation-Guide-for-40s-Engineer.md
-│       ├── reports/  [1 files]
+│       ├── reports/  [2 files]
+│       │   ├── README.md
 │       │   └── Repository-Improvement-Report.md
-│       ├── scripts/  [18 files]
+│       ├── scripts/  [19 files]
 │       │   ├── create_dashboard.sh
 │       │   ├── find-orphans.py
 │       │   ├── gen_vault_tree.py
@@ -2148,6 +2149,7 @@
 │       │   ├── update-tracker.sh
 │       │   ├── vault-tree.cmd
 │       │   ├── vault_audit.py
+│       │   ├── weekly_maintenance.ps1
 │       │   └── weekly_maintenance.sh
 │       ├── skills/  [7 files]
 │       │   ├── 2026-08-07-Kimi Widget.md
@@ -2175,6 +2177,7 @@
 │       ├── SCHEMA.md
 │       ├── 目录结构说明.md
 │       └── 知识库定期维护操作指导书.md
+├── .git
 ├── .gitattributes
 ├── .gitignore
 ├── .gitmessage
