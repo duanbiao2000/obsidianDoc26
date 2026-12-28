@@ -34,17 +34,11 @@ BACKUP_FILE="obsidianDoc26_monthly_${MONTH}.tar.gz"
 
 
 tar -czf "$BACKUP_DIR/$BACKUP_FILE" \
-
   -C "$BACKUP_DIR" obsidianDoc26/ \
-
   --exclude='.obsidian' \
-
   --exclude='.git' \
-
   --exclude='node_modules' \
-
   --exclude='obsidianDoc26_*.tar.gz' \
-
   2>/dev/null
 
 
@@ -94,7 +88,6 @@ echo ""
 echo "  最老的20个文件（考虑永久删除）:"
 
 find "$ROOT/04_Archive" -name '*.md' -printf '%T+ %f\n' 2>/dev/null \
-
   | sort | head -20 | sed 's/^/    /'
 
 
@@ -140,9 +133,7 @@ count_added=0
 
 
 find "$ROOT" -name '*.md' \
-
   -not -path '*/.obsidian/*' \
-
   -not -path '*/90_Attachments/*' | while IFS= read -r f; do
 
 
@@ -266,13 +257,9 @@ echo "【5/6】重复文件检测（同名文件）"
 echo "  以下文件名在不同目录中重复出现:"
 
 find "$ROOT" -name '*.md' -not -path '*/.obsidian/*' \
-
   -not -path '*/04_Archive/*' \
-
   | xargs -I{} basename {} \
-
   | sort | uniq -d \
-
   | while IFS= read -r name; do
 
     echo ""
@@ -280,9 +267,7 @@ find "$ROOT" -name '*.md' -not -path '*/.obsidian/*' \
     echo "  📄 $name"
 
     find "$ROOT" -name "$name" \
-
       -not -path '*/.obsidian/*' \
-
       | sed "s|$ROOT/||" | sed 's/^/      /'
 
   done
@@ -304,7 +289,6 @@ zsh "$ROOT/99_Meta/regenerate-mocs.sh"
 
 
 find "$ROOT" -not -path '*/.obsidian/*' \
-
   | sort > "$ROOT/99_Meta/pathtree.txt"
 
 echo "  ✅ pathtree.txt 已更新"

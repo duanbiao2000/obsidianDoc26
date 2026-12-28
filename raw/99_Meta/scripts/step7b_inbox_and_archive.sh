@@ -82,9 +82,7 @@ mkdir -p "$ROOT/90_Attachments/Books"
 
 
 find "$ROOT" -type f \( -name '*.pdf' -o -name '*.epub' \) \
-
   -not -path '*/90_Attachments/*' \
-
   -not -path '*/.obsidian/*' | while IFS= read -r f; do
 
   mv -v "$f" "$ROOT/90_Attachments/Books/"
@@ -116,13 +114,9 @@ echo "--- Inbox 剩余归位 ---"
 # → PKM
 
 for f in \
-
   "Steel-man-the-core-argument.md" \
-
   "understand-one-thing.md" \
-
   "Raction-and-Feedback.md" \
-
   "突破停滞：圆圈图学习与成长指南——区分"引力问题"与"可控变量".md"; do
 
   src="$ROOT/00_Inbox/$f"
@@ -136,11 +130,8 @@ done
 # → Philosophy
 
 for f in \
-
   "Knowledge-and-Experience.md" \
-
   "Recognizing-emotional-&-behavioral-patterns.md" \
-
   "如何建立不求回报的深度连接.md"; do
 
   src="$ROOT/00_Inbox/$f"
@@ -154,9 +145,7 @@ done
 # → Career
 
 for f in \
-
   "Be-unforgettable-to-be-valuable.md" \
-
   "Stop-us-pulling-in-different-directions-and-falling-apart.md"; do
 
   src="$ROOT/00_Inbox/$f"
@@ -182,9 +171,7 @@ done
 # → IELTS General
 
 for f in \
-
   "Empirical-evidence.md" \
-
   "formative-assessment（形成性评估）.md"; do
 
   src="$ROOT/00_Inbox/$f"

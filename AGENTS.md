@@ -1,7 +1,7 @@
 # AGENTS.md — Obsidian 知识库操作守则
 
 > 本文件是本仓库（Obsidian 知识库）对 agent 的总操作守则。项目内更具体的 AGENTS.md 优先于本文件。
-> 最后更新：2026-08-27（整体加固）
+> 最后更新：2026-12-28（结构收敛与认知负荷优化）
 
 ## 0. 目录结构（以实际为准）
 
@@ -9,7 +9,7 @@
 
 ```text
 D:\MyDocs\obsidianDoc26\
-├── 01_Inbox/            ← 捕获入口：新笔记先进这里，定期清空
+├── 01_Inbox/            ← 唯一捕获入口：超过约 15 条触发分流
 ├── raw/                 ← 内容根目录
 │   ├── 01_Projects/     ← 有截止日期/明确产出的项目
 │   ├── 02_Areas/        ← 长期维护领域
@@ -22,6 +22,7 @@ D:\MyDocs\obsidianDoc26\
 │   ├── 04_Archive/      ← 已完结/一次性内容
 │   ├── 05_Journals/     ← Daily/（YYYY-MM-DD.md）+ Reflection/
 │   ├── 10_Templates/    ← 仅模板
+│   ├── 20_Prompts/      ← 可复用提示词资源入口
 │   ├── 20_Skills/       ← Skill 与知识工作流
 │   ├── 30_WIKI/         ← 长青笔记/QuickRef/Dataview/OKF/Canvas
 │   ├── 90_Attachments/  ← 全局附件
@@ -82,4 +83,4 @@ D:\MyDocs\obsidianDoc26\
 ## 更新记录
 
 - 2026-08-27：整体加固——新增目录结构（第 0 节）、阅读与检索守则、文件操作守则、Inbox 纪律；保留原 handoff 启动提醒与约定。
-- 2026-12-28：明确 `raw/` 为长期内容唯一事实来源，`wiki/` 为迁移中的转换产物，不再作为日常双入口。
+- 2026-12-28：结构收敛——旧 `wiki/` 已并入 `raw/`；根级导航补 `raw/` 前缀；可复用提示词以 `raw/20_Prompts/` 为资源入口，工具专用提示词保留在 `copilot/copilot-custom-prompts/`；导航与 Inbox 规则统一为 `01_Inbox/`。

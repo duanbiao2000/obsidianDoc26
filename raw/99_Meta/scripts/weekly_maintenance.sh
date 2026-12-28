@@ -54,7 +54,6 @@ if (( inbox_count > 15 )); then
   echo "  ⚠️  超过阈值 15，需要分流："
 
   find "$ROOT/00_Inbox" -maxdepth 1 -name '*.md' \
-
     -exec basename {} \; | sort | sed 's/^/    /'
 
 elif (( inbox_count > 0 )); then
@@ -62,7 +61,6 @@ elif (( inbox_count > 0 )); then
   echo "  ✅ 在阈值内，当前文件："
 
   find "$ROOT/00_Inbox" -maxdepth 1 -name '*.md' \
-
     -exec basename {} \; | sort | sed 's/^/    /'
 
 else
@@ -86,19 +84,13 @@ echo "【3/5】本周新增/修改（近7天）"
 echo "───────────────────────────────"
 
 find "$ROOT" -name '*.md' \
-
   -not -path '*/.obsidian/*' \
-
   -not -path '*/04_Archive/*' \
-
   -newer "$ROOT/99_Meta/pathtree.txt" \
-
   2>/dev/null | while IFS= read -r f; do
 
   printf "  %s  %s\n" \
-
     "$(date -r "$f" +%m-%d 2>/dev/null || stat -c %y "$f" | cut -c6-10)" \
-
     "$(echo "$f" | sed "s|$ROOT/||")"
 
 done | sort | tail -20
@@ -108,11 +100,8 @@ done | sort | tail -20
 echo ""
 
 echo "  本周新增总数: $(find "$ROOT" -name '*.md' \
-
   -not -path '*/.obsidian/*' \
-
   -not -path '*/04_Archive/*' \
-
   -newer "$ROOT/99_Meta/pathtree.txt" 2>/dev/null | wc -l) 个"
 
 
@@ -158,21 +147,13 @@ echo ""
 echo "  各区域文件数:"
 
 for dir in \
-
   "$ROOT/00_Inbox" \
-
   "$ROOT/01_Projects" \
-
   "$ROOT/02_Areas" \
-
   "$ROOT/03_Resources" \
-
   "$ROOT/04_Archive" \
-
   "$ROOT/05_Journals" \
-
   "$ROOT/20_Prompts" \
-
   "$ROOT/30_WIKI"; do
 
   [[ -d "$dir" ]] || continue
@@ -200,7 +181,6 @@ echo ""
 echo "【5/5】更新目录快照"
 
 find "$ROOT" -not -path '*/.obsidian/*' -not -path '*/node_modules/*' \
-
   | sort > "$ROOT/99_Meta/pathtree.txt"
 
 echo "  ✅ pathtree.txt 已更新（$TODAY）"

@@ -1,5 +1,5 @@
 ---
-banner: "![[90_Attachments/home.jpg]]"
+banner: "![[raw/90_Attachments/home.jpg]]"
 cssclasses:
   - dashboard
 banner_x: 0.5
@@ -92,11 +92,10 @@ tags:
 
 # Prompt / AI 系统
 
-- 🤖 Prompt / AI
-  - [[raw/03_Resources/Tools/Prompts技巧/MOC-Prompts|提示词资源入口]]
+ - 🤖 Prompt / AI
+  - [[raw/20_Prompts/MOC-Prompts|可复用提示词入口]]
+  - [[copilot/copilot-custom-prompts/README|Copilot 工具提示词]]
   - [[raw/30_WIKI/QuickRef/Prompt-速查|Prompt 速查]]
-  - [[raw/03_Resources/Tools/Prompts技巧/信息意群提示词设计|信息意群提示词设计]]
-  - [[raw/03_Resources/Tools/Prompts技巧/OKF-agent提示词|OKF Agent 提示词]]
   - [[raw/20_Skills/knowledge-workflow-retrospective|知识工作流复盘]]
 
 # Wiki / 参考系统
@@ -145,7 +144,7 @@ SORT file.ctime DESC
 ## 最近日志
 
 ```dataview
-LIST FROM "05_Journals/Daily"
+LIST FROM "raw/05_Journals/Daily"
 SORT file.name DESC
 LIMIT 7
 ```
@@ -171,7 +170,7 @@ LIMIT 12
 TABLE WITHOUT ID
  key AS "项目",
  length(rows) AS "笔记数"
-FROM "01_Projects"
+FROM "raw/01_Projects"
 WHERE file.ext = "md"
  AND !contains(file.folder, "Attachments")
  AND !endswith(file.name, ".excalidraw")
