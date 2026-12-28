@@ -8,7 +8,7 @@
 内容根目录是 `raw/`（PARA 结构）；`01_Inbox/` 是唯一捕获入口。`raw/` 外的根级文件（AGENTS.md、CLAUDE.md、Dashboard++.md、HOME.md）是导航/配置，不要随意删除或移动。
 
 ```text
-D:\MyDocs\obsidianDoc26\
+Vault 根目录/
 ├── 01_Inbox/            ← 唯一捕获入口：超过约 15 条触发分流
 ├── raw/                 ← 内容根目录
 │   ├── 01_Projects/     ← 有截止日期/明确产出的项目
@@ -84,3 +84,4 @@ D:\MyDocs\obsidianDoc26\
 
 - 2026-08-27：整体加固——新增目录结构（第 0 节）、阅读与检索守则、文件操作守则、Inbox 纪律；保留原 handoff 启动提醒与约定。
 - 2026-12-28：结构收敛——旧 `wiki/` 已并入 `raw/`；根级导航补 `raw/` 前缀；可复用提示词以 `raw/20_Prompts/` 为资源入口，工具专用提示词保留在 `copilot/copilot-custom-prompts/`；导航与 Inbox 规则统一为 `01_Inbox/`。
+- 2026-12-28：下一轮熵减——目录快照改为与工作区无关的逻辑根目录，移除过时机器路径提示。
