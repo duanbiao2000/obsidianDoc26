@@ -10,11 +10,11 @@ priority: critical
 
 This skill combines three specialized skills into one comprehensive agent capability.
 
-**Important**: When processing a raw note, consider whether to trigger **Knowledge Explosion** (see `wiki/meta/guidelines/Knowledge-Explosion-Workflow.md`).
+**Important**: When processing a raw note, consider whether to trigger **Knowledge Explosion** (see `raw/99_Meta/guidelines/Knowledge-Explosion-Workflow.md`).
 
 **Critical Rule**: When performing Knowledge Explosion, **you must first use `write_file` to save all generated pages to the workspace before responding to the user or generating the report.**
 
-**MOC Maintenance**: After creating new pages, consider updating the corresponding MOC files (`MOC-Concepts.md`, `MOC-Meta.md`, `MOC-Areas.md`) using the script `wiki/meta/scripts/update-moc.py`.
+**MOC Maintenance**: After creating new pages, consider updating the corresponding MOC files (`MOC-Concepts.md`, `MOC-Meta.md`, `MOC-Areas.md`) using the script `raw/99_Meta/scripts/update-moc.py`.
 
 ## 1. Core Conversion Process
 

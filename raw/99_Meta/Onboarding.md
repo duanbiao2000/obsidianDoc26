@@ -20,10 +20,10 @@
 
 | MOC | 作用 | 路径 |
 |-----|------|------|
-| **MOC-Wiki** | 整个 Wiki 的总入口 | `wiki/MOC-Wiki.md` |
-| **MOC-Concepts** | 所有核心概念的聚合 | `wiki/concepts/MOC-Concepts.md` |
-| **MOC-Meta** | 方法、模板、Skill 的聚合 | `wiki/meta/MOC-Meta.md` |
-| **MOC-Areas** | 领域级内容聚合 | `wiki/areas/MOC-Areas.md` |
+| **MOC-Wiki** | 整个 Wiki 的总入口 | `raw/30_WIKI/MOC-Wiki.md` |
+| **MOC-Concepts** | 所有核心概念的聚合 | `raw/30_WIKI/concepts/MOC-Concepts.md` |
+| **MOC-Meta** | 方法、模板、Skill 的聚合 | `raw/99_Meta/MOC-Meta.md` |
+| **MOC-Areas** | 领域级内容聚合 | `raw/02_Areas/MOC-Areas.md` |
 
 **推荐从 `MOC-Wiki.md` 开始浏览**。
 
@@ -62,12 +62,12 @@ wiki/
 ### 查看需要更新到 MOC 的页面
 
 ```bash
-python wiki/meta/scripts/update-moc.py
+python raw/99_Meta/scripts/update-moc.py
 ```
 
 ### 知识爆炸操作
 
-参考文档：`wiki/meta/guidelines/Knowledge-Explosion-Workflow.md`
+参考文档：`raw/99_Meta/guidelines/Knowledge-Explosion-Workflow.md`
 
 ### 新建页面时的注意事项
 

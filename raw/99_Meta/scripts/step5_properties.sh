@@ -178,11 +178,8 @@ while IFS= read -r f; do
 
 
 done < <(find "$ROOT" -name '*.md' \
-
   -not -path '*/.obsidian/*' \
-
   -not -path '*/node_modules/*' \
-
   -not -path '*30_WIKI/Excalidraw/Scripts/*')
 
 
@@ -210,7 +207,6 @@ mkdir -p "$ROOT/90_Attachments/Books"
 
 
 find "$ROOT" -type f \( -name '*.pdf' -o -name '*.epub' \) \
-
   -not -path '*/90_Attachments/*' | while IFS= read -r f; do
 
   mv -v "$f" "$ROOT/90_Attachments/Books/"

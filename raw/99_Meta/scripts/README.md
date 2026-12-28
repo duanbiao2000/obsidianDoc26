@@ -12,7 +12,7 @@
 
 ```bash
 cd /home/user
-python wiki/meta/scripts/update-moc.py
+python raw/99_Meta/scripts/update-moc.py
 ```
 
 **输出示例**：

@@ -70,10 +70,10 @@ wiki/
 
 | MOC | 作用 | 路径 |
 |-----|------|------|
-| `MOC-Wiki` | 总入口 | `wiki/MOC-Wiki.md` |
-| `MOC-Concepts` | 概念聚合 | `wiki/concepts/MOC-Concepts.md` |
-| `MOC-Meta` | 方法/模板/Skill 聚合 | `wiki/meta/MOC-Meta.md` |
-| `MOC-Areas` | 领域聚合 | `wiki/areas/MOC-Areas.md` |
+| `MOC-Wiki` | 总入口 | `raw/30_WIKI/MOC-Wiki.md` |
+| `MOC-Concepts` | 概念聚合 | `raw/30_WIKI/concepts/MOC-Concepts.md` |
+| `MOC-Meta` | 方法/模板/Skill 聚合 | `raw/99_Meta/MOC-Meta.md` |
+| `MOC-Areas` | 领域聚合 | `raw/02_Areas/MOC-Areas.md` |
 
 ---
 

@@ -24,7 +24,6 @@ find "$ROOT/00_Inbox" -maxdepth 1 -name '*.md' | sort | while IFS= read -r f; do
   echo "   预览:"
 
   head -5 "$f" 2>/dev/null | grep -v '^---' | grep -v '^$' \
-
     | head -3 | sed 's/^/   /'
 
   echo ""

@@ -6,7 +6,7 @@
 **Owner**: User + Agent  
 
 > **Important**: This document serves as **strategic overview and planning reference** only.  
-> For real-time agent instructions and operational rules, always refer to **`wiki/SCHEMA.md`**.
+> For real-time agent instructions and operational rules, always refer to **`raw/99_Meta/SCHEMA.md`**.
 
 ---
 
@@ -56,7 +56,7 @@ Andrej Karpathy's LLM Wiki treats notes as **source code** that an LLM **compile
 
 All type definitions and decision rules are in:
 
-→ **`wiki/meta/guidelines/Wiki-Page-Type-Guide.md`**
+→ **`raw/99_Meta/guidelines/Wiki-Page-Type-Guide.md`**
 
 ---
 
@@ -64,13 +64,13 @@ All type definitions and decision rules are in:
 
 | Batch ID | Theme                        | Priority | Status   | Target Location       |
 |----------|------------------------------|----------|----------|-----------------------|
-| **P01**  | Prompts (已完成)             | Critical | Done     | `wiki/prompts/`       |
-| **P02**  | Prompts (剩余)               | Critical | Pending  | `wiki/prompts/`       |
-| **E01**  | English Expression           | High     | Pending  | `wiki/areas/English/` |
-| **S01**  | IELTS Speaking Core          | High     | Pending  | `wiki/areas/English/` |
-| **S02**  | IELTS Speaking Advanced      | High     | Pending  | `wiki/areas/English/` |
-| **G01**  | Grammar                      | Medium   | Pending  | `wiki/concepts/`      |
-| **C01**  | Coding & Career              | Medium   | Pending  | `wiki/areas/Coding/`  |
+| **P01**  | Prompts (已完成)             | Critical | Done     | `raw/20_Prompts/`       |
+| **P02**  | Prompts (剩余)               | Critical | Pending  | `raw/20_Prompts/`       |
+| **E01**  | English Expression           | High     | Pending  | `raw/02_Areas/English/` |
+| **S01**  | IELTS Speaking Core          | High     | Pending  | `raw/02_Areas/English/` |
+| **S02**  | IELTS Speaking Advanced      | High     | Pending  | `raw/02_Areas/English/` |
+| **G01**  | Grammar                      | Medium   | Pending  | `raw/30_WIKI/concepts/`      |
+| **C01**  | Coding & Career              | Medium   | Pending  | `raw/02_Areas/Coding/`  |
 | **J01**  | Journals & Templates         | Low      | Pending  | `wiki/sources/`       |
 
 **Execution Order**:
@@ -85,8 +85,8 @@ All type definitions and decision rules are in:
 
 ## 5. Reference Documents
 
-- **Real-time Rules**: `wiki/SCHEMA.md`
-- **Type Definitions**: `wiki/meta/guidelines/Wiki-Page-Type-Guide.md`
-- **Batch Planning**: `wiki/meta/guidelines/Full-Batch-Conversion-Plan.md`
+- **Real-time Rules**: `raw/99_Meta/SCHEMA.md`
+- **Type Definitions**: `raw/99_Meta/guidelines/Wiki-Page-Type-Guide.md`
+- **Batch Planning**: `raw/99_Meta/guidelines/Full-Batch-Conversion-Plan.md`
 
 *This document serves as strategic reference only.*

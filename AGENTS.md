@@ -82,3 +82,4 @@ D:\MyDocs\obsidianDoc26\
 ## 更新记录
 
 - 2026-08-27：整体加固——新增目录结构（第 0 节）、阅读与检索守则、文件操作守则、Inbox 纪律；保留原 handoff 启动提醒与约定。
+- 2026-12-28：结构收敛——`wiki/` 并入 `raw/`（概念 → `raw/30_WIKI/concepts`，方法 → `raw/30_WIKI/methods`，提示词 → `raw/20_Prompts`，元数据/指南/模板 → `raw/99_Meta` 与 `raw/10_Templates`），`wiki/` 已删除；根级导航补 `raw/` 前缀；`.gitignore` 解决冲突标记；维护脚本统一 LF 并修复折行空行。

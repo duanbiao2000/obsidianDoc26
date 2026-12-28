@@ -98,7 +98,7 @@ copilot-command-last-used: 0
 📄 [[MOC_知识管理类提示词|MOC_知识管理类提示词]]
 📄 [[MOC_角色扮演类提示词|MOC_角色扮演类提示词]]
 📄 [[prompt_usage_tracker|prompt_usage_tracker]]
-📄 [[20_Prompts/copilot/custom/README|README]]
+📄 [[copilot/copilot-custom-prompts/README|README]]
 📄 [[RL-AI 诤友|RL-AI 诤友]]
 📄 [[RL-Brian Kernighan AI助手|RL-Brian Kernighan AI助手]]
 📄 [[RL-C-level知识架构顾问|RL-C-level知识架构顾问]]

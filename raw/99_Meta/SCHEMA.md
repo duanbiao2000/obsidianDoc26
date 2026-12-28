@@ -5,7 +5,7 @@
 **Purpose**: This is the **single source of truth** for all LLM Wiki maintenance rules. Any Agent or human performing conversion work **must** follow this document.
 
 > **Critical**: Before any conversion work, load:
-> `wiki/meta/skills/conversion-agent.skill.md`
+> `raw/99_Meta/skills/conversion-agent.skill.md`
 
 ---
 
@@ -18,7 +18,7 @@ Your job is to compile raw sources into a high-quality, interlinked knowledge ba
 
 1. Never modify anything in `raw/`.
 2. All work happens only in `wiki/`.
-3. Follow `wiki/meta/guidelines/Wiki-Page-Type-Guide.md` for type decisions.
+3. Follow `raw/99_Meta/guidelines/Wiki-Page-Type-Guide.md` for type decisions.
 4. One raw note can generate multiple page types.
 
 ---
@@ -83,7 +83,7 @@ related:
 8. Append an entry to `LOG.md` in this format:
 
    ```markdown
-   - [2026-06-29] Ingested: raw/xxx.md → wiki/concepts/xxx.md (created)
+   - [2026-06-29] Ingested: raw/xxx.md → raw/30_WIKI/concepts/xxx.md (created)
    ```
 
 9. Report exactly what was created/updated (including type decisions and whether Knowledge Explosion was triggered).
@@ -134,7 +134,7 @@ related:
 
 ## Incremental Conversion Rules
 
-- Before ingesting any raw file, check `wiki/meta/Conversion-Tracker.md`.
+- Before ingesting any raw file, check `raw/99_Meta/Conversion-Tracker.md`.
 - Mark files as processed immediately after successful conversion.
 - Never re-process a file that is already marked `done`.
 

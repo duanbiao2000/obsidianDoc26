@@ -13,14 +13,14 @@
 
 ### Step 2: Check Tracker
 
-Verify none of the files are already marked `done` in `wiki/meta/tracking/Conversion-Tracker.md`.
+Verify none of the files are already marked `done` in `raw/99_Meta/tracking/Conversion-Tracker.md`.
 
 ### Step 3: Prepare Conversion Prompt
 
 Use the following template:
 
 ```markdown
-You are following the Karpathy LLM Wiki rules in wiki/SCHEMA.md.
+You are following the Karpathy LLM Wiki rules in raw/99_Meta/SCHEMA.md.
 
 Task: Convert the following raw note(s) into the wiki.
 

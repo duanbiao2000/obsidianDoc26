@@ -66,7 +66,7 @@ related:
 
 ### Wiki 管理文档
 
-- [[wiki/meta/Changelog]]
+- [[raw/99_Meta/Changelog]]
 - [[Final-Structure-Guide]]
 - [[Onboarding]]
 
