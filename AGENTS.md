@@ -21,7 +21,7 @@ Vault 根目录/
 │   ├── 04_Archive/      ← 已完结/一次性内容
 │   ├── 05_Journals/     ← Attachments/ + Daily/（YYYY-MM-DD.md）+ Reflection/
 │   ├── 10_Templates/    ← 仅模板
-│   ├── 20_Prompts/      ← 可复用提示词资源入口
+│   ├── 20_Prompts/      ← 唯一提示词入口（Copilot/ 含工具适配版）
 │   ├── 20_Skills/       ← Skill 与知识工作流
 │   ├── 30_WIKI/         ← 长青笔记/QuickRef/Dataview/OKF/Canvas
 │   ├── 90_Attachments/  ← 全局附件
@@ -85,3 +85,4 @@ Vault 根目录/
 - 2026-12-28：结构收敛——旧 `wiki/` 已并入 `raw/`；根级导航补 `raw/` 前缀；可复用提示词以 `raw/20_Prompts/` 为资源入口，工具专用提示词保留在 `copilot/copilot-custom-prompts/`；导航与 Inbox 规则统一为 `01_Inbox/`。
 - 2026-12-28：下一轮熵减——目录快照改为与工作区无关的逻辑根目录，移除过时机器路径提示。
 - 2026-12-28：规则核查——handoff 增加 paused 状态并停止提醒；明确 Inbox 批量分流需先确认；校正目录快照。
+- 2026-12-29：提示词集中管理——所有可复用及 Copilot 适配提示词统一归入 `raw/20_Prompts/`，以 `提示词中心.md` 为唯一入口。
