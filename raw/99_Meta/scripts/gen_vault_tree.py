@@ -238,7 +238,6 @@ def main() -> int:
 
     date_str = args.date or date.today().isoformat()
     out_dir = Path(args.out_dir) if args.out_dir else root / "raw/99_Meta/reports"
-    out_dir.mkdir(parents=True, exist_ok=True)
 
     include_full = not args.no_full
     include_trash = not args.no_trash
@@ -258,6 +257,7 @@ def main() -> int:
         print(three_text)
         return 0
 
+    out_dir.mkdir(parents=True, exist_ok=True)
     three_path.write_text(three_text, encoding="utf-8", newline="\n")
     written = [three_path]
     if include_full:

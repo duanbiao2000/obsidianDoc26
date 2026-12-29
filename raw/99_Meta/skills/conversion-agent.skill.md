@@ -14,7 +14,7 @@ This skill combines three specialized skills into one comprehensive agent capabi
 
 **Critical Rule**: When performing Knowledge Explosion, **you must first use `write_file` to save all generated pages to the workspace before responding to the user or generating the report.**
 
-**MOC Maintenance**: After creating a meaningful note, consider updating the corresponding existing MOC. Concepts are indexed by `raw/30_WIKI/concepts/MOC-Concepts.md`; meta notes by `raw/99_Meta/MOC-Meta.md`; areas by the MOC inside that Area. The scanner `raw/99_Meta/scripts/update-moc.py` only reports suggestions.
+**MOC Maintenance**: After creating a meaningful note, consider updating the corresponding existing MOC. Concepts are indexed by `raw/30_WIKI/concepts/MOC-Concepts.md`; meta notes by `raw/99_Meta/MOC-Meta.md`; areas by the MOC inside that Area. The scanner `raw/99_Meta/scripts/suggest-moc-links.py` only reports suggestions.
 
 ## 1. Core Conversion Process
 

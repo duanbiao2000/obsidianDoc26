@@ -66,7 +66,7 @@ WHERE !contains(outgoing([[]]), [MOC-Concepts])
 推荐使用脚本辅助 MOC 维护：
 
 ```bash
-python raw/99_Meta/scripts/update-moc.py
+python raw/99_Meta/scripts/suggest-moc-links.py
 ```
 
 该脚本会自动扫描未被收录的新页面，并给出更新建议。

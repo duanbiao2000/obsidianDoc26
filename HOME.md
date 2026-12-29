@@ -37,6 +37,10 @@ cssclasses: [dashboard]
 
 ---
 
+![[raw/30_WIKI/Dashboard/03_Tasks]]
+
+---
+
 ![[raw/30_WIKI/Dashboard/02_Recent]]
 
 ---
@@ -58,3 +62,15 @@ cssclasses: [dashboard]
 - [[raw/30_WIKI/Dataview/总览仪表板|📊 完整仪表板]]
 - [[raw/30_WIKI/OKF/00_okf_bundle_index|🧠 OKF 概念库]]
 - [[raw/05_Journals/MOC-Journals|📓 日志主页]]
+
+## 🛠️ 维护操作
+
+- [[raw/99_Meta/scripts/README|脚本索引]] · [[raw/99_Meta/知识库定期维护操作指导书|维护指南]]
+
+**Windows 只读维护菜单**（在 Vault 根目录打开 PowerShell 运行）：
+
+```powershell
+.\raw\99_Meta\scripts\maintenance-menu.ps1
+```
+
+菜单只提供 Inbox 状态、全库审计、孤儿扫描、MOC 补链建议和目录报告预览；不会移动、修改或删除笔记。

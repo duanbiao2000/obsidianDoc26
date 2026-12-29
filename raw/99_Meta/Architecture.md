@@ -84,7 +84,7 @@ wiki/
 
 ## 5. 维护机制
 
-- 使用 `update-moc.py` 辅助发现未收录页面
+- 使用 `suggest-moc-links.py` 辅助发现未收录页面
 - 遵循 `MOC-Maintenance-Guide.md` 进行更新
 - 知识爆炸操作需严格遵守 `Knowledge-Explosion-Workflow.md`
 

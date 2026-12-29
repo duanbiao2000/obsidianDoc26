@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Scan the migrated Wiki folders and suggest missing MOC links."""
+"""Suggest missing MOC links without modifying any notes."""
 
 import re
 import sys

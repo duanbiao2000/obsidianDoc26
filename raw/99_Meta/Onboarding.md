@@ -69,7 +69,7 @@ Vault/
 ### 检查 MOC
 
 ```powershell
-py -3 .\raw\99_Meta\scripts\update-moc.py
+py -3 .\raw\99_Meta\scripts\suggest-moc-links.py
 ```
 
 该脚本只输出建议，不会自动修改 MOC。每周状态检查与目录报告使用：

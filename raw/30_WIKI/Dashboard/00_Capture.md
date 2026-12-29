@@ -5,16 +5,14 @@ created: 2026-06-26
 
 ## ✍️ 快速捕获
 
-> 💡 选中下方任一占位符 → 按 Enter 跳转新建 → 写完移入 01_Inbox
+> [!tip] 先设置一次
+> 在 Obsidian「设置 → 文件与链接」中，将「新建笔记的默认位置」设为指定文件夹 `01_Inbox`。
+> 之后按 `Ctrl+N` 即可直接在 Inbox 新建笔记。
 
-- 📝 [[01_Inbox/temp_idea|快速想法]]
-- 🎯 [[01_Inbox/temp_task|临时任务]]
-- 💬 [[01_Inbox/temp_quote|金句摘录]]
-- 🔗 [[01_Inbox/temp_link|链接收藏]]
+- [[01_Inbox/_Index_of_01_Inbox|打开 Inbox 索引]]
 
-### 终端快捷命令
+### 捕获步骤
 
-```zsh
-obsnew "标题"          # 创建带 frontmatter 的 Inbox 笔记
-obsinbox               # 查看 Inbox 状态
-obsmv 文件名 目录关键词  # 移动 Inbox 文件到目标目录
+1. 按 `Ctrl+N` 新建笔记，使用 `YYYY-MM-DD-主题` 命名。
+2. 先记录内容；不确定归属时留在 Inbox，周度维护时再分流。
+3. 如果笔记没有创建在 `01_Inbox`，在命令面板（`Ctrl+P`）搜索 `Move file`，选择移动命令并指定 Inbox。

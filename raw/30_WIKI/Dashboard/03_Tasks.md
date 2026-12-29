@@ -15,24 +15,30 @@ not done
 (due before tomorrow) OR (due today)
 sort by due
 limit 15
-本周到期
-tasks
+```
 
+### 本周到期
+
+```tasks
 not done
 due after yesterday
 due before in 7 days
 sort by due
 limit 20
-无截止日期的任务
-tasks
+```
 
+### 无截止日期的任务
+
+```tasks
 not done
 no due date
 sort by path
 limit 15
-按区域筛选
-tasks
+```
 
+### 按区域筛选
+
+```tasks
 not done
 (path includes 01_Projects) OR (path includes 02_Areas)
 group by folder
