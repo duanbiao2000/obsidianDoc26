@@ -442,6 +442,10 @@ class Vault:
 
 
 def main():
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(errors="backslashreplace")
+
     ap = argparse.ArgumentParser(description="Obsidian vault health audit (read-only).")
     ap.add_argument("--vault", default=None, help="vault root (default: vault containing this script's repo root)")
     ap.add_argument("--report", default=None, help="write a markdown report to this path")

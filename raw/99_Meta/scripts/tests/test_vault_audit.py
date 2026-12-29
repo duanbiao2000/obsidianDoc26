@@ -1,4 +1,7 @@
 import importlib.util
+import os
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -11,6 +14,19 @@ SPEC.loader.exec_module(vault_audit_module)
 
 
 class VaultAuditTests(unittest.TestCase):
+    def test_report_handles_legacy_console_encodings(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            env = os.environ.copy()
+            env["PYTHONIOENCODING"] = "ascii"
+            result = subprocess.run(
+                [sys.executable, str(SCRIPT), "--vault", temp_dir],
+                capture_output=True,
+                env=env,
+                check=False,
+            )
+
+        self.assertEqual(result.returncode, 0, result.stderr.decode("ascii", errors="replace"))
+
     def test_excludes_copilot_tool_directory_from_content_inventory(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             vault_root = Path(temp_dir)

@@ -79,7 +79,7 @@ wiki/
 ### 更新 MOC
 
 ```bash
-python raw/99_Meta/scripts/update-moc.py
+python raw/99_Meta/scripts/suggest-moc-links.py
 ```
 
 ### 知识爆炸操作
