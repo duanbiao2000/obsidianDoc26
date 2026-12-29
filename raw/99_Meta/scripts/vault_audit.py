@@ -409,7 +409,8 @@ class Vault:
         if git:
             def git_out(*args):
                 try:
-                    return subprocess.run([git, *args], cwd=self.root, capture_output=True,
+                    return subprocess.run([git, "-c", "core.fsmonitor=false", *args],
+                                          cwd=self.root, capture_output=True,
                                           text=True, timeout=20).stdout.strip()
                 except Exception:
                     return ""
@@ -442,6 +443,10 @@ class Vault:
 
 
 def main():
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(errors="backslashreplace")
+
     ap = argparse.ArgumentParser(description="Obsidian vault health audit (read-only).")
     ap.add_argument("--vault", default=None, help="vault root (default: vault containing this script's repo root)")
     ap.add_argument("--report", default=None, help="write a markdown report to this path")
@@ -495,7 +500,8 @@ def main():
             "root_pages_with_broken_links": root_bad,
         }
         print(json.dumps(out, ensure_ascii=False, indent=2, default=str))
-        return 0
+        if not args.report:
+            return 0
 
     L = []
     A = L.append
@@ -618,7 +624,7 @@ def main():
     text = "\n".join(L).replace("__DATE__", date.today().isoformat())
     if args.report:
         Path(args.report).write_text(text, encoding="utf-8")
-        print(f"report written to {args.report}")
+        print(f"report written to {args.report}", file=sys.stderr if args.json else sys.stdout)
     else:
         print(text)
     if args.strict and p0:
