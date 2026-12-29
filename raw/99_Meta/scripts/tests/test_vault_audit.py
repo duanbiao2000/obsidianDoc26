@@ -1,9 +1,11 @@
 import importlib.util
+import json
 import os
 import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 
@@ -14,6 +16,42 @@ SPEC.loader.exec_module(vault_audit_module)
 
 
 class VaultAuditTests(unittest.TestCase):
+    def test_git_audit_commands_disable_external_fsmonitor(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            vault = vault_audit_module.Vault(Path(temp_dir))
+            with mock.patch.object(vault_audit_module.shutil, "which", return_value="git"), \
+                    mock.patch.object(vault_audit_module.subprocess, "run",
+                                      return_value=mock.Mock(stdout="")) as run:
+                vault.config_hygiene()
+
+        commands = [call.args[0] for call in run.call_args_list]
+        self.assertEqual(len(commands), 2)
+        for command in commands:
+            self.assertEqual(command[1:3], ["-c", "core.fsmonitor=false"])
+
+    def test_json_and_report_writes_markdown_without_contaminating_json_stdout(self):
+        with tempfile.TemporaryDirectory(dir=SCRIPT.parents[2]) as temp_dir:
+            report_path = Path(temp_dir) / "audit.md"
+            result = subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPT),
+                    "--vault",
+                    temp_dir,
+                    "--json",
+                    "--report",
+                    str(report_path),
+                ],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIsInstance(json.loads(result.stdout), dict)
+            self.assertIn("# Vault audit", report_path.read_text(encoding="utf-8"))
+            self.assertIn("report written to", result.stderr)
+
     def test_report_handles_legacy_console_encodings(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             env = os.environ.copy()
