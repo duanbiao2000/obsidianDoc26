@@ -1,5 +1,15 @@
-$ErrorActionPreference = 'Stop'
+﻿$ErrorActionPreference = 'Stop'
 $scriptRoot = $PSScriptRoot
+
+function Write-SanitizedOutput {
+    param([object[]]$Lines)
+
+    foreach ($line in $Lines) {
+        $text = [string]$line
+        $safeText = [regex]::Replace($text, '[\x00-\x08\x0B\x0C\x0E-\x1F\x7F-\x9F]', '')
+        Write-Host $safeText
+    }
+}
 
 function Invoke-PythonCheck {
     param(
@@ -14,16 +24,83 @@ function Invoke-PythonCheck {
     }
 
     $launcher = Get-Command py -ErrorAction SilentlyContinue
-    if ($launcher) {
-        & $launcher.Source -3 $scriptPath @Arguments
-    }
-    else {
-        $python = Get-Command python -ErrorAction Stop
-        & $python.Source $scriptPath @Arguments
+    $python = Get-Command python -ErrorAction SilentlyContinue
+    if (-not $launcher -and -not $python) {
+        throw 'Python was not found. Install Python 3 or make py/python available on PATH.'
     }
 
-    if ($LASTEXITCODE -ne 0) {
-        throw "$ScriptName failed with exit code $LASTEXITCODE."
+    $previousOutputEncoding = [Console]::OutputEncoding
+    $previousPythonIoEncoding = $env:PYTHONIOENCODING
+    try {
+        [Console]::OutputEncoding = New-Object System.Text.UTF8Encoding($false)
+        $env:PYTHONIOENCODING = 'utf-8'
+
+        $interpreters = @()
+        if ($launcher) {
+            $interpreters += @{ Command = $launcher; UseLauncher = $true }
+        }
+        if ($python) {
+            $interpreters += @{ Command = $python; UseLauncher = $false }
+        }
+
+        $probeCode = 'import sys; sys.exit(0 if sys.version_info.major == 3 else 1)'
+        $interpreter = $null
+        $probeOutput = @()
+        foreach ($candidate in $interpreters) {
+            try {
+                if ($candidate.UseLauncher) {
+                    $candidateOutput = @(& $candidate.Command.Source -3 -c $probeCode 2>&1)
+                }
+                else {
+                    $candidateOutput = @(& $candidate.Command.Source -c $probeCode 2>&1)
+                }
+                $probeExitCode = $LASTEXITCODE
+            }
+            catch {
+                $candidateOutput = @($_.Exception.Message)
+                $probeExitCode = 1
+            }
+
+            if ($probeExitCode -eq 0) {
+                $interpreter = $candidate
+                break
+            }
+
+            $probeOutput += $candidateOutput
+        }
+
+        if (-not $interpreter) {
+            Write-SanitizedOutput -Lines $probeOutput
+            throw 'No usable Python 3 interpreter was found on PATH.'
+        }
+
+        try {
+            if ($interpreter.UseLauncher) {
+                $output = @(& $interpreter.Command.Source -3 $scriptPath @Arguments 2>&1)
+            }
+            else {
+                $output = @(& $interpreter.Command.Source $scriptPath @Arguments 2>&1)
+            }
+            $exitCode = $LASTEXITCODE
+        }
+        catch {
+            $output = @($_.Exception.Message)
+            $exitCode = 1
+        }
+
+        Write-SanitizedOutput -Lines $output
+        if ($exitCode -ne 0) {
+            throw "$ScriptName failed with exit code $exitCode."
+        }
+    }
+    finally {
+        [Console]::OutputEncoding = $previousOutputEncoding
+        if ($null -eq $previousPythonIoEncoding) {
+            Remove-Item Env:PYTHONIOENCODING -ErrorAction SilentlyContinue
+        }
+        else {
+            $env:PYTHONIOENCODING = $previousPythonIoEncoding
+        }
     }
 }
 
