@@ -103,5 +103,39 @@ class VaultAuditTests(unittest.TestCase):
             self.assertEqual(full_links["missing"], 6)
 
 
+    def test_escaped_alias_pipe_in_table_links_resolves(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            vault_root = Path(temp_dir)
+            folder = vault_root / "raw" / "Areas"
+            folder.mkdir(parents=True)
+            (folder / "Target.md").write_text("body", encoding="utf-8")
+            (vault_root / "HOME.md").write_text(
+                "| [[raw/Areas/Target\\|🎯 Target]] |",
+                encoding="utf-8",
+            )
+
+            links = vault_audit_module.Vault(vault_root).scan_links()
+            self.assertEqual(links["missing"], 0)
+            self.assertEqual(links["ok"], 1)
+
+    def test_note_name_containing_dot_still_resolves(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            vault_root = Path(temp_dir)
+            folder = vault_root / "raw" / "Areas"
+            folder.mkdir(parents=True)
+            (folder / "权衡一：准确性 vs. 流利度.md").write_text("body", encoding="utf-8")
+            src_note = folder / "Source.md"
+            src_note.write_text("[[权衡一：准确性 vs. 流利度]] [[权衡一：准确性 vs. 流利度|x]]", encoding="utf-8")
+
+            vault = vault_audit_module.Vault(vault_root)
+            links = vault.scan_links()
+
+            self.assertEqual(links["missing"], 0)
+            self.assertEqual(links["ok"], 2)
+            resolved, why = vault.resolve_note(src_note, "权衡一：准确性 vs. 流利度")
+            self.assertEqual(why, "ok")
+            self.assertEqual(resolved.name, "权衡一：准确性 vs. 流利度.md")
+
+
 if __name__ == "__main__":
     unittest.main()

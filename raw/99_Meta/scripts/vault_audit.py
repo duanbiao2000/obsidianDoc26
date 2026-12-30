@@ -89,6 +89,19 @@ def absolute_path(path: Path) -> Path:
     return Path(os.path.abspath(os.fspath(path)))
 
 
+def note_stem(name: str) -> str:
+    """Strip a trailing .md/.canvas extension only.
+
+    Path.stem would cut at the last dot of names such as
+    ``权衡一：准确性 vs. 流利度.md`` and break their link resolution.
+    """
+    lower = name.lower()
+    for ext in NOTE_EXTS:
+        if lower.endswith(ext):
+            return name[: -len(ext)]
+    return name
+
+
 def path_exists(path: Path) -> bool:
     try:
         os.stat(io_path(path))
@@ -145,6 +158,9 @@ def walk_files(root: Path, exclude: set[str]):
 def split_link(raw: str):
     """Return (target, anchor, alias, is_heading_only)."""
     raw = raw.strip()
+    # Obsidian escapes the alias pipe inside Markdown tables: [[target\|alias]]
+    if "\\|" in raw:
+        raw = raw.replace("\\|", "|")
     if "|" in raw:
         raw = raw.split("|", 1)[0]
     if "#" in raw:
@@ -171,7 +187,7 @@ class Vault:
         self.by_stem = defaultdict(list)
         self.by_rel = {}
         for p in self.notes:
-            self.by_stem[p.stem.lower()].append(p)
+            self.by_stem[note_stem(p.name).lower()].append(p)
             self.by_rel[str(p.relative_to(root)).lower()] = p
         self.att_by_name = defaultdict(list)
         for p in self.attachments:
@@ -202,17 +218,17 @@ class Vault:
                 return None, "out-of-scope"
         # no extension -> try .md / .canvas
         b = Path(t)
-        if b.suffix.lower() not in NOTE_EXTS:
+        has_note_ext = t.lower().endswith((".md", ".canvas"))
+        if not has_note_ext:
             for ext in (".md", ".canvas"):
-                cand = b.with_suffix(ext)
                 for base in (src.parent, self.root):
-                    c = base / cand
+                    c = base / (t + ext)
                     if path_exists(c) and c.suffix.lower() in NOTE_EXTS:
                         resolved = absolute_path(c)
                         if resolved in self.rel:
                             return resolved, "ok"
                         return None, "out-of-scope"
-        stem = Path(t).stem.lower()
+        stem = note_stem(t).lower()
         hits = self.by_stem.get(stem, [])
         if len(hits) == 1:
             return hits[0].resolve(), "ok"
