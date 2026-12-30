@@ -2,7 +2,7 @@
 title: "MOC-PKM"
 type: overview
 created: 2026-07-01
-updated: 2026-12-28
+updated: 2026-12-30
 status: active
 tags: [moc, pkm]
 confidence: medium
@@ -22,6 +22,7 @@ related:
 
 - [[认知工作流外化与封装复盘]] — 认知工作流、信息组织与英语练习相关的短笔记索引。
 - [[认知熵增管理系统]] — 认知负荷与知识库维护的长期框架。
+- [[Three-System-Workflow|三系统协作：按职责划界，不复制同一份工作]] — 用主位置、少量身份关联和有限周对账协调行动、档案与知识。
 - [[合集命名与内容流转规范]] — 内容合集按 Input / Internalize / Output & System 分层的信息架构。
 - [[Maker Zero学习笔记]] — 学习科学课程笔记（测试效应、主动回忆、长期保持）。
 - [[我在X时犯过的7个愚蠢错误]] — 反向思维问题框架的 AI 示范回答。
