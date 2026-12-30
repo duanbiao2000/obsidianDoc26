@@ -2,7 +2,7 @@
 title: "MOC-Concepts"
 type: overview
 created: 2026-07-01
-updated: 2026-07-01
+updated: 2026-12-30
 status: active
 tags: [moc, concepts]
 confidence: high
@@ -46,21 +46,7 @@ related:
 - [[Make-Yourself-Impressive]]
 - [[Minimal-Language-Unit-Tracking]]
 - [[Verb-Phrase-Mastery]]
-- [[Lexical-Chunk-System]]
-- [[Eliminate-Weak-Language]]
-- [[Make-Yourself-Impressive]]
-- [[Minimal-Language-Unit-Tracking]]
-- [[Verb-Phrase-Mastery]]
-- [[Lexical-Chunk-System]]
-- [[Eliminate-Weak-Language]]
-- [[Make-Yourself-Impressive]]
-- [[Minimal-Language-Unit-Tracking]]
-- [[Verb-Phrase-Mastery]]
-- [[Lexical-Chunk-System]]
-- [[Eliminate-Weak-Language]]
-- [[Make-Yourself-Impressive]]
-- [[Minimal-Language-Unit-Tracking]]
-- [[Verb-Phrase-Mastery]]
+- [[意义建构的三维心智模型]]
 
 ## 维护说明
 
