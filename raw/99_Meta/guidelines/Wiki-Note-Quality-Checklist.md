@@ -1,5 +1,9 @@
 # Wiki Note Quality Checklist
 
+> [!note] 适用范围
+> 本清单适用于普通 `concept` / `method` / `quickref` 等 Wiki 页。
+> 「90 概念」系列卡（`series-card`）不使用本清单的 8 字段硬性要求，改用 `Series-Card-Series-Spec.md`。
+
 **Version**: 1.0  
 **Date**: 2026-06-29  
 **Purpose**: 用于日常检查和优化 Wiki 笔记质量，确保符合 Wiki 风格。

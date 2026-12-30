@@ -52,3 +52,4 @@ After processing, always provide:
 
 - `page-type-decision.skill.md`
 - `multi-type-conversion.skill.md`
+- 90 概念系列卡：`raw/99_Meta/guidelines/Series-Card-Series-Spec.md`（series-card 类型）

@@ -21,6 +21,7 @@
 | `quickref`    | Tables, lists, comparisons, cheat sheets     | Rarely                 | `raw/30_WIKI/QuickRef/` |
 | `area`        | Domain homepage (MOC)                        | No                     | Existing `raw/02_Areas/` folder |
 | `overview`    | High-level strategic summary of a domain     | No                     | Existing Area or Project folder |
+| `series-card` | 90 概念系列的概念卡（同构模板，学习进度状态） | Yes（成系列批量）       | `raw/30_WIKI/concepts/90个*/` — 见 `Series-Card-Series-Spec.md` |
 
 ---
 
@@ -55,6 +56,9 @@
 9. **Is it a domain navigation page?**  
    → `area` (MOC) or `overview`
 
+10. **Is it a card in a 90-concept series (numbered list + fixed 7-section template)?**  
+   → `series-card`（见 `Series-Card-Series-Spec.md`）
+
 ---
 
 ## 3. Multi-Type Conversion Strategy
@@ -83,12 +87,17 @@
 - `area`: 用于构建领域导航（MOC），应包含该领域的主要概念、实体、项目链接。
 - `overview`: 用于对某个主题或领域进行战略性总结，通常由多个 `synthesis` 页面聚合而成。
 
+### `series-card`（90 概念系列）
+
+- 仅用于「90 个必须先弄懂的概念」系列：一个系列 = 90 张同构卡片 + 1 个 `00-总索引-MOC.md`。
+- 见 `Series-Card-Series-Spec.md`；不适用 `Wiki-Note-Quality-Checklist.md` 的 8 字段硬性要求。
+
 ---
 
 ## 5. Version Management
 
-**Guide version**: 1.2
-**Last reviewed**: 2026-12-28
+**Guide version**: 1.3
+**Last reviewed**: 2026-12-30
 
 ### Versioning Rules
 
@@ -98,6 +107,7 @@
 
 ### Change Log
 
+- **v1.3 (2026-12-30)**: Added `series-card` type (90 概念系列卡，指向 `Series-Card-Series-Spec.md`)
 - **v1.1 (2026-06-29)**: Added official `area` and `overview` type definitions; Introduced Skill system; Created `Wiki-Page-Type-Guide.md` v1.2
 - **v1.0 (2026-06-29)**: Initial Karpathy LLM Wiki structure; Core page types defined
 
