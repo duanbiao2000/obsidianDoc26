@@ -3,6 +3,7 @@
 .obsidian.vimrc
 
 # Claude Code
+.claude/
 .claude/cache/
 .claude/plugins/cache/
 .claude/plugins/installed_plugins.json
@@ -38,4 +39,4 @@ Desktop.ini
 *.temp
 ~$*
 __pycache__/
-*.pyc
+*.pyc.copilot/
