@@ -2,7 +2,7 @@
 title: "MOC-Wiki"
 type: overview
 created: 2026-07-01
-updated: 2026-07-01
+updated: 2026-12-30
 status: active
 tags: [moc, wiki]
 confidence: high
@@ -71,6 +71,30 @@ related:
 - [[raw/99_Meta/Changelog]]
 - [[Final-Structure-Guide]]
 - [[Onboarding]]
+
+### 知识资产与工具
+
+- [[Dataview/Weekly-Monitor]]
+- [[OKF/Knowledge-and-Experience]]
+- [[OKF/OKF-agent来源]]
+- [[OKF/Raction-and-Feedback]]
+- [[QuickRef/Codex-TUI-Keymap-速查]]
+- [[concepts/90个哲学概念/2026-09-03-理工科的哲学起步：90 个必须先弄懂的概念]]
+
+### Excalidraw 模板与脚本
+
+- [[Excalidraw/Template.excalidraw.md|Excalidraw 模板]]
+- [[Excalidraw/Drawing-2026-05-20-14.16.03.excalidraw.md|Excalidraw 示例绘图]]
+- [[Excalidraw/Scripts/Downloaded/Golden-Ratio]]
+- [[Excalidraw/Scripts/Downloaded/Mindmap-Builder]]
+- [[Excalidraw/Scripts/Downloaded/Organic-Line]]
+- [[Excalidraw/Scripts/Downloaded/Organic-Line-Legacy]]
+- [[Excalidraw/Scripts/Downloaded/Select-Elements-of-Type]]
+- [[Excalidraw/Scripts/Downloaded/Split-text-by-lines]]
+- [[Excalidraw/Scripts/Downloaded/Text-Aura]]
+- [[Excalidraw/Scripts/Downloaded/Text-to-Path]]
+- [[Excalidraw/Scripts/Downloaded/Text-to-Sticky-Notes]]
+- [[Excalidraw/Scripts/Downloaded/Uniform-size]]
 
 ## 所有页面概览
 
