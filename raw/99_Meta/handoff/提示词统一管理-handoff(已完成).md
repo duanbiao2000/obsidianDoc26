@@ -3,12 +3,12 @@ type: handoff
 task: 将项目提示词统一迁移并建立单一调用入口
 status: completed
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
-# 提示词统一管理-handoff · 从这里继续
+# 提示词统一管理 · 已归档（已完成，不再继续）
 
-> 给任何 agent：用户说"继续 提示词统一管理"时，读本文件并从「下一步」继续，不重复已完成的部分。本文件应放在 `raw/99_Meta/handoff/`，文件命名为 `<任务名>-handoff.md`。
+> 给任何 agent：本任务**已完成**（status: completed），不要接续或重复执行。仅在追溯历史时参考。原名为 `<任务名>-handoff.md`，因已完成改为 `-handoff(已完成).md`，避免被误当作可继续的 handoff。
 
 ## 当前位置
 

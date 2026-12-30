@@ -3,12 +3,14 @@ type: handoff
 task: 整理 Inbox 并修复知识库维护工具
 status: completed
 created: 2026-12-28
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
-# 项目迭代优化-handoff · 从这里继续
+# 项目迭代优化 · 已归档（已完成，不再继续）
 
 ## 当前位置
+
+> **已归档（2026-12-30）**：本 handoff 已完成，`status: completed`；文件已改名 `-handoff(已完成).md`，不再触发启动提醒，不要接续执行。
 
 - 已完成：修正 `find-orphans.py` 的 Wiki 根目录与全库入链扫描，缺失目录会明确报错；修复 `vault_audit.py` 的 Windows 长路径处理；将两个只读检查及安全边界写入当前维护文档，并添加孤儿扫描测试。测试通过；孤儿扫描列出 28 个候选。
 - 已完成：校正 `vault_audit.py` 扫描范围，排除 `copilot/` 工具与会话记录目录；为扫描到指向排除目录的链接增加 out-of-scope 计数，避免崩溃或误报。新增回归测试，孤儿扫描与审计测试通过。
