@@ -47,6 +47,13 @@ TOOL_DIRS = {
     ".git", ".omo", ".sisyphus", ".agent-state", ".claude", "copilot",
     ".claude-skills", ".opencode", ".agents", ".copilot", ".obsidian",
 }
+# Outgoing links from these content folders are templates/prompt placeholders,
+# not knowledge-graph links; skip them when computing the clean baseline.
+LINK_NOISE_PREFIXES = (
+    ("raw", "10_Templates"),
+    ("raw", "20_Prompts"),
+    ("raw", "99_Meta", "skills"),
+)
 NOTE_EXTS = {".md", ".canvas"}
 ATT_EXTS = {
     ".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".pdf", ".epub", ".zip",
@@ -144,10 +151,16 @@ def split_link(raw: str):
     return raw, "", "", False
 
 
+def is_noise_link_source(rel: Path) -> bool:
+    parts = rel.parts
+    return any(parts[:len(prefix)] == prefix for prefix in LINK_NOISE_PREFIXES)
+
+
 class Vault:
-    def __init__(self, root: Path, include_code: bool = False):
+    def __init__(self, root: Path, include_code: bool = False, include_noise_links: bool = False):
         self.root = root
         self.include_code = include_code
+        self.include_noise_links = include_noise_links
         self.files = list(walk_files(root, TOOL_DIRS))
         self.notes = [p for p in self.files if p.suffix.lower() == ".md"]
         self.canvases = [p for p in self.files if p.suffix.lower() == ".canvas"]
@@ -235,8 +248,12 @@ class Vault:
         unresolved_attachments = []
         outgoing = defaultdict(set)   # src rel -> set(dst rel)
         inbound = Counter()           # dst rel -> count
+        noise_notes_skipped = 0
 
         for n in self.content_notes:
+            if not self.include_noise_links and is_noise_link_source(n.relative_to(self.root)):
+                noise_notes_skipped += 1
+                continue
             text = read_text(n)
             if not self.include_code:
                 text = strip_code(text)
@@ -292,6 +309,7 @@ class Vault:
             "missing_by_folder": missing_by_folder,
             "ambiguous_list": ambiguous_list,
             "unresolved_attachments": unresolved_attachments,
+            "noise_notes_skipped": noise_notes_skipped,
             "outgoing": outgoing, "inbound": inbound,
         }
 
@@ -453,6 +471,8 @@ def main():
     ap.add_argument("--json", action="store_true", help="emit JSON instead of markdown")
     ap.add_argument("--strict", action="store_true", help="exit 1 on P0-class issues")
     ap.add_argument("--no-code-strip", action="store_true", help="include links inside code blocks/inline code")
+    ap.add_argument("--include-noise-links", action="store_true",
+                    help="include outgoing links from templates, prompts, and skills")
     args = ap.parse_args()
 
     # script lives at <vault>/raw/99_Meta/scripts/vault_audit.py -> vault root is 3 levels up
@@ -461,7 +481,8 @@ def main():
         print(f"vault not found: {root}", file=sys.stderr)
         return 2
 
-    v = Vault(root, include_code=args.no_code_strip)
+    v = Vault(root, include_code=args.no_code_strip,
+              include_noise_links=args.include_noise_links)
     links = v.scan_links()
     exact, dup_names = v.duplicates()
     orphans, floating = v.topology(links)
@@ -489,7 +510,7 @@ def main():
             "frontmatter": {"with": with_fm, "without": without_fm},
             "links": {k: links[k] for k in ("total", "ok", "missing", "ambiguous",
                                              "heading_only", "external", "out_of_scope", "attachments_refs",
-                                             "attachments_missing")},
+                                             "attachments_missing", "noise_notes_skipped")},
             "top_missing": links["missing_by_target"].most_common(30),
             "ambiguous": links["ambiguous_list"][:50],
             "orphans": len(orphans), "floating": len(floating),
@@ -546,6 +567,9 @@ def main():
       f"ambiguous: **{links['ambiguous']}**, heading-only: {links['heading_only']}, external: {links['external']}, "
       f"out-of-scope: {links['out_of_scope']}")
     A(f"- attachment refs: {links['attachments_refs']} (missing: {links['attachments_missing']})")
+    if links["noise_notes_skipped"]:
+        A(f"- template/prompt/skill link sources skipped: {links['noise_notes_skipped']} note(s) "
+          "(use `--include-noise-links` to include)")
     if links["missing_by_target"]:
         A("")
         A("Top missing targets (one target often explains many links):")
@@ -619,7 +643,8 @@ def main():
     A("---")
     A("")
     A("*Method: text scan with Obsidian-style resolution (source-relative → vault root → unique stem). "
-      "Code fences/inline code stripped by default; attachments and PDF anchors counted separately. "
+      "Code fences/inline code stripped by default; templates/prompts/skills are skipped as link sources "
+      "unless `--include-noise-links`; attachments and PDF anchors counted separately. "
       "Confirm in Obsidian before mass edits.*")
     text = "\n".join(L).replace("__DATE__", date.today().isoformat())
     if args.report:

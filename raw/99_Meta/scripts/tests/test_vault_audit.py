@@ -83,6 +83,25 @@ class VaultAuditTests(unittest.TestCase):
             self.assertEqual(links["missing"], 0)
             self.assertEqual(links["out_of_scope"], 1)
 
+    def test_skips_links_from_templates_prompts_and_skills_by_default(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            vault_root = Path(temp_dir)
+            for sub in ("10_Templates", "20_Prompts", "99_Meta/skills"):
+                folder = vault_root / "raw" / sub
+                folder.mkdir(parents=True, exist_ok=True)
+                (folder / "Noise.md").write_text("[[Missing Noise]]", encoding="utf-8")
+            (vault_root / "raw" / "Content.md").write_text("[[Missing Content]]", encoding="utf-8")
+
+            links = vault_audit_module.Vault(vault_root).scan_links()
+            self.assertEqual(links["noise_notes_skipped"], 3)
+            self.assertEqual(links["missing"], 1)
+            self.assertIn("missing content", links["missing_by_target"])
+            self.assertNotIn("missing noise", links["missing_by_target"])
+
+            full_links = vault_audit_module.Vault(vault_root, include_noise_links=True).scan_links()
+            self.assertEqual(full_links["noise_notes_skipped"], 0)
+            self.assertEqual(full_links["missing"], 4)
+
 
 if __name__ == "__main__":
     unittest.main()
