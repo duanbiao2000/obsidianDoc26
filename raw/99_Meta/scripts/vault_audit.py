@@ -62,7 +62,7 @@ ATT_EXTS = {
     ".mp3", ".mp4", ".base", ".docx", ".pptx", ".xlsx", ".txt", ".json",
 }
 CODE_BLOCK_RE = re.compile(r"```.*?```", re.S)
-INLINE_CODE_RE = re.compile(r"`[^`\n]*`")
+INLINE_CODE_RE = re.compile(r"(?<!`)`[^`\n]+`(?!`)")
 WIKILINK_RE = re.compile(r"\[\[([^\]]*)\]\]")
 MD_IMAGE_RE = re.compile(r"!\[[^\]]*\]\(([^)]+)\)")
 MD_LINK_RE = re.compile(r"(?<!!)\[[^\]]*\]\(([^)]+)\)")
@@ -133,7 +133,9 @@ def read_bytes(path: Path) -> bytes:
 
 
 def strip_code(text: str) -> str:
-    return CODE_BLOCK_RE.sub("", INLINE_CODE_RE.sub("", text))
+    # Fenced blocks first: an inline pass run first swallows two backticks of
+    # every ``` fence and leaks the block body into link scanning.
+    return INLINE_CODE_RE.sub("", CODE_BLOCK_RE.sub("", text))
 
 
 def read_text(path: Path) -> str:
