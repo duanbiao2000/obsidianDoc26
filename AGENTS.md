@@ -41,7 +41,7 @@ Vault 根目录/
 - 位置：`raw/99_Meta/handoff/`；命名 `<任务名>-handoff.md`（中英文均可）。
 - frontmatter 必填：`type: handoff`、`task: <一句话描述>`、`status: active|paused|completed`、`created`、`updated`。`paused` 表示保留接续信息但暂不推进，也不触发启动提醒；恢复时由用户明确提出后再改为 `active`。
 - 正文结构：当前位置 / 下一步 / 之后 / 关联文件。
-- 任务完成时把 `status` 改为 `completed` 或删除文件，提醒自动失效。
+- 任务完成时把 `status` 改为 `completed` 或删除文件，提醒自动失效；**保留文件时把文件名改为 `<任务名>-handoff(已完成).md`**（与已暂停的 `-handoff(已暂停).md` 同构），避免后续 agent 误当作可继续的 handoff。
 - 模板见 `raw/99_Meta/handoff/_模板.md`；未来任何长期任务都按此创建，agent 启动时自动发现并提醒。
 - 使用时机：预计跨多个会话/多轮执行的任务才建 handoff；一次性任务不要建。
 
@@ -61,7 +61,7 @@ Vault 根目录/
   - 归档按主题归位到 `raw/` 对应区：02_Areas 按领域、03_Resources 按资源类型、一次性内容进 04_Archive、元文档进 99_Meta。
   - 完成后汇报：移动数量 + 源→目标映射表；如有跳过（文件名不匹配）要说明原因并补办。
 - **删除**：只清理 0 字节空文件、空画布、明确的误建文件；删除前列出清单；不删除有内容的笔记（除非用户明确要求）。
-- **链接**：Obsidian wikilink 按标题解析，移动文件不破坏 [[链接]]，无需批量改写；移动后可在相关 MOC 中补充新条目。
+- **链接**：Obsidian wikilink 按标题解析，移动文件不破坏 `[[链接]]`，无需批量改写；移动后可在相关 MOC 中补充新条目。
 - **命名**：捕获笔记 `YYYY-MM-DD-主题.md`；原子笔记用「一句话主张」式标题；不建空文件。
 - **不覆盖**：修改已有笔记时优先用 patch/追加，避免整篇覆盖丢失历史（整篇重写需用户认可）。
 
@@ -105,3 +105,6 @@ Vault 根目录/
 - 2026-12-30：协同升级——目录快照校正（移除不存在的 `raw/20_Skills/`，skills 实际在 `raw/99_Meta/skills/`）；新增 Git 提交与隐私规则（第 6 节）、E 盘协同指针（第 8 节）；维护节顺延为第 7 节。
 - 2026-12-30：知识治理——新增最小元数据 schema 与 `30_WIKI` 必须从 MOC 入链规则；`MOC-Wiki` 补齐孤岛链接。
 - 2026-12-30：远端协同——用户确认 Vault GitHub 仓库为有意公开；规则改为阶段性重要更新审查后同步远端，敏感边界不放松。
+- 2026-12-30：认知减负迭代——将 §4 示例 `[[链接]]` 改为行内代码，消除审计脚本误报。
+- 2026-12-30：series-card 治理——新增 `raw/99_Meta/guidelines/Series-Card-Series-Spec.md`（90 概念系列卡生成规范）；`Wiki-Page-Type-Guide.md` v1.3 新增 `series-card` 类型；7 个系列总索引接入 `MOC-Wiki` / `MOC-Concepts`；630 张卡中 198 个悬空 wikilink 目标已去链；`Conversion-Tracker` 补记 7 个系列。
+- 2026-12-30：handoff 收尾——两个 active handoff（提示词统一管理、项目迭代优化）已在正文标为 completed，文件重命名为 `-handoff(已完成).md`（与 `-handoff(已暂停).md` 同构）；§2 补充完成后的命名约定，避免后续 agent 误接续。

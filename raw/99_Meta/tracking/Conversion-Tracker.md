@@ -17,11 +17,11 @@
 | Status    | Count |
 |-----------|-------|
 | pending   | 0     |
-| done      | 15    |
+| done      | 22（15 篇单篇转换 + 7 个 series-card 系列） |
 | skipped   | 0     |
 | in-progress | 0   |
 
-**Last Updated**: 2026-12-28
+**Last Updated**: 2026-12-30
 
 ---
 
@@ -44,6 +44,13 @@
 | `raw/02_Areas/English/Expression/How-to-make-yourself-impressive-instead-of-clear.md` | `raw/02_Areas/English/Make-Yourself-Impressive.md` | done | 2026-06-29 | English Expression Batch 01 |
 | `raw/02_Areas/English/Expression/最小语言单元Track-every-step.md` | `raw/02_Areas/English/Minimal-Language-Unit-Tracking.md` | done | 2026-06-29 | English Expression Batch 01 |
 | `raw/02_Areas/English/Expression/从交谈中引申话题.md` | `raw/30_WIKI/concepts/Topic-Extension-Technique.md` | done | 2026-06-29 | English Expression Batch 01 |
+| `raw/04_Archive/卡片式.md`（历史源，2026-09 前生成） | `raw/30_WIKI/concepts/90个哲学概念/`（90 卡 + 总索引） | done | 2026-09-03 | series-card：理工科的哲学起步 |
+| 源清单未存库（历史遗留） | `raw/30_WIKI/concepts/90个经济学概念/`（90 卡 + 总索引） | done | — | series-card：经济学起步 |
+| 源清单未存库（历史遗留） | `raw/30_WIKI/concepts/90个心理与认知概念/`（90 卡 + 总索引） | done | — | series-card：心理与认知起步 |
+| 源清单未存库（历史遗留） | `raw/30_WIKI/concepts/90个法律与治理概念/`（90 卡 + 总索引） | done | — | series-card：法律与治理起步 |
+| 源清单未存库（历史遗留） | `raw/30_WIKI/concepts/90个科技与社会概念/`（90 卡 + 总索引） | done | — | series-card：科技与社会起步 |
+| 源清单未存库（历史遗留） | `raw/30_WIKI/concepts/90个文化艺术与媒介概念/`（90 卡 + 总索引） | done | — | series-card：文化与艺术媒介起步 |
+| 源清单未存库（历史遗留） | `raw/30_WIKI/concepts/90个历史与文明概念/`（90 卡 + 总索引） | done | — | series-card：历史与文明起步 |
 
 ---
 
