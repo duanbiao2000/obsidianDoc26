@@ -702,155 +702,155 @@ Each entry is both a teaching artifact and a mirror: it shows you not just what 
 
 [[写好提示词Prompt]] ^1JVqqszB
 
-[[Prompt Engineering Research Journal]] ^FAAgidgy
+Prompt Engineering Research Journal ^FAAgidgy
 
-[[Prompt Engineering Research Journal#Prompt Engineering Research Journal|Prompt Engineering Research Journal]] ^bmBzlbU2
+Prompt Engineering Research Journal ^bmBzlbU2
 
-[[Prompt Engineering Research Journal#提示词工程研究日志|提示词工程研究日志]] ^AlUpcSXz
+提示词工程研究日志 ^AlUpcSXz
 
-[[Prompt Engineering Research Journal#📌 Meta Information|📌 Meta Information]] ^CPL0aDIt
+📌 Meta Information ^CPL0aDIt
 
-[[Prompt Engineering Research Journal#🎯 Journal Framework|🎯 Journal Framework]] ^WOkDEnjG
+🎯 Journal Framework ^WOkDEnjG
 
-[[Prompt Engineering Research Journal#Core Components|Core Components]] ^Iwie3xOl
+Core Components ^Iwie3xOl
 
-[[Prompt Engineering Research Journal#Entry 01  The Dimensional Analysis of Prompt Effectiveness|Entry 01: The Dimensional Analysis of Prompt Effectiveness]] ^7ApzDgkV
+Entry 01: The Dimensional Analysis of Prompt Effectiveness ^7ApzDgkV
 
-[[Prompt Engineering Research Journal#Research Question|Research Question]] ^3gnjn9wD
+Research Question ^3gnjn9wD
 
-[[Prompt Engineering Research Journal#Hypothesis|Hypothesis]] ^7uhlQufx
+Hypothesis ^7uhlQufx
 
-[[Prompt Engineering Research Journal#Experimentation Log|Experimentation Log]] ^VhnsKSwA
+Experimentation Log ^VhnsKSwA
 
-[[Prompt Engineering Research Journal#Experiment A  Baseline Ambiguity Test|Experiment A: Baseline Ambiguity Test]] ^Dzf7eJoe
+Experiment A: Baseline Ambiguity Test ^Dzf7eJoe
 
-[[Prompt Engineering Research Journal#Experiment B  Structural Enhancement|Experiment B: Structural Enhancement]] ^Yp7sNYOb
+Experiment B: Structural Enhancement ^Yp7sNYOb
 
-[[Prompt Engineering Research Journal#Analysis  Three-Layer Framework|Analysis: Three-Layer Framework]] ^SIi3Oh5T
+Analysis: Three-Layer Framework ^SIi3Oh5T
 
-[[Prompt Engineering Research Journal#Key Insight  The Specificity Paradox|Key Insight: The Specificity Paradox]] ^AT4sSJ8b
+Key Insight: The Specificity Paradox ^AT4sSJ8b
 
-[[Prompt Engineering Research Journal#Application to Practice|Application to Practice]] ^hhzhWUPA
+Application to Practice ^hhzhWUPA
 
-[[Prompt Engineering Research Journal#📚 Language Learning Node  "Technical Precision in Expression"|📚 Language Learning Node: "Technical Precision in Expression"]] ^ySMrBKiT
+📚 Language Learning Node: "Technical Precision in Expression" ^ySMrBKiT
 
-[[Prompt Engineering Research Journal#Entry 02  The Cookie Authentication Archaeology|Entry 02: The Cookie Authentication Archaeology]] ^GqijMICc
+Entry 02: The Cookie Authentication Archaeology ^GqijMICc
 
-[[Prompt Engineering Research Journal#Research Question|Research Question]] ^L9e2voHG
+Research Question ^L9e2voHG
 
-[[Prompt Engineering Research Journal#The Detective Work|The Detective Work]] ^PNQu9E64
+The Detective Work ^PNQu9E64
 
-[[Prompt Engineering Research Journal#Three-Tier Investigation Framework|Three-Tier Investigation Framework]] ^i0iomXu8
+Three-Tier Investigation Framework ^i0iomXu8
 
-[[Prompt Engineering Research Journal#Tier 1  Surface Symptoms|Tier 1: Surface Symptoms]] ^BUpcuLqj
+Tier 1: Surface Symptoms ^BUpcuLqj
 
-[[Prompt Engineering Research Journal#Tier 2  Dependency Mapping|Tier 2: Dependency Mapping]] ^8g8X6eXg
+Tier 2: Dependency Mapping ^8g8X6eXg
 
-[[Prompt Engineering Research Journal#Tier 3  Root Cause Isolation|Tier 3: Root Cause Isolation]] ^w91ZIHSl
+Tier 3: Root Cause Isolation ^w91ZIHSl
 
-[[Prompt Engineering Research Journal#The Leverage Point|The Leverage Point]] ^jTRfu1DV
+The Leverage Point ^jTRfu1DV
 
-[[Prompt Engineering Research Journal#📚 Language Learning Node  "Analytical Thinking in English"|📚 Language Learning Node: "Analytical Thinking in English"]] ^yEpPIIFW
+📚 Language Learning Node: "Analytical Thinking in English" ^yEpPIIFW
 
-[[Prompt Engineering Research Journal#Entry 03  Prompt Evolution  From Ambiguity to Architecture|Entry 03: Prompt Evolution: From Ambiguity to Architecture]] ^QNWxzBir
+Entry 03: Prompt Evolution: From Ambiguity to Architecture ^QNWxzBir
 
-[[Prompt Engineering Research Journal#The Evolution Trajectory|The Evolution Trajectory]] ^RzNZvQmL
+The Evolution Trajectory ^RzNZvQmL
 
-[[Prompt Engineering Research Journal#Generation 0  User's First Attempt|Generation 0: User's First Attempt]] ^aTzWsjIw
+Generation 0: User's First Attempt ^aTzWsjIw
 
-[[Prompt Engineering Research Journal#Generation 1  Claude's Hypothesis Testing|Generation 1: Claude's Hypothesis Testing]] ^XAREqqgP
+Generation 1: Claude's Hypothesis Testing ^XAREqqgP
 
-[[Prompt Engineering Research Journal#Generation 2  Framework-Based Prompting|Generation 2: Framework-Based Prompting]] ^5HIfnmpQ
+Generation 2: Framework-Based Prompting ^5HIfnmpQ
 
-[[Prompt Engineering Research Journal#Generation 3  Architectural Prompting|Generation 3: Architectural Prompting]] ^EEu0sVzI
+Generation 3: Architectural Prompting ^EEu0sVzI
 
-[[Prompt Engineering Research Journal#Meta-Learning  Why This Matters|Meta-Learning: Why This Matters]] ^r7ndCDgq
+Meta-Learning: Why This Matters ^r7ndCDgq
 
-[[Prompt Engineering Research Journal#📚 Language Learning Node  "Sophisticated Discourse Patterns"|📚 Language Learning Node: "Sophisticated Discourse Patterns"]] ^rZYCfz6g
+📚 Language Learning Node: "Sophisticated Discourse Patterns" ^rZYCfz6g
 
-[[Prompt Engineering Research Journal#Entry 04  The Thumbnail Format Negotiation — When Perfect Isn't Available|Entry 04: The Thumbnail Format Negotiation — When Perfect Isn't Available]] ^KoOI8O97
+Entry 04: The Thumbnail Format Negotiation — When Perfect Isn't Available ^KoOI8O97
 
-[[Prompt Engineering Research Journal#The Question|The Question]] ^HgK5n7TE
+The Question ^HgK5n7TE
 
-[[Prompt Engineering Research Journal#The Analysis Landscape|The Analysis Landscape]] ^nxcocN9J
+The Analysis Landscape ^nxcocN9J
 
-[[Prompt Engineering Research Journal#Three-Option Framework|Three-Option Framework]] ^dkfNShjL
+Three-Option Framework ^dkfNShjL
 
-[[Prompt Engineering Research Journal#Option A  Optimism (Unsupported)|Option A: Optimism (Unsupported)]] ^YkzdkTvA
+Option A: Optimism (Unsupported) ^YkzdkTvA
 
-[[Prompt Engineering Research Journal#Option B  Perfectionism (Over-engineered)|Option B: Perfectionism (Over-engineered)]] ^bDYfqF1i
+Option B: Perfectionism (Over-engineered) ^bDYfqF1i
 
-[[Prompt Engineering Research Journal#Option C  Pragmatism (Recommended)|Option C: Pragmatism (Recommended)]] ^b4j8QCsn
+Option C: Pragmatism (Recommended) ^b4j8QCsn
 
-[[Prompt Engineering Research Journal#The Meta-Lesson|The Meta-Lesson]] ^uUhWKyFU
+The Meta-Lesson ^uUhWKyFU
 
-[[Prompt Engineering Research Journal#📚 Language Learning Node  "Navigating Pragmatic Communication"|📚 Language Learning Node: "Navigating Pragmatic Communication"]] ^iurMeEqW
+📚 Language Learning Node: "Navigating Pragmatic Communication" ^iurMeEqW
 
-[[Prompt Engineering Research Journal#Entry 05  The Encoding Crisis — System Assumptions and Invisible Failures|Entry 05: The Encoding Crisis — System Assumptions and Invisible Failures]] ^mT3zcOwF
+Entry 05: The Encoding Crisis — System Assumptions and Invisible Failures ^mT3zcOwF
 
-[[Prompt Engineering Research Journal#The Problem  A Single Byte Breaks Everything|The Problem: A Single Byte Breaks Everything]] ^OTSsc43s
+The Problem: A Single Byte Breaks Everything ^OTSsc43s
 
-[[Prompt Engineering Research Journal#Root Cause Analysis|Root Cause Analysis]] ^EFlUkAEo
+Root Cause Analysis ^EFlUkAEo
 
-[[Prompt Engineering Research Journal#The Broader Principle|The Broader Principle]] ^UoAPYSpq
+The Broader Principle ^UoAPYSpq
 
-[[Prompt Engineering Research Journal#Prevention Strategy|Prevention Strategy]] ^X6Qa9Hqh
+Prevention Strategy ^X6Qa9Hqh
 
-[[Prompt Engineering Research Journal#📚 Language Learning Node  "Technical Communication for Non-Technical Users"|📚 Language Learning Node: "Technical Communication for Non-Technical Users"]] ^DkhYKiwd
+📚 Language Learning Node: "Technical Communication for Non-Technical Users" ^DkhYKiwd
 
-[[Prompt Engineering Research Journal#🔄 The Meta-Loop  How This Journal Improves Prompting|🔄 The Meta-Loop: How This Journal Improves Prompting]] ^oXasW6pj
+🔄 The Meta-Loop: How This Journal Improves Prompting ^oXasW6pj
 
-[[Prompt Engineering Research Journal#Pattern Recognition Cycle|Pattern Recognition Cycle]] ^MSHuAe2x
+Pattern Recognition Cycle ^MSHuAe2x
 
-[[Prompt Engineering Research Journal#Examples of How This Journal Improves Your Prompts|Examples of How This Journal Improves Your Prompts]] ^HZ8MKjAc
+Examples of How This Journal Improves Your Prompts ^HZ8MKjAc
 
-[[Prompt Engineering Research Journal#Before This Journal |Before This Journal:]] ^wxOVahZM
+Before This Journal: ^wxOVahZM
 
-[[Prompt Engineering Research Journal#After Studying Entry 02 |After Studying Entry 02:]] ^YOBIaSKS
+After Studying Entry 02: ^YOBIaSKS
 
-[[Prompt Engineering Research Journal#📊 Retroactive Value  Measuring Journal Impact|📊 Retroactive Value: Measuring Journal Impact]] ^xgwoYEsC
+📊 Retroactive Value: Measuring Journal Impact ^xgwoYEsC
 
-[[Prompt Engineering Research Journal#Knowledge Leverage|Knowledge Leverage]] ^Zez9Gs4J
+Knowledge Leverage ^Zez9Gs4J
 
-[[Prompt Engineering Research Journal#Compounding Returns|Compounding Returns]] ^tPC7cRmx
+Compounding Returns ^tPC7cRmx
 
-[[Prompt Engineering Research Journal#🎓 Prompt Excellence  The Doctoral Checklist|🎓 Prompt Excellence: The Doctoral Checklist]] ^6yfNCcsf
+🎓 Prompt Excellence: The Doctoral Checklist ^6yfNCcsf
 
-[[Prompt Engineering Research Journal#Pre-Writing Phase|Pre-Writing Phase]] ^uxmnVJ7m
+Pre-Writing Phase ^uxmnVJ7m
 
-[[Prompt Engineering Research Journal#Structure Phase|Structure Phase]] ^zzEY6hrE
+Structure Phase ^zzEY6hrE
 
-[[Prompt Engineering Research Journal#Clarity Phase|Clarity Phase]] ^wx9nnxYP
+Clarity Phase ^wx9nnxYP
 
-[[Prompt Engineering Research Journal#Meta Phase|Meta Phase]] ^b1IQKvDy
+Meta Phase ^b1IQKvDy
 
-[[Prompt Engineering Research Journal#Language Learning Phase|Language Learning Phase]] ^qS5Y0F5D
+Language Learning Phase ^qS5Y0F5D
 
-[[Prompt Engineering Research Journal#🌱 Future Development Nodes|🌱 Future Development Nodes]] ^rpFKlCpP
+🌱 Future Development Nodes ^rpFKlCpP
 
-[[Prompt Engineering Research Journal#Topics for Future Entries|Topics for Future Entries]] ^SGFQYmEM
+Topics for Future Entries ^SGFQYmEM
 
-[[Prompt Engineering Research Journal#Language Mastery Trajectory|Language Mastery Trajectory]] ^TPcOQtXy
+Language Mastery Trajectory ^TPcOQtXy
 
-[[Prompt Engineering Research Journal#💾 Personal Reflection  Why This Matters|💾 Personal Reflection: Why This Matters]] ^rPgHmvUU
+💾 Personal Reflection: Why This Matters ^rPgHmvUU
 
-[[Prompt Engineering Research Journal#📖 How to Use This Journal Going Forward|📖 How to Use This Journal Going Forward]] ^ZvWXigyo
+📖 How to Use This Journal Going Forward ^ZvWXigyo
 
-[[Prompt Engineering Research Journal#For Problem-Solving|For Problem-Solving]] ^2UClgU86
+For Problem-Solving ^2UClgU86
 
-[[Prompt Engineering Research Journal#For Language Growth|For Language Growth]] ^F48HFvP0
+For Language Growth ^F48HFvP0
 
-[[Prompt Engineering Research Journal#For Prompt Engineering Mastery|For Prompt Engineering Mastery]] ^v5i7u2rM
+For Prompt Engineering Mastery ^v5i7u2rM
 
-[[Prompt Engineering Research Journal#🔗 Related Resources & Cross-References|🔗 Related Resources & Cross-References]] ^5MpTTshc
+🔗 Related Resources & Cross-References ^5MpTTshc
 
-[[Prompt Engineering Research Journal#Appendix A  Quick Reference — Language Learning Taxonomy|Appendix A: Quick Reference — Language Learning Taxonomy]] ^LtCL5LJR
+Appendix A: Quick Reference — Language Learning Taxonomy ^LtCL5LJR
 
 ## Element Links
 
-lh6booX1: [[Prompt Engineering Research Journal#Core Components]]
+lh6booX1: Core Components
 
-ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancement]]
+ItAW0hgn: Experiment B Structural Enhancement
 
 %%
 
@@ -1025,7 +1025,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Prompt Engineering Research Journal",
-   "rawText": "[[Prompt Engineering Research Journal]]",
+   "rawText": "Prompt Engineering Research Journal",
    "lineHeight": 1.25,
    "autoResize": false,
    "customData": {
@@ -1209,7 +1209,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Prompt Engineering Research Journal",
-   "rawText": "[[Prompt Engineering Research Journal#Prompt Engineering Research Journal|Prompt Engineering Research Journal]]",
+   "rawText": "Prompt Engineering Research Journal",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -1329,7 +1329,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍提示词工程研究日志",
-   "rawText": "[[Prompt Engineering Research Journal#提示词工程研究日志|提示词工程研究日志]]",
+   "rawText": "提示词工程研究日志",
    "lineHeight": 1.25,
    "autoResize": true,
    "index": "b5v",
@@ -1450,7 +1450,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍📌 Meta Information",
-   "rawText": "[[Prompt Engineering Research Journal#📌 Meta Information|📌 Meta Information]]",
+   "rawText": "📌 Meta Information",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -1573,7 +1573,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍🎯 Journal Framework",
-   "rawText": "[[Prompt Engineering Research Journal#🎯 Journal Framework|🎯 Journal Framework]]",
+   "rawText": "🎯 Journal Framework",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -1694,7 +1694,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Core Components",
-   "rawText": "[[Prompt Engineering Research Journal#Core Components|Core Components]]",
+   "rawText": "Core Components",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -1842,7 +1842,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Entry 01: The Dimensional Analysis of Prompt Effectiveness",
-   "rawText": "[[Prompt Engineering Research Journal#Entry 01  The Dimensional Analysis of Prompt Effectiveness|Entry 01: The Dimensional Analysis of Prompt Effectiveness]]",
+   "rawText": "Entry 01: The Dimensional Analysis of Prompt Effectiveness",
    "lineHeight": 1.25,
    "autoResize": false,
    "customData": {
@@ -1962,7 +1962,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Research Question",
-   "rawText": "[[Prompt Engineering Research Journal#Research Question|Research Question]]",
+   "rawText": "Research Question",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -2082,7 +2082,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Hypothesis",
-   "rawText": "[[Prompt Engineering Research Journal#Hypothesis|Hypothesis]]",
+   "rawText": "Hypothesis",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -2210,7 +2210,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Experimentation Log",
-   "rawText": "[[Prompt Engineering Research Journal#Experimentation Log|Experimentation Log]]",
+   "rawText": "Experimentation Log",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -2330,7 +2330,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Experiment A: Baseline Ambiguity Test",
-   "rawText": "[[Prompt Engineering Research Journal#Experiment A  Baseline Ambiguity Test|Experiment A: Baseline Ambiguity Test]]",
+   "rawText": "Experiment A: Baseline Ambiguity Test",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -2450,7 +2450,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Experiment B: Structural Enhancement",
-   "rawText": "[[Prompt Engineering Research Journal#Experiment B  Structural Enhancement|Experiment B: Structural Enhancement]]",
+   "rawText": "Experiment B: Structural Enhancement",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -2570,7 +2570,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Analysis: Three-Layer Framework",
-   "rawText": "[[Prompt Engineering Research Journal#Analysis  Three-Layer Framework|Analysis: Three-Layer Framework]]",
+   "rawText": "Analysis: Three-Layer Framework",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -2690,7 +2690,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Key Insight: The Specificity Paradox",
-   "rawText": "[[Prompt Engineering Research Journal#Key Insight  The Specificity Paradox|Key Insight: The Specificity Paradox]]",
+   "rawText": "Key Insight: The Specificity Paradox",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -2810,7 +2810,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Application to Practice",
-   "rawText": "[[Prompt Engineering Research Journal#Application to Practice|Application to Practice]]",
+   "rawText": "Application to Practice",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -2930,7 +2930,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍📚 Language Learning Node: \"Technical Precision in Expression\"",
-   "rawText": "[[Prompt Engineering Research Journal#📚 Language Learning Node  \"Technical Precision in Expression\"|📚 Language Learning Node: \"Technical Precision in Expression\"]]",
+   "rawText": "📚 Language Learning Node: \"Technical Precision in Expression\"",
    "lineHeight": 1.25,
    "autoResize": false,
    "customData": {
@@ -3070,7 +3070,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Entry 02: The Cookie Authentication Archaeology",
-   "rawText": "[[Prompt Engineering Research Journal#Entry 02  The Cookie Authentication Archaeology|Entry 02: The Cookie Authentication Archaeology]]",
+   "rawText": "Entry 02: The Cookie Authentication Archaeology",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -3190,7 +3190,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Research Question",
-   "rawText": "[[Prompt Engineering Research Journal#Research Question|Research Question]]",
+   "rawText": "Research Question",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -3310,7 +3310,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍The Detective Work",
-   "rawText": "[[Prompt Engineering Research Journal#The Detective Work|The Detective Work]]",
+   "rawText": "The Detective Work",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -3442,7 +3442,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Three-Tier Investigation Framework",
-   "rawText": "[[Prompt Engineering Research Journal#Three-Tier Investigation Framework|Three-Tier Investigation Framework]]",
+   "rawText": "Three-Tier Investigation Framework",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -3562,7 +3562,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Tier 1: Surface Symptoms",
-   "rawText": "[[Prompt Engineering Research Journal#Tier 1  Surface Symptoms|Tier 1: Surface Symptoms]]",
+   "rawText": "Tier 1: Surface Symptoms",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -3682,7 +3682,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Tier 2: Dependency Mapping",
-   "rawText": "[[Prompt Engineering Research Journal#Tier 2  Dependency Mapping|Tier 2: Dependency Mapping]]",
+   "rawText": "Tier 2: Dependency Mapping",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -3802,7 +3802,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Tier 3: Root Cause Isolation",
-   "rawText": "[[Prompt Engineering Research Journal#Tier 3  Root Cause Isolation|Tier 3: Root Cause Isolation]]",
+   "rawText": "Tier 3: Root Cause Isolation",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -3922,7 +3922,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍The Leverage Point",
-   "rawText": "[[Prompt Engineering Research Journal#The Leverage Point|The Leverage Point]]",
+   "rawText": "The Leverage Point",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -4042,7 +4042,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍📚 Language Learning Node: \"Analytical Thinking in English\"",
-   "rawText": "[[Prompt Engineering Research Journal#📚 Language Learning Node  \"Analytical Thinking in English\"|📚 Language Learning Node: \"Analytical Thinking in English\"]]",
+   "rawText": "📚 Language Learning Node: \"Analytical Thinking in English\"",
    "lineHeight": 1.25,
    "autoResize": false,
    "customData": {
@@ -4174,7 +4174,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Entry 03: Prompt Evolution: From Ambiguity to Architecture",
-   "rawText": "[[Prompt Engineering Research Journal#Entry 03  Prompt Evolution  From Ambiguity to Architecture|Entry 03: Prompt Evolution: From Ambiguity to Architecture]]",
+   "rawText": "Entry 03: Prompt Evolution: From Ambiguity to Architecture",
    "lineHeight": 1.25,
    "autoResize": false,
    "customData": {
@@ -4310,7 +4310,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍The Evolution Trajectory",
-   "rawText": "[[Prompt Engineering Research Journal#The Evolution Trajectory|The Evolution Trajectory]]",
+   "rawText": "The Evolution Trajectory",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -4430,7 +4430,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Generation 0: User's First Attempt",
-   "rawText": "[[Prompt Engineering Research Journal#Generation 0  User's First Attempt|Generation 0: User's First Attempt]]",
+   "rawText": "Generation 0: User's First Attempt",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -4550,7 +4550,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Generation 1: Claude's Hypothesis Testing",
-   "rawText": "[[Prompt Engineering Research Journal#Generation 1  Claude's Hypothesis Testing|Generation 1: Claude's Hypothesis Testing]]",
+   "rawText": "Generation 1: Claude's Hypothesis Testing",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -4670,7 +4670,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Generation 2: Framework-Based Prompting",
-   "rawText": "[[Prompt Engineering Research Journal#Generation 2  Framework-Based Prompting|Generation 2: Framework-Based Prompting]]",
+   "rawText": "Generation 2: Framework-Based Prompting",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -4790,7 +4790,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Generation 3: Architectural Prompting",
-   "rawText": "[[Prompt Engineering Research Journal#Generation 3  Architectural Prompting|Generation 3: Architectural Prompting]]",
+   "rawText": "Generation 3: Architectural Prompting",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -4910,7 +4910,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Meta-Learning: Why This Matters",
-   "rawText": "[[Prompt Engineering Research Journal#Meta-Learning  Why This Matters|Meta-Learning: Why This Matters]]",
+   "rawText": "Meta-Learning: Why This Matters",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -5030,7 +5030,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍📚 Language Learning Node: \"Sophisticated Discourse Patterns\"",
-   "rawText": "[[Prompt Engineering Research Journal#📚 Language Learning Node  \"Sophisticated Discourse Patterns\"|📚 Language Learning Node: \"Sophisticated Discourse Patterns\"]]",
+   "rawText": "📚 Language Learning Node: \"Sophisticated Discourse Patterns\"",
    "lineHeight": 1.25,
    "autoResize": false,
    "customData": {
@@ -5170,7 +5170,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Entry 04: The Thumbnail Format Negotiation — When Perfect Isn't Available",
-   "rawText": "[[Prompt Engineering Research Journal#Entry 04  The Thumbnail Format Negotiation — When Perfect Isn't Available|Entry 04: The Thumbnail Format Negotiation — When Perfect Isn't Available]]",
+   "rawText": "Entry 04: The Thumbnail Format Negotiation — When Perfect Isn't Available",
    "lineHeight": 1.25,
    "autoResize": false,
    "customData": {
@@ -5290,7 +5290,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍The Question",
-   "rawText": "[[Prompt Engineering Research Journal#The Question|The Question]]",
+   "rawText": "The Question",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -5410,7 +5410,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍The Analysis Landscape",
-   "rawText": "[[Prompt Engineering Research Journal#The Analysis Landscape|The Analysis Landscape]]",
+   "rawText": "The Analysis Landscape",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -5542,7 +5542,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Three-Option Framework",
-   "rawText": "[[Prompt Engineering Research Journal#Three-Option Framework|Three-Option Framework]]",
+   "rawText": "Three-Option Framework",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -5662,7 +5662,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Option A: Optimism (Unsupported)",
-   "rawText": "[[Prompt Engineering Research Journal#Option A  Optimism (Unsupported)|Option A: Optimism (Unsupported)]]",
+   "rawText": "Option A: Optimism (Unsupported)",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -5782,7 +5782,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Option B: Perfectionism (Over-engineered)",
-   "rawText": "[[Prompt Engineering Research Journal#Option B  Perfectionism (Over-engineered)|Option B: Perfectionism (Over-engineered)]]",
+   "rawText": "Option B: Perfectionism (Over-engineered)",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -5902,7 +5902,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Option C: Pragmatism (Recommended)",
-   "rawText": "[[Prompt Engineering Research Journal#Option C  Pragmatism (Recommended)|Option C: Pragmatism (Recommended)]]",
+   "rawText": "Option C: Pragmatism (Recommended)",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -6022,7 +6022,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍The Meta-Lesson",
-   "rawText": "[[Prompt Engineering Research Journal#The Meta-Lesson|The Meta-Lesson]]",
+   "rawText": "The Meta-Lesson",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -6142,7 +6142,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍📚 Language Learning Node: \"Navigating Pragmatic Communication\"",
-   "rawText": "[[Prompt Engineering Research Journal#📚 Language Learning Node  \"Navigating Pragmatic Communication\"|📚 Language Learning Node: \"Navigating Pragmatic Communication\"]]",
+   "rawText": "📚 Language Learning Node: \"Navigating Pragmatic Communication\"",
    "lineHeight": 1.25,
    "autoResize": false,
    "customData": {
@@ -6282,7 +6282,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Entry 05: The Encoding Crisis — System Assumptions and Invisible Failures",
-   "rawText": "[[Prompt Engineering Research Journal#Entry 05  The Encoding Crisis — System Assumptions and Invisible Failures|Entry 05: The Encoding Crisis — System Assumptions and Invisible Failures]]",
+   "rawText": "Entry 05: The Encoding Crisis — System Assumptions and Invisible Failures",
    "lineHeight": 1.25,
    "autoResize": false,
    "customData": {
@@ -6402,7 +6402,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍The Problem: A Single Byte Breaks Everything",
-   "rawText": "[[Prompt Engineering Research Journal#The Problem  A Single Byte Breaks Everything|The Problem: A Single Byte Breaks Everything]]",
+   "rawText": "The Problem: A Single Byte Breaks Everything",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -6522,7 +6522,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Root Cause Analysis",
-   "rawText": "[[Prompt Engineering Research Journal#Root Cause Analysis|Root Cause Analysis]]",
+   "rawText": "Root Cause Analysis",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -6642,7 +6642,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍The Broader Principle",
-   "rawText": "[[Prompt Engineering Research Journal#The Broader Principle|The Broader Principle]]",
+   "rawText": "The Broader Principle",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -6762,7 +6762,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Prevention Strategy",
-   "rawText": "[[Prompt Engineering Research Journal#Prevention Strategy|Prevention Strategy]]",
+   "rawText": "Prevention Strategy",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -6882,7 +6882,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍📚 Language Learning Node: \"Technical Communication for Non-Technical Users\"",
-   "rawText": "[[Prompt Engineering Research Journal#📚 Language Learning Node  \"Technical Communication for Non-Technical Users\"|📚 Language Learning Node: \"Technical Communication for Non-Technical Users\"]]",
+   "rawText": "📚 Language Learning Node: \"Technical Communication for Non-Technical Users\"",
    "lineHeight": 1.25,
    "autoResize": false,
    "customData": {
@@ -7010,7 +7010,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍🔄 The Meta-Loop: How This Journal Improves Prompting",
-   "rawText": "[[Prompt Engineering Research Journal#🔄 The Meta-Loop  How This Journal Improves Prompting|🔄 The Meta-Loop: How This Journal Improves Prompting]]",
+   "rawText": "🔄 The Meta-Loop: How This Journal Improves Prompting",
    "lineHeight": 1.25,
    "autoResize": false,
    "customData": {
@@ -7130,7 +7130,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Pattern Recognition Cycle",
-   "rawText": "[[Prompt Engineering Research Journal#Pattern Recognition Cycle|Pattern Recognition Cycle]]",
+   "rawText": "Pattern Recognition Cycle",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -7258,7 +7258,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Examples of How This Journal Improves Your Prompts",
-   "rawText": "[[Prompt Engineering Research Journal#Examples of How This Journal Improves Your Prompts|Examples of How This Journal Improves Your Prompts]]",
+   "rawText": "Examples of How This Journal Improves Your Prompts",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -7378,7 +7378,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Before This Journal:",
-   "rawText": "[[Prompt Engineering Research Journal#Before This Journal |Before This Journal:]]",
+   "rawText": "Before This Journal:",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -7498,7 +7498,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍After Studying Entry 02:",
-   "rawText": "[[Prompt Engineering Research Journal#After Studying Entry 02 |After Studying Entry 02:]]",
+   "rawText": "After Studying Entry 02:",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -7626,7 +7626,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍📊 Retroactive Value: Measuring Journal Impact",
-   "rawText": "[[Prompt Engineering Research Journal#📊 Retroactive Value  Measuring Journal Impact|📊 Retroactive Value: Measuring Journal Impact]]",
+   "rawText": "📊 Retroactive Value: Measuring Journal Impact",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -7746,7 +7746,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Knowledge Leverage",
-   "rawText": "[[Prompt Engineering Research Journal#Knowledge Leverage|Knowledge Leverage]]",
+   "rawText": "Knowledge Leverage",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -7866,7 +7866,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Compounding Returns",
-   "rawText": "[[Prompt Engineering Research Journal#Compounding Returns|Compounding Returns]]",
+   "rawText": "Compounding Returns",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -8006,7 +8006,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍🎓 Prompt Excellence: The Doctoral Checklist",
-   "rawText": "[[Prompt Engineering Research Journal#🎓 Prompt Excellence  The Doctoral Checklist|🎓 Prompt Excellence: The Doctoral Checklist]]",
+   "rawText": "🎓 Prompt Excellence: The Doctoral Checklist",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -8126,7 +8126,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Pre-Writing Phase",
-   "rawText": "[[Prompt Engineering Research Journal#Pre-Writing Phase|Pre-Writing Phase]]",
+   "rawText": "Pre-Writing Phase",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -8246,7 +8246,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Structure Phase",
-   "rawText": "[[Prompt Engineering Research Journal#Structure Phase|Structure Phase]]",
+   "rawText": "Structure Phase",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -8366,7 +8366,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Clarity Phase",
-   "rawText": "[[Prompt Engineering Research Journal#Clarity Phase|Clarity Phase]]",
+   "rawText": "Clarity Phase",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -8486,7 +8486,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Meta Phase",
-   "rawText": "[[Prompt Engineering Research Journal#Meta Phase|Meta Phase]]",
+   "rawText": "Meta Phase",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -8606,7 +8606,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Language Learning Phase",
-   "rawText": "[[Prompt Engineering Research Journal#Language Learning Phase|Language Learning Phase]]",
+   "rawText": "Language Learning Phase",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -8734,7 +8734,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍🌱 Future Development Nodes",
-   "rawText": "[[Prompt Engineering Research Journal#🌱 Future Development Nodes|🌱 Future Development Nodes]]",
+   "rawText": "🌱 Future Development Nodes",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -8854,7 +8854,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Topics for Future Entries",
-   "rawText": "[[Prompt Engineering Research Journal#Topics for Future Entries|Topics for Future Entries]]",
+   "rawText": "Topics for Future Entries",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -8974,7 +8974,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Language Mastery Trajectory",
-   "rawText": "[[Prompt Engineering Research Journal#Language Mastery Trajectory|Language Mastery Trajectory]]",
+   "rawText": "Language Mastery Trajectory",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -9094,7 +9094,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍💾 Personal Reflection: Why This Matters",
-   "rawText": "[[Prompt Engineering Research Journal#💾 Personal Reflection  Why This Matters|💾 Personal Reflection: Why This Matters]]",
+   "rawText": "💾 Personal Reflection: Why This Matters",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -9226,7 +9226,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍📖 How to Use This Journal Going Forward",
-   "rawText": "[[Prompt Engineering Research Journal#📖 How to Use This Journal Going Forward|📖 How to Use This Journal Going Forward]]",
+   "rawText": "📖 How to Use This Journal Going Forward",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -9346,7 +9346,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍For Problem-Solving",
-   "rawText": "[[Prompt Engineering Research Journal#For Problem-Solving|For Problem-Solving]]",
+   "rawText": "For Problem-Solving",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -9466,7 +9466,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍For Language Growth",
-   "rawText": "[[Prompt Engineering Research Journal#For Language Growth|For Language Growth]]",
+   "rawText": "For Language Growth",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -9586,7 +9586,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍For Prompt Engineering Mastery",
-   "rawText": "[[Prompt Engineering Research Journal#For Prompt Engineering Mastery|For Prompt Engineering Mastery]]",
+   "rawText": "For Prompt Engineering Mastery",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -9706,7 +9706,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍🔗 Related Resources & Cross-References",
-   "rawText": "[[Prompt Engineering Research Journal#🔗 Related Resources & Cross-References|🔗 Related Resources & Cross-References]]",
+   "rawText": "🔗 Related Resources & Cross-References",
    "lineHeight": 1.25,
    "autoResize": true,
    "customData": {
@@ -9826,7 +9826,7 @@ ItAW0hgn: [[Prompt Engineering Research Journal#Experiment B Structural Enhancem
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Appendix A: Quick Reference — Language Learning Taxonomy",
-   "rawText": "[[Prompt Engineering Research Journal#Appendix A  Quick Reference — Language Learning Taxonomy|Appendix A: Quick Reference — Language Learning Taxonomy]]",
+   "rawText": "Appendix A: Quick Reference — Language Learning Taxonomy",
    "lineHeight": 1.25,
    "autoResize": false,
    "customData": {
