@@ -21,24 +21,11 @@
 
 `vault_audit.py` 与 `gen_vault_tree.py` 支持 `--vault <path>` 指定 Vault；其他当前脚本默认根据自身位置定位 Vault。常见退出码：成功为 `0`；找不到 Vault/Wiki 根目录为 `2`；`vault_audit.py --strict` 检出 P0 问题时为 `1`。具体错误会输出到终端。
 
-## 历史与迁移脚本（不要作为日常入口运行）
+## 历史与迁移脚本（已归档，不要执行）
 
-以下脚本保留供历史追溯，不代表当前目录、路径或维护流程仍适用。尤其是带旧绝对路径、`00_Inbox`、移动或删除操作的脚本，不要在当前 Vault 上直接执行；如需复用，先逐项审查并改为预览、确认后再写入。
+历史与迁移脚本已于 2026-12-30 移到 `raw/99_Meta/archive/scripts/`，当前 `scripts/` 只保留可执行维护工具。归档脚本仅供历史追溯，不代表当前路径或流程仍适用；尤其是带旧绝对路径、`00_Inbox`、移动或删除操作的脚本，不要在当前 Vault 上执行；如需复用，先逐项审查并改为预览、确认后再写入。
 
-| 脚本 | 分类 | 已知行为 / 风险 |
-|---|---|---|
-| `weekly_maintenance.sh` | 已被替代 | 旧 WSL 周维护脚本；固定旧路径和 `00_Inbox`。使用 `weekly_maintenance.ps1`。 |
-| `monthly_maintenance.sh` | 历史维护 | 固定旧路径；会创建备份、删除旧备份并修改/清理文件。禁止直接运行。 |
-| `triage_inbox.sh` | 历史辅助 | 只读预览 Inbox，但依赖旧路径和 `00_Inbox`。 |
-| `step4_merge.sh` | 一次性迁移 | 旧路径；含文件移动操作。 |
-| `step5_properties.sh` | 一次性迁移 | 旧路径；修改属性并移动附件。 |
-| `step6_journal_and_moc.sh` | 一次性迁移 | 旧路径；包含多项历史维护命令和配置片段。 |
-| `step7_cleanup.sh` | 一次性清理 | 旧路径；包含删除和移动操作。禁止直接运行。 |
-| `step7b_inbox_and_archive.sh` | 一次性分流 | 旧路径、`00_Inbox`；会移动笔记。禁止直接运行。 |
-| `create_dashboard.sh` | 历史生成器 | 固定旧路径并写入旧 Dashboard 结构。 |
-| `update-tracker.sh` | 旧 Wiki 工作流 | 向旧 `wiki/meta/Conversion-Tracker.md` 追加记录。 |
-| `generate-batch-list.sh` | 历史批处理辅助 | Bash 工具；在当前工作目录写入文件清单，未纳入当前维护流程。 |
-| `merge_wiki_into_raw.py` | 已完成的一次性迁移 | 面向旧 `wiki/` 目录，默认 dry-run；`--apply` 会执行 `git mv`，且脚本含旧机器路径。不要对当前 Vault 执行。 |
+已归档：`weekly_maintenance.sh`、`monthly_maintenance.sh`、`triage_inbox.sh`、`step4_merge.sh`、`step5_properties.sh`、`step6_journal_and_moc.sh`、`step7_cleanup.sh`、`step7b_inbox_and_archive.sh`、`create_dashboard.sh`、`update-tracker.sh`、`generate-batch-list.sh`、`merge_wiki_into_raw.py`、`regenerate-mocs.sh`。
 
 ## 后续脚本约定
 
@@ -48,4 +35,4 @@
 - 使用临时目录编写回归测试，不以真实 Vault 内容作为可变测试夹具；错误写到 stderr，成功/失败使用稳定退出码。
 - 新增脚本先登记在本索引，并更新对应测试和使用示例。
 
-本轮保留现有文件位置，不搬动历史脚本，避免破坏历史引用。脚本清单和使用约定稳定后，再判断是否需要统一 CLI；目前没有必要再加一层入口。
+历史脚本已归档到 `raw/99_Meta/archive/scripts/`；当前目录只保留可执行维护入口，不再承担历史追溯。暂不需要统一 CLI。
