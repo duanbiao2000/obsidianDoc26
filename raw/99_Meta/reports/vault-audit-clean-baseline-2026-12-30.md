@@ -1,62 +1,61 @@
 # Vault audit — `D:\Vaults\obsidianDoc26`
 
-Generated: 2026-12-30  •  files: **2231**  •  notes: **2092**  •  canvases: 4  •  attachments: 74 (96.3MB)
+Generated: 2026-12-30  •  files: **2234**  •  notes: **2095**  •  canvases: 4  •  attachments: 74 (96.3MB)
 
 ## Verdict
 
-**Not clean.** 1243 broken note link(s). See P0 below.
+**Not clean.** 953 broken note link(s). See P0 below.
 
 ## Inventory
 
 | Scope | Notes | Canvases | Attachments | Size |
 |---|---:|---:|---:|---:|
-| Content (excludes tool/state + .trash) | 2092 | 4 | 74 | 113.4MB |
+| Content (excludes tool/state + .trash) | 2095 | 4 | 74 | 113.4MB |
 | .trash (deleted/backup, counted separately) | 0 | 0 | 0 | 0B |
 
 Top-level folders:
 
 | Folder | Files | Size |
 |---|---:|---:|
-| `raw` | 2219 | 113.4MB |
+| `raw` | 2222 | 113.4MB |
 | `(root)` | 11 | 29.0KB |
 | `01_Inbox` | 1 | 132B |
 
 ## Links
 
-- total wikilinks: **10893** — ok: **9538**, missing: **1243**, ambiguous: **0**, heading-only: 31, external: 0, out-of-scope: 1
-- attachment refs: 179 (missing: 35)
-- template/prompt/skill link sources skipped: 275 note(s) (use `--include-noise-links` to include)
+- total wikilinks: **9971** — ok: **8914**, missing: **953**, ambiguous: **0**, heading-only: 31, external: 0, out-of-scope: 1
+- attachment refs: 156 (missing: 33)
+- template/prompt/skill/archive link sources skipped: 328 note(s) (use `--include-noise-links` to include)
 
 Top missing targets (one target often explains many links):
 
 | Target | Refs | Example source |
 |---|---:|---|
 | `prompt engineering research journal` | 150 | `raw\02_Areas\PKM\Prompt-Engineering-Research-Journal.md` |
-| `预测` | 18 | `raw\04_Archive\卡片式.md` |
 | `双向链接` | 10 | `raw\02_Areas\Atomic\Agent 技能路由 主索引.md` |
-| `分类` | 10 | `raw\04_Archive\卡片式.md` |
-| `人工智能` | 9 | `raw\02_Areas\Coding\Agentic Architecture.md` |
 | `物理笔记本 + markdown 笔记 + 极简数字工具` | 9 | `raw\02_Areas\PKM\how-i-organise-everthing-in-obsidian.excalidraw.md` |
-| `source information` | 8 | `raw\01_Projects\IELTS-Prep\Reading\5-Surprising-Ways-to-Speak-English-Fluently.md` |
-| `learning focus` | 8 | `raw\01_Projects\IELTS-Prep\Reading\5-Surprising-Ways-to-Speak-English-Fluently.md` |
-| `examples, patterns, or demonstrations` | 8 | `raw\01_Projects\IELTS-Prep\Reading\5-Surprising-Ways-to-Speak-English-Fluently.md` |
-| `key takeaways` | 8 | `raw\01_Projects\IELTS-Prep\Reading\5-Surprising-Ways-to-Speak-English-Fluently.md` |
-| `exam-ready summary` | 8 | `raw\01_Projects\IELTS-Prep\Reading\5-Surprising-Ways-to-Speak-English-Fluently.md` |
-| `obsidian excalibrain` | 8 | `raw\02_Areas\PKM\how-i-organise-everthing-in-obsidian.excalidraw.md` |
-| `tools/image library` | 8 | `raw\02_Areas\PKM\how-i-organise-everthing-in-obsidian.excalidraw.md` |
-| `意见` | 8 | `raw\04_Archive\卡片式.md` |
-| `客观性` | 8 | `raw\04_Archive\卡片式.md` |
+| `预测` | 9 | `raw\30_WIKI\concepts\90个哲学概念\事实判断.md` |
 | `km-universal-knowledge-refiner` | 8 | `raw\30_WIKI\concepts\Concept-Compression-Pack.md` |
 | `职业倦怠` | 8 | `raw\30_WIKI\concepts\90个心理与认知概念\压力与应对.md` |
-| `实验` | 7 | `raw\04_Archive\卡片式.md` |
+| `source information` | 7 | `raw\01_Projects\IELTS-Prep\Reading\5-Surprising-Ways-to-Speak-English-Fluently.md` |
+| `learning focus` | 7 | `raw\01_Projects\IELTS-Prep\Reading\5-Surprising-Ways-to-Speak-English-Fluently.md` |
+| `examples, patterns, or demonstrations` | 7 | `raw\01_Projects\IELTS-Prep\Reading\5-Surprising-Ways-to-Speak-English-Fluently.md` |
+| `key takeaways` | 7 | `raw\01_Projects\IELTS-Prep\Reading\5-Surprising-Ways-to-Speak-English-Fluently.md` |
+| `exam-ready summary` | 7 | `raw\01_Projects\IELTS-Prep\Reading\5-Surprising-Ways-to-Speak-English-Fluently.md` |
 | `concept_xxx` | 6 | `raw\03_Resources\Tools\Prompts技巧\OKF-agent提示词.md` |
-| `描述` | 6 | `raw\04_Archive\卡片式.md` |
+| `第一性原理` | 5 | `raw\02_Areas\Career\AI时代优秀人员的素质.md` |
+| `人工智能` | 5 | `raw\02_Areas\Coding\Agentic Architecture.md` |
+| `obsidian` | 5 | `raw\02_Areas\PKM\个人效率.md` |
+| `聯動的情感` | 5 | `raw\02_Areas\PKM\專注的思維.md` |
+| `分类` | 5 | `raw\30_WIKI\concepts\90个哲学概念\定义.md` |
+| `判断力` | 4 | `raw\02_Areas\Career\AI时代优秀人员的素质.md` |
+| `主动性` | 4 | `raw\02_Areas\Career\AI时代优秀人员的素质.md` |
+| `moc-areas` | 4 | `raw\02_Areas\Career\Area-Career.md` |
 
 Missing links by source folder (top 10):
 
 | Folder | Refs |
 |---|---:|
-| `raw\04_Archive` | 279 |
 | `raw\02_Areas\PKM` | 276 |
 | `raw\30_WIKI\concepts\90个哲学概念` | 238 |
 | `raw\02_Areas\Coding` | 53 |
@@ -66,11 +65,12 @@ Missing links by source folder (top 10):
 | `raw\03_Resources\Tools\Prompts技巧` | 23 |
 | `raw\30_WIKI\concepts` | 21 |
 | `raw\02_Areas\Career` | 20 |
+| `raw\05_Journals\Reflection` | 20 |
 
 ## Topology
 
-- orphans (no links in or out): **812**
-- floating (outgoing only, no inbound): **90**
+- orphans (no links in or out): **827**
+- floating (outgoing only, no inbound): **83**
 - notes < 200 bytes: **17**
 - unreferenced attachments: **39** (43.3MB)
 
@@ -104,10 +104,10 @@ Missing links by source folder (top 10):
 ## Config & tooling
 
 - ⚠️ 4 text files use CRLF (scripts may fail under bash/zsh)
-- ⚠️ 16 files contain stale absolute paths (/mnt/d/ or D:\MyDocs)
+- ⚠️ 17 files contain stale absolute paths (/mnt/d/ or D:\MyDocs)
 - ⚠️ working tree is not clean (uncommitted changes)
-- CRLF files (first 5): `raw\99_Meta\regenerate-mocs.sh`, `raw\99_Meta\scripts\maintenance-menu.ps1`, `raw\99_Meta\scripts\vault-tree.cmd`, `raw\99_Meta\scripts\weekly_maintenance.ps1`
-- stale-path files (first 5): `raw\01_Projects\Codex\obsidianDoc26整体目录结构.md`, `raw\04_Archive\AGENT_TEAMS_COMPLETION_REPORT.md`, `raw\04_Archive\DELIVERY_CHECKLIST.md`, `raw\04_Archive\IMPLEMENTATION_SUMMARY.md`, `raw\99_Meta\regenerate-mocs.sh`
+- CRLF files (first 5): `raw\99_Meta\archive\scripts\regenerate-mocs.sh`, `raw\99_Meta\scripts\maintenance-menu.ps1`, `raw\99_Meta\scripts\vault-tree.cmd`, `raw\99_Meta\scripts\weekly_maintenance.ps1`
+- stale-path files (first 5): `raw\01_Projects\Codex\obsidianDoc26整体目录结构.md`, `raw\04_Archive\AGENT_TEAMS_COMPLETION_REPORT.md`, `raw\04_Archive\DELIVERY_CHECKLIST.md`, `raw\04_Archive\IMPLEMENTATION_SUMMARY.md`, `raw\99_Meta\archive\知识库定期维护操作指导书-旧WSL版-2026-12-30.md`
 
 ## Root pages with broken links
 
@@ -115,4 +115,4 @@ Missing links by source folder (top 10):
 
 ---
 
-*Method: text scan with Obsidian-style resolution (source-relative → vault root → unique stem). Code fences/inline code stripped by default; templates/prompts/skills are skipped as link sources unless `--include-noise-links`; attachments and PDF anchors counted separately. Confirm in Obsidian before mass edits.*
+*Method: text scan with Obsidian-style resolution (source-relative → vault root → unique stem). Code fences/inline code stripped by default; templates/prompts/skills/archives are skipped as link sources unless `--include-noise-links`; attachments and PDF anchors counted separately. Confirm in Obsidian before mass edits.*

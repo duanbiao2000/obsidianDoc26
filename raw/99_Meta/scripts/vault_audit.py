@@ -47,12 +47,14 @@ TOOL_DIRS = {
     ".git", ".omo", ".sisyphus", ".agent-state", ".claude", "copilot",
     ".claude-skills", ".opencode", ".agents", ".copilot", ".obsidian",
 }
-# Outgoing links from these content folders are templates/prompt placeholders,
-# not knowledge-graph links; skip them when computing the clean baseline.
+# Outgoing links from templates/prompts/skills are placeholders, and links in
+# archived material are historical; skip them when computing the clean baseline.
 LINK_NOISE_PREFIXES = (
     ("raw", "10_Templates"),
     ("raw", "20_Prompts"),
     ("raw", "99_Meta", "skills"),
+    ("raw", "04_Archive"),
+    ("raw", "99_Meta", "archive"),
 )
 NOTE_EXTS = {".md", ".canvas"}
 ATT_EXTS = {
@@ -472,7 +474,7 @@ def main():
     ap.add_argument("--strict", action="store_true", help="exit 1 on P0-class issues")
     ap.add_argument("--no-code-strip", action="store_true", help="include links inside code blocks/inline code")
     ap.add_argument("--include-noise-links", action="store_true",
-                    help="include outgoing links from templates, prompts, and skills")
+                    help="include outgoing links from templates, prompts, skills, and archives")
     args = ap.parse_args()
 
     # script lives at <vault>/raw/99_Meta/scripts/vault_audit.py -> vault root is 3 levels up
@@ -568,7 +570,7 @@ def main():
       f"out-of-scope: {links['out_of_scope']}")
     A(f"- attachment refs: {links['attachments_refs']} (missing: {links['attachments_missing']})")
     if links["noise_notes_skipped"]:
-        A(f"- template/prompt/skill link sources skipped: {links['noise_notes_skipped']} note(s) "
+        A(f"- template/prompt/skill/archive link sources skipped: {links['noise_notes_skipped']} note(s) "
           "(use `--include-noise-links` to include)")
     if links["missing_by_target"]:
         A("")
@@ -643,7 +645,7 @@ def main():
     A("---")
     A("")
     A("*Method: text scan with Obsidian-style resolution (source-relative → vault root → unique stem). "
-      "Code fences/inline code stripped by default; templates/prompts/skills are skipped as link sources "
+      "Code fences/inline code stripped by default; templates/prompts/skills/archives are skipped as link sources "
       "unless `--include-noise-links`; attachments and PDF anchors counted separately. "
       "Confirm in Obsidian before mass edits.*")
     text = "\n".join(L).replace("__DATE__", date.today().isoformat())
