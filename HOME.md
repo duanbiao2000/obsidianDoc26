@@ -63,6 +63,14 @@ cssclasses: [dashboard]
 - [[raw/30_WIKI/OKF/00_okf_bundle_index|🧠 OKF 概念库]]
 - [[raw/05_Journals/MOC-Journals|📓 日志主页]]
 
+## 🧭 总控台（E 盘）
+
+> E 盘 = 个人事实与运转总控；本库 = 认知与知识复用。冲突以契约与主位置为准。
+
+- [双系统协同契约](file:///E:/05_总控台/控制文档/2026-12-30_双系统_协同契约.md)
+- [Obsidian 知识库：升级方案与方法论](file:///E:/05_总控台/控制文档/2026-12-30_Obsidian知识库_升级方案与方法论.md)
+- 每日交接 / 待办 / 周期回顾：`E:\05_总控台\`
+
 ## 🛠️ 维护操作
 
 - [[raw/99_Meta/scripts/README|脚本索引]] · [[raw/99_Meta/知识库定期维护操作指导书|维护指南]]
