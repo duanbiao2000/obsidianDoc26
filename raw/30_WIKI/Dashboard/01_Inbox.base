@@ -1,0 +1,16 @@
+filters:
+  and:
+    - 'file.inFolder("01_Inbox")'
+    - 'file.ext == "md"'
+    - '!file.name.startsWith("_Index_of_")'
+views:
+  - type: table
+    name: Inbox 积压
+    limit: 20
+    order:
+      - file.name
+      - file.folder
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC

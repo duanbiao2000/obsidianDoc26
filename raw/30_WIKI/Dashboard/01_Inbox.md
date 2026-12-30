@@ -1,19 +1,9 @@
 ---
 tags: [dashboard, inbox]
 created: 2026-06-26
+updated: 2026-12-30
 ---
 
 ## 📥 Inbox 处理区
 
-### 当前积压（按修改时间）
-
-```dataview
-TABLE
-  dateformat(file.mtime, "MM-dd HH:mm") AS "最后修改",
-  length(file.outlinks) AS "出链",
-  length(file.tasks) AS "任务"
-FROM "01_Inbox"
-WHERE file.ext = "md"
-SORT file.mtime DESC
-LIMIT 20
-```
+![[raw/30_WIKI/Dashboard/01_Inbox.base#Inbox 积压]]

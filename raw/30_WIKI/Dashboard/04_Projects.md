@@ -1,53 +1,19 @@
 ---
 tags: [dashboard, projects]
 created: 2026-06-26
+updated: 2026-12-30
 ---
 
 ## 🔥 项目雷达
 
 ### 活跃项目（最近 30 天有更新）
 
-```dataview
-TABLE WITHOUT ID
-  file.link AS "项目 MOC",
-  dateformat(file.mtime, "yyyy-MM-dd") AS "最近更新"
-FROM "01_Projects"
-WHERE contains(file.name, "MOC")
-  AND file.mtime >= date(today) - dur(30 days)
-SORT file.mtime DESC
+![[raw/30_WIKI/Dashboard/04_Projects.base#活跃项目 MOC]]
 
-```
+### 沉睡项目（超过 30 天未更新）
 
-## 沉睡项目（超过 30 天未更新）
+![[raw/30_WIKI/Dashboard/04_Projects.base#沉睡项目 MOC]]
 
-```dataview
+### 各项目笔记数量
 
-TABLE WITHOUT ID
-  file.link AS "项目",
-  dateformat(file.mtime, "yyyy-MM-dd") AS "最后更新",
-  dur(date(today) - file.mtime).days AS "沉睡天数"
-FROM "01_Projects"
-WHERE contains(file.name, "MOC")
-  AND file.mtime < date(today) - dur(30 days)
-SORT file.mtime 
-```
-
-## 各项目笔记数量
-
-```dataview
-
-TABLE WITHOUT ID
-  key AS "项目",
-  length(rows) AS "笔记数"
-FROM "01_Projects"
-WHERE file.ext = "md"
-  AND !contains(file.name, "MOC")
-  AND !contains(file.folder, "Attachments")
-  AND !endswith(file.name, ".excalidraw")
-GROUP BY choice(
-  file.folder = "01_Projects",
-  "根目录",
-  split(file.folder, "/")[1]
-)
-SORT length(rows) DESC
-```
+![[raw/30_WIKI/Dashboard/04_Projects.base#各项目笔记数]]

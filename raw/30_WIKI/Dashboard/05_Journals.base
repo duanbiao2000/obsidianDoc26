@@ -1,0 +1,46 @@
+filters:
+  and:
+    - 'file.inFolder("raw/05_Journals")'
+    - 'file.ext == "md"'
+formulas:
+  days_since_modified: '(today() - file.mtime).days'
+  modified_time: 'file.mtime.format("MM-dd HH:mm")'
+  modified_date: 'file.mtime.format("yyyy-MM-dd")'
+views:
+  - type: table
+    name: 最近 Daily
+    limit: 10
+    filters:
+      and:
+        - 'file.inFolder("raw/05_Journals/Daily")'
+    order:
+      - file.name
+      - formula.modified_time
+    sort:
+      - property: file.name
+        direction: DESC
+  - type: table
+    name: 最近 Reflection
+    limit: 5
+    filters:
+      and:
+        - 'file.inFolder("raw/05_Journals/Reflection")'
+    order:
+      - file.name
+      - formula.modified_date
+    sort:
+      - property: file.name
+        direction: DESC
+  - type: table
+    name: 本周写作
+    filters:
+      and:
+        - 'formula.days_since_modified <= 7'
+        - '!file.name.contains("MOC")'
+    order:
+      - file.name
+      - file.size
+      - formula.modified_time
+    sort:
+      - property: file.mtime
+        direction: DESC

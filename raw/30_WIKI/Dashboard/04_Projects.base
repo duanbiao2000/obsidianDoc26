@@ -1,0 +1,49 @@
+filters:
+  and:
+    - 'file.inFolder("raw/01_Projects")'
+    - 'file.ext == "md"'
+formulas:
+  days_since_modified: '(today() - file.mtime).days'
+  modified_date: 'file.mtime.format("yyyy-MM-dd")'
+  project: 'if(file.folder == "raw/01_Projects", "根目录", file.folder.split("/")[2])'
+views:
+  - type: table
+    name: 活跃项目 MOC
+    filters:
+      and:
+        - 'file.name.contains("MOC")'
+        - 'formula.days_since_modified <= 30'
+    order:
+      - file.name
+      - formula.modified_date
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: 沉睡项目 MOC
+    filters:
+      and:
+        - 'file.name.contains("MOC")'
+        - 'formula.days_since_modified > 30'
+    order:
+      - file.name
+      - formula.modified_date
+    sort:
+      - property: file.mtime
+        direction: ASC
+  - type: table
+    name: 各项目笔记数
+    limit: 2000
+    filters:
+      and:
+        - '!file.name.contains("MOC")'
+    order:
+      - file.name
+      - formula.project
+      - formula.modified_date
+    groupBy:
+      property: formula.project
+      direction: ASC
+    sort:
+      - property: file.mtime
+        direction: DESC

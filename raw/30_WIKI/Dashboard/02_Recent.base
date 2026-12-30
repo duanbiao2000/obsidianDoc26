@@ -1,0 +1,52 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - '!file.inFolder("raw/04_Archive")'
+    - '!file.inFolder("raw/90_Attachments")'
+formulas:
+  days_since_modified: '(today() - file.mtime).days'
+  modified_time: 'file.mtime.format("MM-dd HH:mm")'
+views:
+  - type: table
+    name: 今天修改
+    limit: 15
+    filters:
+      and:
+        - 'file.mtime >= today()'
+    order:
+      - file.name
+      - formula.modified_time
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: 近 7 天改动
+    limit: 25
+    filters:
+      and:
+        - 'formula.days_since_modified <= 7'
+        - '!file.name.contains("MOC")'
+    order:
+      - file.name
+      - formula.modified_time
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: 近 7 天修改的区域
+    limit: 300
+    filters:
+      and:
+        - 'formula.days_since_modified <= 7'
+    order:
+      - file.name
+      - file.folder
+      - formula.modified_time
+    groupBy:
+      property: file.folder
+      direction: ASC
+    sort:
+      - property: file.mtime
+        direction: DESC
