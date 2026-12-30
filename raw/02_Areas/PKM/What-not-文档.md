@@ -316,11 +316,11 @@ What Not 文档：未来 12 个月坚持不做什么
 
 ## Element Links
 
-Df4N9f3n: [[What not 文档#🎯 What Not 的关键价值]]
+Df4N9f3n: [[raw/02_Areas/PKM/What-not-文档#🎯 What Not 的关键价值]]
 
-fYwYQnEW: [[What not 文档#📊 What Not 文档的结构]]
+fYwYQnEW: [[raw/02_Areas/PKM/What-not-文档#📊 What Not 文档的结构]]
 
-8VI5D3Pu: [[What not 文档#🔗 What Not 与其他文档的关系]]
+8VI5D3Pu: [[raw/02_Areas/PKM/What-not-文档#🔗 What Not 与其他文档的关系]]
 
 %%
 
@@ -355,7 +355,7 @@ fYwYQnEW: [[What not 文档#📊 What Not 文档的结构]]
    "isDeleted": false,
    "groupIds": [],
    "boundElements": [],
-   "link": "[[Journals/What not 文档.md#🎯 What Not 的关键价值]]",
+   "link": "[[raw/02_Areas/PKM/What-not-文档#🎯 What Not 的关键价值]]",
    "locked": false,
    "frameId": null,
    "hasTextLink": false,
@@ -401,7 +401,7 @@ fYwYQnEW: [[What not 文档#📊 What Not 文档的结构]]
    "isDeleted": false,
    "groupIds": [],
    "boundElements": [],
-   "link": "[[Journals/What not 文档.md#📊 What Not 文档的结构]]",
+   "link": "[[raw/02_Areas/PKM/What-not-文档#📊 What Not 文档的结构]]",
    "locked": false,
    "frameId": null,
    "hasTextLink": false,
@@ -447,7 +447,7 @@ fYwYQnEW: [[What not 文档#📊 What Not 文档的结构]]
    "isDeleted": false,
    "groupIds": [],
    "boundElements": [],
-   "link": "[[Journals/What not 文档.md#🔗 What Not 与其他文档的关系]]",
+   "link": "[[raw/02_Areas/PKM/What-not-文档#🔗 What Not 与其他文档的关系]]",
    "locked": false,
    "frameId": null,
    "hasTextLink": false,

@@ -5,11 +5,11 @@ created: 2026-06-29
 updated: 2026-06-29
 status: active
 sources:
-  - "[[raw/20_Prompts/copilot/custom/KM-全能知识精炼大师.md]]"
+  - "[[raw/20_Prompts/Copilot/知识管理/KM-全能知识精炼大师]]"
 tags: [concept, knowledge-management, refinement]
 confidence: high
 related:
-  - "[[KM-Universal-Knowledge-Refiner]]"
+  - "[[raw/20_Prompts/Copilot/知识管理/KM-全能知识精炼大师|KM-Universal-Knowledge-Refiner]]"
   - "[[Semantic-Compression]]"
   - "[[Knowledge-Distillation-Entropy]]"
   - "[[Concept-Compression-Pack]]"
@@ -62,7 +62,7 @@ A multi-mode system for transforming raw notes into high-value knowledge assets.
 
 ## Related Prompts
 
-- [[KM-Universal-Knowledge-Refiner]]
+- [[raw/20_Prompts/Copilot/知识管理/KM-全能知识精炼大师|KM-Universal-Knowledge-Refiner]]
 
 ---
 

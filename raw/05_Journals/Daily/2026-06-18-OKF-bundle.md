@@ -115,4 +115,4 @@ Suganthan 把自己的博客和笔记打包成了一个公开 OKF bundle：\[]
 官方 spec 也给了类似结构，并提供 BigQuery 数据集的样例 bundle（比如 GA4 电商、Stack Overflow、Bitcoin），里面就是按 dataset/table/metric 拆成一堆 concept markdown 文件。
 
 
-[[OKF agent提示词]]
+[[raw/03_Resources/Tools/Prompts技巧/OKF-agent提示词]]

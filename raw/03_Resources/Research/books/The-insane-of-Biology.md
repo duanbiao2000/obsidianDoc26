@@ -13,9 +13,9 @@ source:
 ![The Insane Biology of: Ant Colonies - YouTube](https://www.youtube.com/watch?v=VLBDVXLiWxQ)
 
 > extract key points, observations tableau, implications
-> [[Steel-man the core argument]]
+> [[raw/02_Areas/Philosophy/Steel-man-the-core-argument]]
 
-![[Rethinking MY PKM#精度压缩]]
+![[raw/02_Areas/PKM/Rethinking-MY-PKM#精度压缩]]
 
 Ants live together like one big animal, where each ant is a tiny helper doing a special job so the whole ant family can stay alive and grow.[[youtube](https://www.youtube.com/watch?v=VLBDVXLiWxQ)]​
 

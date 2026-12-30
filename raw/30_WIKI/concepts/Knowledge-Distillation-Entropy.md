@@ -5,12 +5,12 @@ created: 2026-06-29
 updated: 2026-06-29
 status: active
 sources:
-  - "[[raw/20_Prompts/copilot/custom/KM-全能知识精炼大师.md]]"
+  - "[[raw/20_Prompts/Copilot/知识管理/KM-全能知识精炼大师]]"
 tags: [concept, knowledge-management, entropy, pareto]
 confidence: high
 related:
   - "[[Knowledge-Refinement-Modes]]"
-  - "[[KM-Universal-Knowledge-Refiner]]"
+  - "[[raw/20_Prompts/Copilot/知识管理/KM-全能知识精炼大师|KM-Universal-Knowledge-Refiner]]"
 ---
 
 # Knowledge-Distillation-Entropy
@@ -62,7 +62,7 @@ Identify the **5 most decisive** concepts or logical nodes in the text.
 ## Related Pages
 
 - [[Knowledge-Refinement-Modes]]
-- [[KM-Universal-Knowledge-Refiner]]
+- [[raw/20_Prompts/Copilot/知识管理/KM-全能知识精炼大师|KM-Universal-Knowledge-Refiner]]
 
 ## 相关关系
 

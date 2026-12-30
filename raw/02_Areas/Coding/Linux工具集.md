@@ -10,5 +10,5 @@ completed: false
 due:
 source:
 ---
-[[Bash Is All You Need]]
+[[raw/03_Resources/Tools/Bash-Is-All-You-Need]]
 [[Bash命令行脚本Curation]]

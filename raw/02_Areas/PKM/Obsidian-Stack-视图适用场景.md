@@ -360,9 +360,9 @@ obsidian ^EbhR3idG
 
 ## Element Links
 
-gwzLvVzQ: [[Obsidian Stack 视图适用场景#⚙️ Stack 的核心优势]]
+gwzLvVzQ: [[raw/02_Areas/PKM/Obsidian-Stack-视图适用场景#⚙️ Stack 的核心优势]]
 
-XDlBN64S: [[Obsidian Stack 视图适用场景#🛠️ Stack 的实际使用技巧]]
+XDlBN64S: [[raw/02_Areas/PKM/Obsidian-Stack-视图适用场景#🛠️ Stack 的实际使用技巧]]
 
 %%
 
@@ -715,7 +715,7 @@ XDlBN64S: [[Obsidian Stack 视图适用场景#🛠️ Stack 的实际使用技�
    "isDeleted": false,
    "groupIds": [],
    "boundElements": [],
-   "link": "[[Journals/Obsidian Stack 视图适用场景.md#⚙️ Stack 的核心优势]]",
+   "link": "[[raw/02_Areas/PKM/Obsidian-Stack-视图适用场景#⚙️ Stack 的核心优势]]",
    "locked": false,
    "frameId": null,
    "hasTextLink": false,
@@ -761,7 +761,7 @@ XDlBN64S: [[Obsidian Stack 视图适用场景#🛠️ Stack 的实际使用技�
    "isDeleted": false,
    "groupIds": [],
    "boundElements": [],
-   "link": "[[Journals/Obsidian Stack 视图适用场景.md#🛠️ Stack 的实际使用技巧]]",
+   "link": "[[raw/02_Areas/PKM/Obsidian-Stack-视图适用场景#🛠️ Stack 的实际使用技巧]]",
    "locked": false,
    "frameId": null,
    "hasTextLink": false,

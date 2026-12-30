@@ -59,7 +59,7 @@ tags:
 
 ## Element Links
 
-C208MAW2: [[物理笔记本 + Markdown 笔记 + 极简数字工具#物理笔记本（当前项目的日常驱动）]]
+C208MAW2: [[raw/02_Areas/PKM/物理笔记本-+-Markdown-笔记-+-极简数字工具#物理笔记本（当前项目的日常驱动）]]
 
 %%
 
@@ -94,7 +94,7 @@ C208MAW2: [[物理笔记本 + Markdown 笔记 + 极简数字工具#物理笔记�
    "isDeleted": false,
    "groupIds": [],
    "boundElements": [],
-   "link": "[[Journals/物理笔记本 + Markdown 笔记 + 极简数字工具.md#物理笔记本（当前项目的日常驱动）]]",
+   "link": "[[raw/02_Areas/PKM/物理笔记本-+-Markdown-笔记-+-极简数字工具#物理笔记本（当前项目的日常驱动）]]",
    "locked": false,
    "frameId": null,
    "hasTextLink": false,

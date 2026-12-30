@@ -6,8 +6,8 @@
 
 - **定义**： Agentic Architecture（智能体架构）是指利用确定性软件工程手段（如有限状态机、有向图控制流、沙箱环境及状态持久化）为概率性的大语言模型（LLM）构建运行与驱动外骨骼（Harness）的设计范式。
 - **核心组件**： 控制循环（Control Loop）、状态机（State Machine）、记忆系统（Memory System）、工具沙箱（Tool Sandbox）、防御性断言（Guardrails）
-- **适用领域**： [[人工智能]]、系统架构、自动化工作流、[[大语言模型]]应用开发
-- **关联概念**： [[ Prompt 工程 ]]、[[LangGraph]]、[[smolagents]]、[[语篇分析]]
+- **适用领域**： [[人工智能]]、系统架构、自动化工作流、大语言模型应用开发
+- **关联概念**：  Prompt 工程 、[[LangGraph]]、[[smolagents]]、[[语篇分析]]
 
 ---
 
@@ -185,7 +185,7 @@ class AgentHarness:
 
 ## 相关笔记
 
-- [[ Prompt 工程 ]]：状态机内部节点微观指令设计的核心方法
+-  Prompt 工程 ：状态机内部节点微观指令设计的核心方法
 - [[LangGraph]]：显式状态图与 Checkpointing 机制的标准 Harness 实现
 - [[smolagents]]：以 Code-as-Action 简化控制循环的轻量级 Harness
-- [[大语言模型]]：底层推理算子与决策能力来源
+- 大语言模型：底层推理算子与决策能力来源

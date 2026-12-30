@@ -1,24 +1,47 @@
 ---
-tags: []
+type: moc
+status: active
 created: 2026-06-26
-updated: 2026-12-28
+updated: 2026-12-30
+tags: [moc, tools]
+source:
 ---
 
-# Tools MOC
+# MOC-Tools
+
+> 工具、工作流与提示词技巧索引（零插件纯 Markdown）。完整清单见 [[raw/03_Resources/Tools/_Index_of_Tools|_Index_of_Tools]]。
 
 ## 提示词资源
 
 可复用提示词统一入口：[[提示词中心]]。
 
+- [[Prompts技巧/AI-Agent-Tips-Batch-02|AI Agent 每日技巧（第 2 批，20 条）]]
 - [[Prompts技巧/信息意群提示词设计|信息意群提示词设计]]
 - [[Prompts技巧/OKF-agent提示词|OKF Agent 提示词]]
 - [[Prompts技巧/雅思口语Part-2-动态串题系统提示词|雅思口语 Part 2 动态串题提示词]]
+- [[Prompts技巧/Agent Skills & Routing Registry|Agent Skills & Routing Registry]]
+- [[Prompts技巧/提示路径压缩|提示路径压缩]]
 
-项目专用提示词可以保留在对应项目目录，但成熟且可复用的提示词应归入 `raw/03_Resources/Tools/Prompts技巧/`。
+项目专用提示词可以保留在对应项目目录，成熟且可复用的提示词归入 `raw/03_Resources/Tools/Prompts技巧/` 或统一中心 `raw/20_Prompts/`。
 
-```dataview
-TABLE created, tags
-FROM ""
-WHERE file.name != "MOC-Tools"
-SORT file.name ASC
-```
+## 开发与效率工具
+
+- [[raw/03_Resources/Tools/Neovim---现代化可扩展编辑器|Neovim]]
+- [[raw/03_Resources/Tools/Omarchy中文用户须知|Omarchy 中文用户须知]]
+- [[raw/03_Resources/Tools/Dotfies管理方案|Dotfiles 管理方案]]
+- [[raw/03_Resources/Tools/fzf代码仓库|fzf]]
+- [[raw/03_Resources/Tools/Bash-Is-All-You-Need|Bash Is All You Need]]
+- [[raw/03_Resources/Tools/Claude-Code通过OpenRouter调用模型|Claude Code 通过 OpenRouter 调用模型]]
+- [[raw/03_Resources/Tools/Agent专用工具+沙箱路径核心理解|Agent 专用工具 + 沙箱路径核心理解]]
+
+## 媒体与内容生产工作流
+
+- [[raw/03_Resources/Tools/从转录到精华视频-可回溯工作流笔记|从转录到精华视频：可回溯工作流]]
+- [[raw/03_Resources/Tools/2026-08-18-Youtube视频转FlashCard pipline设计|YouTube 视频转 FlashCard Pipeline]]
+- [[raw/03_Resources/Tools/2026-08-05-Markdown文档制作PPT的方案对比|Markdown 文档制作 PPT 方案对比]]
+- [[raw/03_Resources/Tools/电子书按章节拆分方案|电子书按章节拆分方案]]
+
+## 关联入口
+
+- [[raw/30_WIKI/QuickRef/Prompt-速查|Prompt 速查]]
+- [[HOME]]

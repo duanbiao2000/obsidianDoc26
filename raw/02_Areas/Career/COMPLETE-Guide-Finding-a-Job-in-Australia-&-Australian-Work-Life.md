@@ -16,11 +16,11 @@ aliases: ["Australia Jobs Guide", "Australian Work Life 2025"]
 
 ---
 
-## [[SOURCE INFORMATION]]
+## SOURCE INFORMATION
 
 YouTube video by **Living Simply Australia** (Dec 22, 2024), duration 1:19:07. A comprehensive compiled guide covering all aspects of finding a job and working in Australia, updated for 2025. Targets migrants, international students, backpackers, and career changers.
 
-## [[LEARNING FOCUS]]
+## LEARNING FOCUS
 
 > [!tip] Learning Objectives  
 > After this material, you will be able to:
@@ -46,7 +46,7 @@ YouTube video by **Living Simply Australia** (Dec 22, 2024), duration 1:19:07. A
 
 ---
 
-## [[NOTES]]
+## NOTES
 
 ## Chapter 1 — Things to Know Before Applying
 
@@ -478,7 +478,7 @@ YouTube video by **Living Simply Australia** (Dec 22, 2024), duration 1:19:07. A
 
 ---
 
-## [[EXAMPLES, PATTERNS, OR DEMONSTRATIONS]]
+## EXAMPLES, PATTERNS, OR DEMONSTRATIONS
 
 ## Australian Job Search Flow
 
@@ -500,7 +500,7 @@ text
 
 ---
 
-## [[KEY TAKEAWAYS]]
+## KEY TAKEAWAYS
 
 1. **Work rights are the gateway**: your visa determines everything — check conditions before applying.
     
@@ -525,7 +525,7 @@ text
 
 ---
 
-## [[EXAM-READY SUMMARY]]
+## EXAM-READY SUMMARY
 
 ## A. Core Questions
 

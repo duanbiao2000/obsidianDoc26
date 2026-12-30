@@ -133,7 +133,7 @@ excalidraw-plugin: parsed
 
 ## Element Links
 
-3Hw84H78: [[翁家翌访谈 WhynotTV 关键可模仿点#2. 用开源项目当“长期资产”]]
+3Hw84H78: [[raw/02_Areas/English/Expression/翁家翌访谈-WhynotTV-关键可模仿点#2. 用开源项目当“长期资产”]]
 
 %%
 
@@ -1152,7 +1152,7 @@ excalidraw-plugin: parsed
    "isDeleted": false,
    "groupIds": [],
    "boundElements": [],
-   "link": "[[Journals/翁家翌访谈 WhynotTV 关键可模仿点.md#2. 用开源项目当“长期资产”]]",
+   "link": "[[raw/02_Areas/English/Expression/翁家翌访谈-WhynotTV-关键可模仿点#2. 用开源项目当“长期资产”]]",
    "locked": false,
    "frameId": null,
    "hasTextLink": false,

@@ -40,7 +40,7 @@ source:
 
 ---
 
-## **CH. 2 — [[Eliminate Weak Language]]** 消除弱语
+## **CH. 2 — [[raw/02_Areas/English/Expression/Eliminate-Weak-Language]]** 消除弱语
 
 **Core Rule:** Weak vocabulary = undisciplined thinking leaking through words
 

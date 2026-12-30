@@ -104,7 +104,7 @@ related:
 
 优秀提示词机制分析 ^ykGG12cW
 
-[[Prompt Engineering Research Journal]] ^qsnmXY3F
+[[raw/02_Areas/PKM/Prompt-Engineering-Research-Journal]] ^qsnmXY3F
 
 Constraints liberate
 
@@ -129,7 +129,7 @@ Constraints liberate
 
 OkdoEP63: [[写好提示词Prompt#2. “写对问题的 prompt”是什么意思]]
 
-EAQIltoJ: [[Prompt Engineering Research Journal#Analysis Three-Layer Framework]]
+EAQIltoJ: [[raw/02_Areas/PKM/Prompt-Engineering-Research-Journal#Analysis Three-Layer Framework]]
 
 %%
 
@@ -304,7 +304,7 @@ EAQIltoJ: [[Prompt Engineering Research Journal#Analysis Three-Layer Framework]]
    "hasTextLink": true,
    "containerId": null,
    "originalText": "📍Prompt Engineering Research Journal",
-   "rawText": "[[Prompt Engineering Research Journal]]",
+   "rawText": "[[raw/02_Areas/PKM/Prompt-Engineering-Research-Journal]]",
    "lineHeight": 1.25,
    "autoResize": false,
    "customData": {
@@ -454,7 +454,7 @@ EAQIltoJ: [[Prompt Engineering Research Journal#Analysis Three-Layer Framework]]
    "isDeleted": false,
    "groupIds": [],
    "boundElements": [],
-   "link": "[[Prompt Engineering Research Journal#Analysis Three-Layer Framework]]",
+   "link": "[[raw/02_Areas/PKM/Prompt-Engineering-Research-Journal#Analysis Three-Layer Framework]]",
    "locked": false,
    "frameId": null,
    "hasTextLink": false,

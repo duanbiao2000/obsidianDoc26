@@ -16,11 +16,11 @@ aliases: ["RustConf 2025", "Future of Rust"]
 
 ---
 
-## [[SOURCE INFORMATION]]
+## SOURCE INFORMATION
 
 Fast-paced interview compilation from RustConf 2025, hosted by Francesco Ciulla. Features 15 engineers from Oracle, System76, Solana Foundation, JetBrains, Zed Industries, Amazon, Google, Rust Foundation, Tracel AI, Mainmatter, ixpantia, WyeWorks, and Anza. Published March 20, 2026. Duration: 11:42.
 
-## [[LEARNING FOCUS]]
+## LEARNING FOCUS
 
 > [!tip] Learning Objectives
 > After this material, you will be able to:
@@ -36,7 +36,7 @@ Fast-paced interview compilation from RustConf 2025, hosted by Francesco Ciulla.
 > 5. Understand the community culture and collaborative nature of the Rust project
 >     
 
-## [[NOTES]]
+## NOTES
 
 ## Speaker Introductions & Affiliations
 
@@ -142,7 +142,7 @@ Fast-paced interview compilation from RustConf 2025, hosted by Francesco Ciulla.
 - **Dates**: September 8–11, 2026
 - **Website**: [rustconf.com](https://rustconf.com/)
 
-## [[EXAMPLES, PATTERNS, OR DEMONSTRATIONS]]
+## EXAMPLES, PATTERNS, OR DEMONSTRATIONS
 
 ## Rust Adoption Journey (Mikayla Maki, Zed)
 
@@ -167,7 +167,7 @@ text
 |Refactoring Safety|Low|Medium|High|
 |Community Openness|Moderate|High|Very High|
 
-## [[KEY TAKEAWAYS]]
+## KEY TAKEAWAYS
 
 1. **Rust is the only mainstream language combining no GC with memory safety** — this is its core technical differentiator.
 2. **Rust's type system is not just a safety feature — it is an architectural enabler**, allowing large-scale refactors to be done safely and quickly.
@@ -177,7 +177,7 @@ text
 6. **Rust is expanding beyond systems programming** into data science, ML (Burn), blockchain, and developer tooling.
 7. **RustConf 2026 will be held in Montréal, Canada (September 8–11, 2026)** — a key community event to watch.
 
-## [[EXAM-READY SUMMARY]]
+## EXAM-READY SUMMARY
 
 ## A. CORE QUESTIONS
 

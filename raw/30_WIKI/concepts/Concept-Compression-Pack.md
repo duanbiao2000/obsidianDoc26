@@ -5,12 +5,12 @@ created: 2026-06-29
 updated: 2026-06-29
 status: active
 sources:
-  - "[[raw/20_Prompts/copilot/custom/KM-全能知识精炼大师.md]]"
+  - "[[raw/20_Prompts/Copilot/知识管理/KM-全能知识精炼大师]]"
 tags: [concept, knowledge-management, mental-model]
 confidence: high
 related:
   - "[[Knowledge-Refinement-Modes]]"
-  - "[[KM-Universal-Knowledge-Refiner]]"
+  - "[[raw/20_Prompts/Copilot/知识管理/KM-全能知识精炼大师|KM-Universal-Knowledge-Refiner]]"
 ---
 
 # Concept-Compression-Pack
@@ -64,7 +64,7 @@ Enable pattern recognition and better decision-making under complexity through a
 ## Related Pages
 
 - [[Knowledge-Refinement-Modes]]
-- [[KM-Universal-Knowledge-Refiner]]
+- [[raw/20_Prompts/Copilot/知识管理/KM-全能知识精炼大师|KM-Universal-Knowledge-Refiner]]
 
 ## 相关关系
 

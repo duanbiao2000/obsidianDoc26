@@ -6,7 +6,7 @@ related:
   - "[[个人操作系统-SOP模板日历示例]]"
   - "[[系统化行动]]"
   - "[[生产力系统构建.excalidraw]]"
-  - "[[物理笔记本 + Markdown 笔记 + 极简数字工具]]"
+  - "[[raw/02_Areas/PKM/物理笔记本-+-Markdown-笔记-+-极简数字工具]]"
   - "[[当下该做的事_控制杂念是修行]]"
 ---
 ==⚠  Switch to EXCALIDRAW VIEW in the MORE OPTIONS menu of this document. ⚠== You can decompress Drawing data with the command palette: 'Decompress current Excalidraw file'. For more info check in plugin settings under 'Saving'
@@ -305,7 +305,7 @@ MR6xGMOf: [[Tools/Vault diagnostics]]
 
 A0n6oEyF: [[Obsidian ExcaliBrain]]
 
-KtBT5lyF: [[_MOC - PKM]]
+KtBT5lyF: [[raw/02_Areas/PKM/MOC-PKM]]
 
 blIbm0rb: [[29 Incredible Stats that Prove the Power of Visual Marketing]]
 
@@ -24902,7 +24902,7 @@ IoVDNA1w: [[2022.06 Róma]]
 				}
 			],
 			"updated": 1772798459352,
-			"link": "[[_MOC - PKM]]",
+			"link": "[[raw/02_Areas/PKM/MOC-PKM]]",
 			"locked": false,
 			"fontSize": 16,
 			"fontFamily": 1,

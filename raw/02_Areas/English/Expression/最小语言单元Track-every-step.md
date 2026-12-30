@@ -444,7 +444,7 @@ source:
 3. **gift word** /ɡɪft wɜːd/
    注释：n. 英语外来借词（从其他语言借入的词汇）
    例句：you've been talking about gift words right yeah which are words that English is sort of like being given by other languages
-4. **[[Pronunciation drill]]** /prəˌnʌnsiˈeɪʃn drɪl/
+4. **[[raw/01_Projects/IELTS-Prep/Speaking/Pronunciation-drill]]** /prəˌnʌnsiˈeɪʃn drɪl/
    注释：n. 发音训练；发音练习
    例句：I often talk about pronunciation drills that's where I basically give people sentences
 5. **span four decades** /spæn fɔː ˈdekeɪdz/

@@ -214,7 +214,7 @@ Many people separate “study time” from “life time.” This is backwards.
 
 ## Element Links
 
-tWKsbR4A: [[10 things you should NEVER do as an English learner!#7. Don’t learn only through input 📥📤]]
+tWKsbR4A: [[raw/02_Areas/transcript/10-things-you-should-NEVER-do-as-an-English-learner!#7. Don’t learn only through input 📥📤]]
 
 %%
 

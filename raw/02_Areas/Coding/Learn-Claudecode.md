@@ -10,7 +10,7 @@ completed: false
 due:
 source:
 related:
-  - "[[Bash Is All You Need]]"
+  - "[[raw/03_Resources/Tools/Bash-Is-All-You-Need]]"
 ---
 
 [GitHub - shareAI-lab/learn-claude-code: Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1 · GitHub](https://github.com/shareAI-lab/learn-claude-code)

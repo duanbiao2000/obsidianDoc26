@@ -1226,7 +1226,7 @@ If NO to both → likely Tier 3, exclude or flag ⚠️
 
 ## 7. 好工具应该“适度阻力”，而不是一键搞定一切
 
-- Insight: Good AI tools should offer [[productive resistance]], nudging us to reflect, compare and revise, rather than removing all effort and turning thinking into a one‑click operation.
+- Insight: Good AI tools should offer [[raw/02_Areas/Career/productive-resistance]], nudging us to reflect, compare and revise, rather than removing all effort and turning thinking into a one‑click operation.
 - 洞见：好的 AI 工具应该提供“有生产力的阻力”，逼着我们去反思、比较和修改，而不是把一切困难都抹平，让思考变成“一键出结果”。
 
 ---
