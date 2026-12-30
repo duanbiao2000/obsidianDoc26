@@ -16,13 +16,13 @@ aliases: ["Oxford Walking Tour", "Oxford History Tour"]
 
 ---
 
-## [[SOURCE INFORMATION]]
+## SOURCE INFORMATION
 
 A 4K narrated walking tour of Oxford city centre by the YouTube channel _Let's Walk!_, published February 2022. The tour covers approximately 2.2 miles (3.5 km) over ~52 minutes, visiting major landmarks including university colleges, historic churches, libraries, and Oxford Castle.
 
 ---
 
-## [[LEARNING FOCUS]]
+## LEARNING FOCUS
 
 > [!tip] Learning Objectives  
 > After studying this material, you will be able to:
@@ -40,7 +40,7 @@ A 4K narrated walking tour of Oxford city centre by the YouTube channel _Let's W
 
 ---
 
-## [[NOTES]]
+## NOTES
 
 ## Christ Church College
 
@@ -349,7 +349,7 @@ A 4K narrated walking tour of Oxford city centre by the YouTube channel _Let's W
 
 ---
 
-## [[EXAMPLES, PATTERNS, OR DEMONSTRATIONS]]
+## EXAMPLES, PATTERNS, OR DEMONSTRATIONS
 
 ## Landmark Timeline (Chronological Order of Founding)
 
@@ -371,7 +371,7 @@ text
 
 ---
 
-## [[KEY TAKEAWAYS]]
+## KEY TAKEAWAYS
 
 1. Oxford is the home of the oldest university in the English-speaking world, with academic teaching dating back to approximately 1096.
     
@@ -392,7 +392,7 @@ text
 
 ---
 
-## [[EXAM-READY SUMMARY]]
+## EXAM-READY SUMMARY
 
 ## A. CORE QUESTIONS
 

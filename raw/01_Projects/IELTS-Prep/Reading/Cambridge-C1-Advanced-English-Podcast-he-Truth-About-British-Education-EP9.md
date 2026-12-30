@@ -16,11 +16,11 @@ aliases: []
 
 ---
 
-## [[SOURCE INFORMATION]]
+## SOURCE INFORMATION
 
 Advanced English podcast episode discussing the education system in the UK, focusing on fairness, public vs private schools, creativity, exams, and social values.​
 
-## [[LEARNING FOCUS]]
+## LEARNING FOCUS
 
 After this material, you should be able to:
 
@@ -31,7 +31,7 @@ After this material, you should be able to:
 > [!tip] Learning Objectives
 > Focus on understanding the debate structure (pros vs cons) and the advanced vocabulary used to talk about fairness, inequality, and education policy.​
 
-## [[NOTES]]
+## NOTES
 
 ## Introduction and Episode Overview
 
@@ -253,7 +253,7 @@ After this material, you should be able to:
 > [!quote] Final Reflection
 > Education always reflects our values, and that is why the debate about fairness and structure never truly disappears.​
 
-## [[EXAMPLES, PATTERNS, OR DEMONSTRATIONS]]
+## EXAMPLES, PATTERNS, OR DEMONSTRATIONS
 
 ## Example Phrases and Usage from the Episode
 
@@ -283,7 +283,7 @@ text
 
 `+------------------------+-------------------------------+-------------------------------+ | Dimension              | Early Specialization (Europe) | Flexibility (UK)             | +------------------------+-------------------------------+-------------------------------+ | Timing                 | Tracks at 14–15               | Broad until 16               | | Advantage              | Deep early expertise          | Options kept open longer     | | Disadvantage           | Pigeonholed too young         | Hard specialization at A level| | Career impact          | Clear early path              | Dropping subjects closes doors| +------------------------+-------------------------------+-------------------------------+`
 
-## [[KEY TAKEAWAYS]]
+## KEY TAKEAWAYS
 
 1. The UK education system combines broad early study with later strong specialization, balancing flexibility against the risk of closing options when subjects are dropped at 16.​
 2. The coexistence of elite fee-paying schools and state schools creates a perceived two-tier system that affects social mobility, access, and confidence.​
@@ -294,7 +294,7 @@ text
 > [!important] Core Insight
 > Education mirrors broader social values and inequalities; structural reforms alone cannot guarantee fairness without shifts in mindset and culture.​
 
-## [[EXAM-READY SUMMARY]]
+## EXAM-READY SUMMARY
 
 ## What is this?
 

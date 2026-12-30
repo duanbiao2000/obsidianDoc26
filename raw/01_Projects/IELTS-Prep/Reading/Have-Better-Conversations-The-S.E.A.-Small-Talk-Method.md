@@ -26,11 +26,11 @@ prompts: https://prompts.chat/prompts/cmjy4d2z10001k004piau1594_transcript-to-no
 
 [[GENERATIVE AI STUDY ASSISTANT V2]]
 
-## [[SOURCE INFORMATION]]
+## SOURCE INFORMATION
 
 YouTube lesson by James from ENGLISH with James · engVid, published February 27, 2025. Duration: 15 minutes 55 seconds. Targeted at English learners and introverts seeking to improve small talk and conversation initiation skills.​
 
-## [[LEARNING FOCUS]]
+## LEARNING FOCUS
 
 > [!tip] Learning Objectives
 > After studying this material, you will be able to:
@@ -46,7 +46,7 @@ YouTube lesson by James from ENGLISH with James · engVid, published February 27
 > 5. Practice delivering short stories with embedded action and emotion words
 >     
 
-## [[NOTES]]
+## NOTES
 
 ## What Is Small Talk and Why It Matters
 
@@ -156,7 +156,7 @@ S.E.A. is a three-part acronym for constructing a small talk story:​
 > Engaged: "My heart was _racing_ — in anticipation of her soft kiss."
 > The second version pulls the listener in immediately.
 
-## [[EXAMPLES, PATTERNS, OR DEMONSTRATIONS]]
+## EXAMPLES, PATTERNS, OR DEMONSTRATIONS
 
 ## S.E.A. Story Construction Pattern
 
@@ -172,7 +172,7 @@ text
 |"I almost peed my pants because I was so afraid of the dog."|almost peed (physical)|afraid|What dog? Where? Who was there?|
 |"I felt so much love when they let me hold the baby for the first time."|hold (physical act)|love|Whose baby? What was it like?|
 
-## [[KEY TAKEAWAYS]]
+## KEY TAKEAWAYS
 
 1. **Small talk is not trivial** — it is the foundation for all larger relationships and conversations; mastering it signals social and linguistic competence.​
 2. **The S.E.A. method** (Simple, Emotion, Action) is a three-part formula for building powerful one-sentence conversation starters.​
@@ -183,7 +183,7 @@ text
 7. **Delivery practice is essential** — the same sentence said with emotion vs. flatly produces completely different conversational outcomes.​
 8. **Stories create connection** by making the everyday extraordinary and making the listener feel seen and understood.​
 
-## [[EXAM-READY SUMMARY]]
+## EXAM-READY SUMMARY
 
 ## A. CORE QUESTIONS
 

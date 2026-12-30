@@ -5,12 +5,11 @@ created: 2026-06-29
 updated: 2026-06-29
 status: active
 sources:
-  - "[[raw/20_Prompts/copilot/custom/KM-笔记结构化处理器.md]]"
+  - "[[raw/20_Prompts/Copilot/知识管理/KM-笔记结构化处理器]]"
 tags: [concept, knowledge-management, classification]
 confidence: high
 related:
-  - "[[KM-Note-Structuring-Engine]]"
-  - "[[Note-Extraction-Schema]]"
+  - "[[Concept-Compression-Pack]]"
 ---
 
 # Note-Classification-Matrix
@@ -44,10 +43,10 @@ Use this matrix as the first step when processing any note to determine the opti
 
 ## Related Pages
 
-- [[KM-Note-Structuring-Engine]]
+- [[Concept-Compression-Pack]]
 
 ## 相关关系
 
 - [[Knowledge-Refinement-Modes]] ← 支持
 - [[Semantic-Compression]] ← 支持
-- [[Note-Extraction-Schema]]
+

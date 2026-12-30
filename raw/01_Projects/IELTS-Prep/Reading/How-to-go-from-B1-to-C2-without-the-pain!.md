@@ -16,7 +16,7 @@ aliases: ["B1 to C2 Roadmap", "Speaking Success System Levels", "Keith B1-C2 wit
 
 ---
 
-## [[SOURCE INFORMATION]]
+## SOURCE INFORMATION
 
 Video from English Speaking Success (Keith Speaking Academy) presenting a **complete roadmap from B1 to C2** using his three‑step Speaking Success System: discover language, practice it, and review it.  
 高分表达: _study smarter not harder_, _with a system that you enjoy_, _complete roadmap from intermediate to near‑native_
@@ -24,7 +24,7 @@ Video from English Speaking Success (Keith Speaking Academy) presenting a **comp
 The talk walks through **what to focus on and what to avoid** at B1→B2, B2→C1, and C1→C2 so learners can progress “**without the pain**” by adjusting how they use the same core system at each level.  
 高分表达: _what to do and focus on and what not to do_, _once you’ve got clarity on where to focus_, _move up the levels_, _become more confident and fluent in English_（clarity on where to focus = 目标很清晰的表达）
 
-## [[LEARNING FOCUS]]
+## LEARNING FOCUS
 
 > [!tip] Learning Objectives  
 > After this material, you will be able to:
@@ -41,7 +41,7 @@ The talk walks through **what to focus on and what to avoid** at B1→B2, B2→C
 >     高分表达: _practice methods that actually work_, _activate vocabulary_, _master collocations_, _refine your speaking_, _move from clear English to natural English to near‑native English_（这些都是可直接用于 IELTS Task 2 / 口语的表达）
 >     
 
-## [[NOTES]]
+## NOTES
 
 ## Speaking Success System and Level‑Dependent Use
 
@@ -242,7 +242,7 @@ He briefly recommends his **paid courses** mapped to levels: B1 “Fluent Gramma
 He ends by encouraging learners that they **can do all of this** independently, but he is available to help via courses and YouTube, closing with a friendly sign‑off.  
 高分表达: _you can do all of this_, _whatever you decide to do I will always be here for you on YouTube_, _hope you’ve enjoyed it and I’ll see you very very soon_
 
-## [[EXAMPLES, PATTERNS, OR DEMONSTRATIONS]]
+## EXAMPLES, PATTERNS, OR DEMONSTRATIONS
 
 ## Level Progression Mindmap
 
@@ -262,7 +262,7 @@ text
 
 高分表达: _feel stuck_, _sound okay_, _not quite natural_, _small noticeable mistakes_, _lay the foundation_, _finetune your lexical choice_
 
-## [[KEY TAKEAWAYS]]
+## KEY TAKEAWAYS
 
 1. Progress from B1 to C2 is less about studying harder and more about **studying smarter with a system you enjoy**—discover, practise, review—applied differently at each level.  
     高分表达: _study smarter not harder_, _with a system that you enjoy_, _three simple steps are all you need_
@@ -280,7 +280,7 @@ text
     高分表达: _advanced noticing_, _activate language as you build it_, _make your own lists of collocations_, _aim for clarity rather than accent eradication_
     
 
-## [[EXAM-READY SUMMARY]]
+## EXAM-READY SUMMARY
 
 ## A. CORE QUESTIONS
 

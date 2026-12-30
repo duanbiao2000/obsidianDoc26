@@ -16,11 +16,11 @@ aliases: ["Retelling Stories Exercise", "10X Speaking Exercise"]
 
 ---
 
-## [[SOURCE INFORMATION]]
+## SOURCE INFORMATION
 
 English speaking training video by Alex Air (English Speaking Coach) explaining one core exercise—retelling stories—to dramatically improve speaking ability, vocabulary, grammar, and storytelling skills. The video is around 20 minutes long and targets learners of different proficiency levels (from beginners to fluent speakers).​
 
-## [[LEARNING FOCUS]]
+## LEARNING FOCUS
 
 > [!tip] Learning Objectives
 > After this material, you will be able to:
@@ -36,7 +36,7 @@ English speaking training video by Alex Air (English Speaking Coach) explaining 
 > 5. Set consistent, quantifiable goals to build long-term speaking improvement.​
 >     
 
-## [[NOTES]]
+## NOTES
 
 ## Core Exercise: Retelling Stories
 
@@ -330,7 +330,7 @@ English speaking training video by Alex Air (English Speaking Coach) explaining 
 - Find a way to be consistent, ideally with a partner.​
 - The video ends by inviting comments and promoting alexair.com for an online speaking newsletter, free English speaking assessment, and improvement suggestions.​
 
-## [[EXAMPLES, PATTERNS, OR DEMONSTRATIONS]]
+## EXAMPLES, PATTERNS, OR DEMONSTRATIONS
 
 ## Retelling Exercise Checklist (ASCII)
 
@@ -352,7 +352,7 @@ text
 |2|30 seconds|Add some key details, but still concise.​|
 |3|60 seconds|Balanced: more detail yet straight to the point.​|
 
-## [[KEY TAKEAWAYS]]
+## KEY TAKEAWAYS
 
 1. Retelling stories is a single, high-impact exercise that combines input and output to improve speaking, vocabulary, grammar, and storytelling all at once.​
 2. The ideal text difficulty is slightly above your level, with about 5–10 new words, phrases, or structures per text for optimal learning.​
@@ -363,7 +363,7 @@ text
 7. Consistency and volume—measured in total hours or number of texts retold—matter more than which exact variation you choose.​
 8. Doing the exercise with a partner leverages the social nature of language and adds accountability, making long-term practice more likely.​
 
-## [[EXAM-READY SUMMARY]]
+## EXAM-READY SUMMARY
 
 ## A. CORE QUESTIONS
 

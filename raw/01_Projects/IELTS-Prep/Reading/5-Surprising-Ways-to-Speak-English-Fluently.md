@@ -20,11 +20,11 @@ aliases: ["English Fluency Tips", "5 Ways Fluent English"]
 
 ---
 
-## [[SOURCE INFORMATION]]
+## SOURCE INFORMATION
 
 YouTube video by Keith O'Hare from the **English Speaking Success** channel (4.13M subscribers). Published July 5, 2025. Runtime: 20 minutes 15 seconds. Targeted at intermediate to upper-intermediate English learners, with particular relevance for IELTS candidates.
 
-## [[LEARNING FOCUS]]
+## LEARNING FOCUS
 
 > [!tip] Learning Objectives  
 > After studying this material, you will be able to:
@@ -44,7 +44,7 @@ YouTube video by Keith O'Hare from the **English Speaking Success** channel (4.1
 > 7. Apply the bonus "Fake Accent Challenge" to improve natural intonation
 >
 
-## [[NOTES]]
+## NOTES
 
 ## Tip 1 — Read More[[youtube](https://www.youtube.com/watch?v=L9vvQDs1cgM)]​
 
@@ -206,7 +206,7 @@ YouTube video by Keith O'Hare from the **English Speaking Success** channel (4.1
 
   - Enjoyable and low-pressure
 
-## [[EXAMPLES, PATTERNS, OR DEMONSTRATIONS]]
+## EXAMPLES, PATTERNS, OR DEMONSTRATIONS
 
 **Three-Point Framework in Action** (Tip 2):
 
@@ -238,7 +238,7 @@ text
 
 `mindmap   root((English Fluency))    Read More      Read for fluency      Think in English      No translation    Speak to Yourself      Mirror practice      Three-point framework      Daily habit    Activate Vocabulary      Shadow content      ChatGPT practice      Mimic accents    Practice with Strangers      Online apps      Course communities      Impromptu talks    Music and Chunks      Suno.com AI songs      Sing along      Stress and rhythm    Bonus      Fake Accent Challenge      Sound origin awareness`
 
-## [[KEY TAKEAWAYS]]
+## KEY TAKEAWAYS
 
 1. **Reading for fluency trains the brain to think in English**, which eliminates translation delay and directly accelerates spoken fluency.
 
@@ -252,7 +252,7 @@ text
 
 6. **The Fake Accent Challenge trains muscle memory** for sounds and is an underused but highly effective technique for improving natural-sounding speech.
 
-## [[EXAM-READY SUMMARY]]
+## EXAM-READY SUMMARY
 
 ## A. CORE QUESTIONS
 

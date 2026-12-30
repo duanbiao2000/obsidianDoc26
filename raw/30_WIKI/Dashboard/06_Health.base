@@ -7,7 +7,7 @@ filters:
 formulas:
   days_since_modified: '(today() - file.mtime).days'
   modified_date: 'file.mtime.format("yyyy-MM-dd")'
-  area: 'file.folder.split("/")[0]'
+  area: 'if(file.folder == "raw", "raw", file.folder.split("/")[1])'
 views:
   - type: table
     name: 缺少 tags 的笔记

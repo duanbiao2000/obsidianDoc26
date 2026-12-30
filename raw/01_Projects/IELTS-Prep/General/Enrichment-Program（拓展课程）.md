@@ -71,7 +71,7 @@ created: 2026-04-23
 
 | 概念 | 关系 |
 | --- | --- |
-| [[formative assessment（形成性评估）]] | 拓展课程天然是形成性的——没有考试，只有探索和反馈 |
+| [[raw/02_Areas/Philosophy/formative-assessment（形成性评估）]] | 拓展课程天然是形成性的——没有考试，只有探索和反馈 |
 | high-stakes exams / teach to the test | 拓展课程的**最大威胁**——当一切向考试看齐，拓展最先被牺牲 |
 | [[结构本身就是高分信号]] | 教育话题词库里的 **intrinsic motivation, intellectually curious, nurture, fall through the cracks** 全部可以直接套用 |
 
@@ -164,8 +164,8 @@ I'd never really thought about it in these terms before, but I think the issue i
 
 | 来源 | 具体使用 |
 | --- | --- |
-| [[Enrichment Program（拓展课程）]] | enrichment program, the first to be cut, absent from the equation, reinforce existing inequalities, foster intellectual curiosity |
-| [[formative assessment（形成性评估）]] | formative feedback（Part 2 结尾核心段落）, "here's how to improve" vs "here's your score" |
+| [[raw/01_Projects/IELTS-Prep/General/Enrichment-Program（拓展课程）]] | enrichment program, the first to be cut, absent from the equation, reinforce existing inequalities, foster intellectual curiosity |
+| [[raw/02_Areas/Philosophy/formative-assessment（形成性评估）]] | formative feedback（Part 2 结尾核心段落）, "here's how to improve" vs "here's your score" |
 | [[结构本身就是高分信号]] — 转折与让步 | That said, And yet |
 | [[结构本身就是高分信号]] — 引出盲点 | What often goes unnoticed is... |
 | [[结构本身就是高分信号]] — 因果与递进 | the knock-on effect is... |
