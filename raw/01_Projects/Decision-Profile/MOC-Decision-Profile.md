@@ -2,7 +2,7 @@
 type: moc
 tags: [moc, decision, project]
 created: 2026-08-03
-updated: 2026-08-03
+updated: 2026-12-30
 ---
 
 # 🎯 Decision-Profile · 决策画像
@@ -15,6 +15,9 @@ updated: 2026-08-03
 - [[raw/01_Projects/Decision-Profile/README|使用手册]]
 
 ## 🗂️ 决策卡
+
+- [[Cards/2026-12-30-决策-低频项目归位与MOC策略|2026-12-30 低频项目归位与 MOC 策略（待确认）]]
+- [[Cards/2026-08-03-决策-雅思口语系统升级|2026-08-03 雅思口语系统升级]]
 
 ```dataview
 TABLE status AS 状态, stakes AS 风险, confidence AS 信心, category AS 类别
