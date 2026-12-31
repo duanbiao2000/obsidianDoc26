@@ -2,7 +2,7 @@
 title: "MOC-PKM"
 type: overview
 created: 2026-07-01
-updated: 2026-12-30
+updated: 2026-12-31
 status: active
 tags: [moc, pkm]
 confidence: medium
