@@ -47,7 +47,7 @@ source:
 
 - [[raw/03_Resources/Notion-迁移-Notebook索引|Notion 迁移索引｜Notebook]]
 - [[raw/03_Resources/Notion-迁移-ReadingList索引|Notion 迁移索引｜Media (Reading List)]]
-- [[raw/03_Resources/Notion-迁移-代码仓库001期索引|Notion 迁移索引｜代码仓库001期]]（`truncated_snapshot: true`，不完整快照）
+- [[raw/03_Resources/Notion-迁移-代码仓库001期索引|Notion 迁移索引｜代码仓库001期]]（已补全 199 条）
 
 ## 关联入口
 

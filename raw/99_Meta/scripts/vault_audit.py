@@ -56,6 +56,7 @@ LINK_NOISE_PREFIXES = (
     ("raw", "99_Meta", "skills"),
     ("raw", "04_Archive"),
     ("raw", "99_Meta", "archive"),
+    ("raw", "01_Projects", "Decision-Profile", "Templates"),
 )
 NOTE_EXTS = {".md", ".canvas"}
 ATT_EXTS = {
@@ -134,9 +135,28 @@ def read_bytes(path: Path) -> bytes:
 
 
 def strip_code(text: str) -> str:
-    # Fenced blocks first: an inline pass run first swallows two backticks of
-    # every ``` fence and leaks the block body into link scanning.
-    return INLINE_CODE_RE.sub("", CODE_BLOCK_RE.sub("", text))
+    # Strip CommonMark fenced blocks first (respecting fence length >= 3 so
+    # inner ``` blocks inside ```` blocks do not close the outer fence early).
+    out_lines = []
+    fence_char = ""
+    fence_len = 0
+    for line in text.splitlines(keepends=True):
+        m = re.match(r"^[ \t]{0,3}(`{3,}|~{3,})(.*)$", line)
+        if not fence_char:
+            if m:
+                ch = m.group(1)[0]
+                if ch == "`" and "`" in m.group(2):
+                    out_lines.append(line)
+                else:
+                    fence_char = ch
+                    fence_len = len(m.group(1))
+            else:
+                out_lines.append(line)
+        else:
+            if m and m.group(1)[0] == fence_char and len(m.group(1)) >= fence_len and not m.group(2).strip():
+                fence_char = ""
+                fence_len = 0
+    return INLINE_CODE_RE.sub("", "".join(out_lines))
 
 
 def read_text(path: Path) -> str:

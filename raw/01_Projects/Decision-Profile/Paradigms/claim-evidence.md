@@ -25,7 +25,7 @@ status: active
 库内 [[批判性思维]] · [[Critical thinking]]
 
 ## 关联
-- [[00-Paradigm-Index]] · [[heuristic-calibration]]
+- [[00-Paradigm-Index]] · `heuristic-calibration`（待建）
 
 ## 使用记录
 （由决策卡第 6 节回写：哪张卡、效果）

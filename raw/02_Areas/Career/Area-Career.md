@@ -7,7 +7,7 @@ status: active
 tags: [area, career]
 confidence: high
 related:
-  - "[[MOC-Areas]]"
+  - "[[HOME|知识库指挥台]]"
   - "[[MOC-Concepts]]"
 ---
 
@@ -35,7 +35,7 @@ related:
 
 ## 相关 MOC
 
-- [[MOC-Areas]]
+- [[HOME|知识库指挥台]]
 - [[MOC-Concepts]]
 - [[MOC-Meta]]
 

@@ -18,7 +18,7 @@ updated: 2026-08-03
 | 高风险 / 不可逆 | [[pre-mortem\|前置验尸]] · [[inversion\|逆向思维]] | [[10-10-10\|10/10/10]] |
 | 学习 / 技能投入 | [[circle-of-competence\|能力圈]] · [[opportunity-cost\|机会成本]] | [[problem-framing\|问题定义]] |
 | 关系 / 人际 | [[10-10-10\|10/10/10]] · [[inversion\|逆向思维]] | [[energy-check\|精力状态检查]] |
-| 任何决策的前置 | [[problem-framing\|问题定义]] → [[claim-evidence\|批判性检验]] → [[heuristic-calibration\|启发式校准]] | — |
+| 任何决策的前置 | [[problem-framing\|问题定义]] → [[claim-evidence\|批判性检验]] → 启发式校准（`heuristic-calibration`，待建） | — |
 
 ## 库内概念（自有，优先）
 
@@ -26,7 +26,7 @@ updated: 2026-08-03
 2. [[asymmetric-payoff|非对称决策 (凸性 / 赔率)]]
 3. [[problem-framing|问题定义]]
 4. [[claim-evidence|批判性检验]]
-5. [[heuristic-calibration|启发式校准]]
+5. 启发式校准（`heuristic-calibration`，待建）
 6. [[energy-check|精力状态检查]]
 
 ## 高手经典（精选起步）
