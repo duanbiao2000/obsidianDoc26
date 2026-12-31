@@ -16,7 +16,7 @@ Here's my take — the underlying need is to make a dense technical spec _feel_ 
 There are things in this world that refuse to be named all at once.
 
 Claude Code is one of them.---
-![[Pasted image 20260320111656.png]]
+（原图已缺失：`Pasted image 20260320111656.png`）
 **The agent loop** is the heartbeat. You don't hear it most of the time. It runs beneath everything — perceiving, deciding, acting, returning to perceive again. Like a man who walks the same road every morning not because he must, but because the road is where thinking happens.
 
 **Tools** are the hands. `bash` to make noise in the world. `read` and `write` to leave marks. A browser, for when the world won't come to you. They are not remarkable in themselves. Neither is a knife. What matters is that someone knows how to hold one.

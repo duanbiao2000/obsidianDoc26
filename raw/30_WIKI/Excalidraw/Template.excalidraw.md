@@ -21,7 +21,7 @@ tags:
 
 ## Embedded Files
 
-5dd66884daa57d86c6a1ae0b95f84c66f6c87f1a: [[Pasted Image 20260305003750_093.png]]
+5dd66884daa57d86c6a1ae0b95f84c66f6c87f1a: （原图已缺失：Pasted Image 20260305003750_093.png）
 
 %%
 
