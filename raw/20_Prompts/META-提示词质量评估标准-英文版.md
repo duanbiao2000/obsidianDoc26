@@ -1,12 +1,13 @@
 ---
-title: "Prompt-Quality-Assessment-Standard"
 type: prompt
-created: 2026-06-29
-updated: 2026-12-29
 status: active
+created: 2026-06-29
+updated: 2026-12-31
+tags: [prompt, quality-assessment, prompt-engineering]
+source: ""
+title: "Prompt-Quality-Assessment-Standard"
 sources:
   - "[[raw/20_Prompts/Copilot/提示词质量评估标准]]"
-tags: [prompt, quality-assessment, prompt-engineering]
 confidence: high
 related:
   - "KM-Universal-Note-Restructuring-Engine"

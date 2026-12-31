@@ -1,18 +1,21 @@
 ---
+type: prompt
+status: active
+created: 2026-05-29
+updated: 2026-12-31
 tags:
   - prompt
   - Domain/KnowledgeManagement
   - Type/Tool
   - Status/Done
+source: ""
 sources:
   - "[[KM-多模式知识精炼-英文基准版]]"
-created: 2026-05-29
 copilot-command-context-menu-enabled: true
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 view-count: 0
-update: 2026-01-24
 related:
   - "[[TH-概念剖析机]]"
   - "[[KM-关键概念提取与应用路径分析]]"

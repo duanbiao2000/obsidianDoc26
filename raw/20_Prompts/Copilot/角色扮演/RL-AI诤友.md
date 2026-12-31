@@ -1,11 +1,11 @@
 ---
-title: AI 诤友 · 真理之锚
 type: prompt
 status: active
 created: 2026-05-28
 updated: 2026-12-31
 tags: [Prompt, 角色扮演, 批判性思维, 决策]
-source:
+source: ""
+title: AI 诤友 · 真理之锚
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991

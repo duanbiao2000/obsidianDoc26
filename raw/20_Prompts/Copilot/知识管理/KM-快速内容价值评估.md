@@ -1,19 +1,23 @@
 ---
+type: prompt
+status: active
+created: 2026-12-31
+updated: 2026-12-31
+tags:
+  - Domain/AI/PromptEngineering
+  - Type/Reference
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 8
-update: 2026-01-09 13:14
 related:
   - "[[RL-首席智库专家]]"
   - "[[KM-思维导图大纲]]"
   - "[[META-提示词工程速查表]]"
   - "[[TD-代码审查专家]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 ## 🎯 任务：快速内容价值评估
 

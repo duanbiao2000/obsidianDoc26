@@ -1,12 +1,13 @@
 ---
-title: "IELTS-Official-Speaking-Question-Set-Generator"
 type: prompt
-created: 2026-06-29
-updated: 2026-12-29
 status: active
+created: 2026-06-29
+updated: 2026-12-31
+tags: [prompt, ielts, speaking, question-generation]
+source: ""
+title: "IELTS-Official-Speaking-Question-Set-Generator"
 sources:
   - "[[raw/20_Prompts/Copilot/IELTS-从视频生成官方格式口语题组]]"
-tags: [prompt, ielts, speaking, question-generation]
 confidence: high
 related:
   - "IELTS-8.5-Speaking-Corpus-Generation-Rules"

@@ -1,19 +1,23 @@
 ---
+type: prompt
+status: active
+created: 2026-12-31
+updated: 2026-12-31
+tags:
+  - Domain/AI/PromptEngineering
+  - Type/Reference
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 7
-update: 2026-01-09 13:22
 related:
   - "[[KM-心智模型原子笔记]]"
   - "[[TH-知识结构与研究问题生成]]"
   - "[[RL-C-level知识架构顾问]]"
   - "[[TH-通用思维模式元认知式提问]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 # 📐 Prompt: Orthogonal Note Architect
 

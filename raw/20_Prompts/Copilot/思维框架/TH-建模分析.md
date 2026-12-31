@@ -1,16 +1,19 @@
 ---
+type: prompt
+status: active
+created: 2026-01-25
+updated: 2026-12-31
 tags:
   - prompt
   - Domain/AI/PromptEngineering
   - Type/Reference
-created: 2026-01-25
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 6
-update: 2026-01-06 18:57
 related:
   - "[[KM-知识图谱构建分析师]]"
   - "[[KM-深度研读与学术分析助手]]"

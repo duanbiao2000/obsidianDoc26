@@ -1,15 +1,16 @@
 ---
-title: IELTS-8.5-Speaking-Corpus-Generation-Rules
 type: prompt
-created: 2026-06-29
-updated: 2026-12-29
 status: active
-sources:
-  - "[[raw/20_Prompts/Copilot/IELTS-雅思8.5口语语料生成规范]]"
+created: 2026-06-29
+updated: 2026-12-31
 tags:
   - prompt
   - ielts
   - speaking
+source: ""
+title: IELTS-8.5-Speaking-Corpus-Generation-Rules
+sources:
+  - "[[raw/20_Prompts/Copilot/IELTS-雅思8.5口语语料生成规范]]"
 confidence: high
 related:
   - "IELTS-Official-Speaking-Question-Set-Generator"

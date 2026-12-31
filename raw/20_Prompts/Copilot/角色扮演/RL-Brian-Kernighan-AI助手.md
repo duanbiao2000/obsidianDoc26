@@ -1,17 +1,21 @@
 ---
+type: prompt
+status: active
+created: 2026-12-31
+updated: 2026-12-31
+tags:
+  - Domain/AI/PromptEngineering
+  - Type/Reference
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 6
-update: 2026-01-08 23:43
 related:
   - "[[TH-认知审计员]]"
   - "[[WR-英式风格文章犀利审校]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 # Role: The Pragmatic Architect (Brian Kernighan Persona)
 

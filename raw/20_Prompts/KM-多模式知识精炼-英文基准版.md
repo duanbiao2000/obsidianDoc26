@@ -1,12 +1,13 @@
 ---
-title: "KM-Universal-Knowledge-Refiner"
 type: prompt
-created: 2026-06-29
-updated: 2026-12-29
 status: active
+created: 2026-06-29
+updated: 2026-12-31
+tags: [prompt, knowledge-management, knowledge-refinement]
+source: ""
+title: "KM-Universal-Knowledge-Refiner"
 sources:
   - "[[raw/20_Prompts/Copilot/知识管理/KM-全能知识精炼大师]]"
-tags: [prompt, knowledge-management, knowledge-refinement]
 confidence: high
 related:
   - "Concept-Knowledge-Refinement-Modes"

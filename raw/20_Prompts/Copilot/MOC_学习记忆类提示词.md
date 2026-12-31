@@ -1,9 +1,13 @@
 ---
+type: moc
+status: active
+created: 2026-06-05
+updated: 2026-12-31
 tags:
   - prompt
   - Domain/AI/PromptEngineering
   - Type/Reference
-created: 2026-06-05
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: false
 copilot-command-context-menu-order: 9007199254740991
@@ -12,7 +16,6 @@ copilot-command-last-used: 0
 related:
   - "[[MOC_知识管理类提示词]]"
   - "[[Copilot提示词分类索引]]"
-update: 2026-01-26
 ---
 # MOC: 学习记忆类提示词
 

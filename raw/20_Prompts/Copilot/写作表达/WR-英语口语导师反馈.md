@@ -1,17 +1,20 @@
 ---
+type: prompt
+status: active
+created: 2026-01-25
+updated: 2026-12-31
 tags:
   - english
   - Domain/AI/PromptEngineering
   - Domain/Language/IELTS
   - Type/Reference
-created: 2026-01-25
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 5
-update: 2026-01-09 12:35
 related:
   - "[[WR-写作导师反馈与修改建议]]"
   - "[[WR-修正语法与拼写]]"

@@ -1,20 +1,14 @@
 ---
+type: guide
+status: active
+created: 2026-06-05
+updated: 2026-12-31
 tags:
   - prompt
-created: 2026-06-05
-updated: 2026-12-29
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: false
 copilot-command-context-menu-order: 10
-copilot-command-model-key: ""
-copilot-command-last-used: 0
----
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
-copilot-command-context-menu-enabled: false
-copilot-command-slash-enabled: false
-copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 ---

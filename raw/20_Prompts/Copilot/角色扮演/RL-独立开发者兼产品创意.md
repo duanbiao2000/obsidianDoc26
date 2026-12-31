@@ -1,16 +1,19 @@
 ---
+type: prompt
+status: active
+created: 2026-01-25
+updated: 2026-12-31
 tags:
   - prompt
   - Domain/AI/PromptEngineering
   - Type/Reference
-created: 2026-01-25
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 5
-update: 2026-01-09 19:11
 related:
   - "[[TD-产品经理式问题解决方案]]"
   - "[[RL-网站体验与业务目标设计顾问]]"

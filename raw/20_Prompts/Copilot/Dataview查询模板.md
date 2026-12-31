@@ -1,9 +1,13 @@
 ---
+type: dataview
+status: active
+created: 2026-05-28
+updated: 2026-12-31
 tags:
   - prompt
   - Domain/AI/PromptEngineering
   - Type/Template
-created: 2026-05-28
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: false
 copilot-command-context-menu-order: 9007199254740991
@@ -11,7 +15,6 @@ copilot-command-model-key: ""
 copilot-command-last-used: 0
 related:
   - "[[Copilot提示词分类索引]]"
-update: 2026-12-29
 ---
 # Dataview 查询模板
 

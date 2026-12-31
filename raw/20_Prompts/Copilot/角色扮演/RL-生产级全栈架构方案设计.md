@@ -1,16 +1,19 @@
 ---
+type: prompt
+status: active
+created: 2026-05-28
+updated: 2026-12-31
 tags:
   - prompt
   - Domain/AI/PromptEngineering
   - Type/Reference
-created: 2026-05-28
+source: ""
 copilot-command-context-menu-enabled: true
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 0
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 0
-update: 2026-01-24
 related:
   - "[[TD-深度系统架构师]]"
   - "[[TD-代码审查专家]]"

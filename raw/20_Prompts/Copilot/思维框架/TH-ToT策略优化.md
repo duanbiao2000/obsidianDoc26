@@ -1,16 +1,20 @@
 ---
+type: prompt
+status: active
+created: 2026-12-31
+updated: 2026-12-31
+tags:
+  - Domain/AI/PromptEngineering
+  - Type/Reference
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 4
-update: 2026-01-09 13:34
 related:
   - "[[TD-HTML页面生成与排版优化]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 # Mission: 使用 ToT 策略优化 {activeNote}
 

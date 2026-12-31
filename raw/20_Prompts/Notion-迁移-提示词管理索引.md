@@ -1,12 +1,15 @@
 ---
-title: "Notion 迁移索引｜提示词管理"
+type: index
+status: "index-reference"
+created: 2026-12-31
+updated: 2026-12-31
+tags:
+  - notion-migration
 source: "Notion Life Wiki / 提示词管理"
+title: "Notion 迁移索引｜提示词管理"
 migrated_at: "2026-12-31"
 record_count: 37
 truncated_snapshot: false
-status: "index-reference"
-tags:
-  - notion-migration
 ---
 
 # Notion 迁移索引｜提示词管理

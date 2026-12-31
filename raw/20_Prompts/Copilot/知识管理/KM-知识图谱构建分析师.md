@@ -1,11 +1,15 @@
 ---
+type: prompt
+status: active
+created: 2026-05-29
+updated: 2026-12-31
 tags:
   - prompt
   - Domain/AI/PromptEngineering
   - Type/Reference
+source: ""
 sources:
   - "[[KM-知识图谱关联建议-英文基准版]]"
-created: 2026-05-29
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991

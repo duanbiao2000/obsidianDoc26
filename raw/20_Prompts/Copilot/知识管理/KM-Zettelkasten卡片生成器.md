@@ -1,8 +1,12 @@
 ---
+type: prompt
+status: active
+created: 2026-05-29
+updated: 2026-12-31
 tags:
   - prompt
+source: ""
 sources:
-created: 2026-05-29
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991

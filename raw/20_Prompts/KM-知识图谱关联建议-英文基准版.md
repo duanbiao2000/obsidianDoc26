@@ -1,13 +1,14 @@
 ---
-title: "KM-知识图谱关联建议（英文基准版）"
 type: prompt
+status: active
 created: 2026-06-29
 updated: 2026-12-31
-status: active
+tags: [prompt, knowledge-management, knowledge-graph]
+source: ""
+title: "KM-知识图谱关联建议（英文基准版）"
 aliases: ["KM-Knowledge-Graph-Synapse-Builder"]
 sources:
   - "[[KM-知识图谱构建分析师]]"
-tags: [prompt, knowledge-management, knowledge-graph]
 confidence: high
 related:
   - "[[DA-文本语义分析与知识图谱]]"

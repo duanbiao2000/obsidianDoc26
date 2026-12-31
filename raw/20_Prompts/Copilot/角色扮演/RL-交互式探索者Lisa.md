@@ -1,19 +1,23 @@
 ---
+type: prompt
+status: active
+created: 2026-12-31
+updated: 2026-12-31
+tags:
+  - Domain/AI/PromptEngineering
+  - Type/Reference
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 1753153127221
 view-count: 3
-update: 2026-01-09 12:09
 related:
   - "[[TH-交互式苏格拉底诘问引擎]]"
   - "[[KM-深度研读与学术分析助手]]"
   - "[[TH-归纳推理引擎]]"
   - "[[TH-建模分析]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 ### **[[RL-交互式探索者Lisa]] (符號優化版)**
 

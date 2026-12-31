@@ -1,16 +1,19 @@
 ---
+type: prompt
+status: active
+created: 2026-01-25
+updated: 2026-12-31
 tags:
   - prompt
   - Domain/AI/PromptEngineering
   - Type/Reference
-created: 2026-01-25
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 4
-update: 2026-01-06 17:59
 related:
   - "[[WR-清晰化表达]]"
   - "[[TD-技术知识萃取专家]]"

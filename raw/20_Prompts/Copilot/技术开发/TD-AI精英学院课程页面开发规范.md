@@ -1,16 +1,20 @@
 ---
+type: prompt
+status: active
+created: 2026-12-31
+updated: 2026-12-31
+tags:
+  - Domain/AI/PromptEngineering
+  - Type/Reference
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 1753015956234
 view-count: 7
-update: 2026-01-09 18:51
 related:
   - "[[WR-写作导师反馈与修改建议]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 # 🛠️ AI精英学院™ 页面开发规范 (v3.2)
 

@@ -1,16 +1,19 @@
 ---
+type: prompt
+status: active
+created: 2026-05-29
+updated: 2026-12-31
 tags:
   - prompt
   - Domain/AI/PromptEngineering
   - Type/Reference
-created: 2026-05-29
+source: ""
 copilot-command-context-menu-enabled: true
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 7
-update: 2026-01-09 13:10
 related:
   - "[[META-提示词工程速查表]]"
   - "[[TD-上下文工程专家]]"

@@ -1,16 +1,19 @@
 ---
+type: prompt
+status: active
+created: 2026-05-29
+updated: 2026-12-31
 tags:
   - prompt
   - Domain/AI/PromptEngineering
   - Type/Reference
-created: 2026-05-29
+source: ""
 view-count: 8
 copilot-command-context-menu-enabled: true
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 10
 copilot-command-model-key: ""
 copilot-command-last-used: 0
-update: 2026-01-09 19:15
 related:
   - "[[TH-明确意图沟通价值与可维护]]"
   - "[[TD-PRD全链路分析与设计]]"

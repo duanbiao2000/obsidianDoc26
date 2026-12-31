@@ -1,11 +1,11 @@
 ---
-title: 用五岁儿童能懂的方式解释
 type: prompt
 status: active
 created: 2026-05-28
 updated: 2026-12-31
 tags: [Prompt, 写作表达, 简化, 解释]
-source:
+source: ""
+title: 用五岁儿童能懂的方式解释
 copilot-command-context-menu-enabled: true
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 1040

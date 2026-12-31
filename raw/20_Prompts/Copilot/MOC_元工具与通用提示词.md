@@ -4,6 +4,7 @@ status: active
 created: 2026-12-31
 updated: 2026-12-31
 tags: [moc, prompts, copilot]
+source: ""
 ---
 # MOC: 元工具、通用工具与参考示例
 

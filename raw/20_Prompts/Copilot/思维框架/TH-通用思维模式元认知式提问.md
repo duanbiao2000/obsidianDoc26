@@ -1,11 +1,11 @@
 ---
-title: 通用思维模式 · 元认知式提问
 type: prompt
 status: active
 created: 2026-05-28
 updated: 2026-12-31
 tags: [Prompt, 思维框架, 元认知, 提问]
-source:
+source: ""
+title: 通用思维模式 · 元认知式提问
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991

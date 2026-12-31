@@ -1,17 +1,8 @@
 ---
-copilot-command-context-menu-enabled: false
-copilot-command-slash-enabled: true
-copilot-command-context-menu-order: 9007199254740991
-copilot-command-model-key: ""
-copilot-command-last-used: 0
-view-count: 0
-update: 2026-01-24
-related:
-  - "[[TH-前提假设逻辑结论分析]]"
-  - "[[WR-英式风格文章犀利审校]]"
-  - "[[RL-C-level知识架构顾问]]"
-  - "[[TH-苏菲式认知重构元提示词]]"
-  - "[[LR-深度复盘私人教练]]"
+type: prompt
+status: active
+created: 2026-12-31
+updated: 2026-12-31
 tags:
   - Logic
   - CriticalThinking
@@ -21,6 +12,19 @@ tags:
   - Logic
   - CriticalThinking
   - Audit
+source: ""
+copilot-command-context-menu-enabled: false
+copilot-command-slash-enabled: true
+copilot-command-context-menu-order: 9007199254740991
+copilot-command-model-key: ""
+copilot-command-last-used: 0
+view-count: 0
+related:
+  - "[[TH-前提假设逻辑结论分析]]"
+  - "[[WR-英式风格文章犀利审校]]"
+  - "[[RL-C-level知识架构顾问]]"
+  - "[[TH-苏菲式认知重构元提示词]]"
+  - "[[LR-深度复盘私人教练]]"
 ---
 # TH-逻辑审计与批判性思维综合工具
 

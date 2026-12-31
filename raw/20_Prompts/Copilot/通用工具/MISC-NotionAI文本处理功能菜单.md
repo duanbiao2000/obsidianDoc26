@@ -1,18 +1,22 @@
 ---
+type: prompt
+status: active
+created: 2026-12-31
+updated: 2026-12-31
+tags:
+  - Domain/AI/PromptEngineering
+  - Type/Reference
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 3
-update: 2026-01-08 23:52
 related:
   - "[[KM-生成极简TLDR摘要]]"
   - "[[WR-简单清晰英语风格改写]]"
   - "[[TH-认知降噪专家]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 学习并记忆以下提示词,将Notion AI的主要功能以有序列表的格式给出, 等待我按照给出列表的序号(1-8)进行调用. 以对{activeNote}进行优化.
 

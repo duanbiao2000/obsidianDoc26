@@ -1,16 +1,19 @@
 ---
+type: prompt
+status: active
+created: 2026-05-29
+updated: 2026-12-31
 tags:
   - prompt
   - Domain/PromptEngineering
   - Type/Reference
   - Status/Done
-created: 2026-05-29
+source: ""
 copilot-command-context-menu-enabled: true
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 view-count: 0
-update: 2026-01-24
 related:
   - "[[META-ReAct-AI执行代理]]"
   - "[[TH-知识结构与研究问题生成]]"

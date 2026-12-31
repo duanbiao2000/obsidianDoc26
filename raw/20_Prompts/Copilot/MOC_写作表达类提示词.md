@@ -1,11 +1,15 @@
 ---
+type: moc
+status: active
+created: 2026-12-31
+updated: 2026-12-31
 tags:
   - Domain/AI/PromptEngineering
   - Type/Reference
+source: ""
 related:
   - "[[MOC_知识管理类提示词]]"
   - "[[Copilot提示词分类索引]]"
-update: 2026-12-29
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: false
 copilot-command-context-menu-order: 9007199254740991

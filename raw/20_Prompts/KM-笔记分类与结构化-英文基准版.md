@@ -1,11 +1,12 @@
 ---
-title: "KM-Note-Structuring-Engine"
 type: prompt
-created: 2026-06-29
-updated: 2026-12-29
 status: active
-sources:
+created: 2026-06-29
+updated: 2026-12-31
 tags: [prompt, knowledge-management, note-structuring]
+source: ""
+title: "KM-Note-Structuring-Engine"
+sources:
 confidence: high
 related:
   - "Concept-Note-Classification-Matrix"

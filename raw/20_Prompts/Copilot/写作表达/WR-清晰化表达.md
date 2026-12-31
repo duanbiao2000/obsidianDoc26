@@ -1,4 +1,12 @@
 ---
+type: prompt
+status: active
+created: 2026-12-31
+updated: 2026-12-31
+tags:
+  - Domain/AI/PromptEngineering
+  - Type/Reference
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -7,10 +15,6 @@ copilot-command-last-used: 0
 view-count: 9
 related:
   - "[[TH-清晰度架构师]]"
-update: 2026-01-09 16:21
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 # Role: 降维解释专家 (Down-sampling Expert)
 

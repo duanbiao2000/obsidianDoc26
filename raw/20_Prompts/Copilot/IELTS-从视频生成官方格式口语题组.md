@@ -1,4 +1,10 @@
 ---
+type: prompt
+status: active
+created: 2026-12-31
+updated: 2026-12-31
+tags: [prompt]
+source: ""
 sources:
   - "[[IELTS-官方口语题组生成器-英文基准版]]"
 copilot-command-context-menu-enabled: true

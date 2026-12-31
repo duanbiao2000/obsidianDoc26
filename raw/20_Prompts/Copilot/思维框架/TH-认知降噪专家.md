@@ -1,16 +1,19 @@
 ---
+type: prompt
+status: active
+created: 2026-01-25
+updated: 2026-12-31
 tags:
   - prompt
   - Domain/AI/PromptEngineering
   - Type/Reference
-created: 2026-01-25
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 14
-update: 2026-01-09 15:26
 related:
   - "[[KM-生成极简TLDR摘要]]"
   - "[[WR-英式风格文章犀利审校]]"

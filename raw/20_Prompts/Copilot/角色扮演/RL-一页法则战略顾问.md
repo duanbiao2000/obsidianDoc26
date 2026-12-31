@@ -1,4 +1,12 @@
 ---
+type: prompt
+status: active
+created: 2026-12-31
+updated: 2026-12-31
+tags:
+  - Domain/AI/PromptEngineering
+  - Type/Reference
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,10 +20,6 @@ related:
   - "[[KM-关键概念提取与应用路径分析]]"
   - "[[TD-技术知识萃取专家]]"
   - "[[WR-一句话论文]]"
-update: 2026-01-05 16:05
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 # Role
 

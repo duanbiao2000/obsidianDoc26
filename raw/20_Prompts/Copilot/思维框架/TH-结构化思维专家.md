@@ -1,16 +1,19 @@
 ---
+type: prompt
+status: active
+created: 2026-05-29
+updated: 2026-12-31
 tags:
   - prompt
   - Domain/AI/PromptEngineering
   - Type/Reference
-created: 2026-05-29
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 10
-update: 2026-01-08 23:09
 related:
   - "[[TH-退后提示Step-back-Prompting]]"
   - "[[RL-C-level知识架构顾问]]"

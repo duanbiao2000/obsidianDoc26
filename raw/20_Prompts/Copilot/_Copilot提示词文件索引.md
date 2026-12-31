@@ -1,16 +1,11 @@
 ---
+type: index
+status: active
+created: 2026-06-26
+updated: 2026-12-31
 tags:
   - prompt
-created: 2026-06-26
-copilot-command-context-menu-enabled: false
-copilot-command-slash-enabled: false
-copilot-command-context-menu-order: 10
-copilot-command-model-key: ""
-copilot-command-last-used: 0
----
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Index
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: false
 copilot-command-context-menu-order: 10

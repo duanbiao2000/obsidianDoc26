@@ -1,16 +1,20 @@
 ---
+type: prompt
+status: active
+created: 2026-12-31
+updated: 2026-12-31
+tags:
+  - Domain/AI/PromptEngineering
+  - Type/Reference
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 7
-update: 2026-01-06 19:32
 related:
   - "[[KM-万能笔记重构引擎]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 你是一个高质量笔记重构助手，负责将 {activeNote} 转换为更高效的学习与执行格式。
 

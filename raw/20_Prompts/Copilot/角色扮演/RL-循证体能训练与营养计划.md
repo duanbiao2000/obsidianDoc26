@@ -1,16 +1,20 @@
 ---
+type: prompt
+status: active
+created: 2026-12-31
+updated: 2026-12-31
+tags:
+  - Domain/AI/PromptEngineering
+  - Type/Reference
+source: ""
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 7
-update: 2026-01-08 22:51
 related:
   - "[[LR-个体发展刻意练习理论]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 # Role: 系统化体能架构师 (Evidence-Based Coach)
 
