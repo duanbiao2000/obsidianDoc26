@@ -65,6 +65,6 @@ Last-Review: 2026-06-14
 ---
 
 ## 🔗 Related Notes
-- [[Speaking Part 1 Master Template]]
-- [[C2 Vocabulary Bank - Academic Style]]
-- [[Handling 'Either-Or' Questions in IELTS]]
+- Speaking Part 1 Master Template
+- C2 Vocabulary Bank - Academic Style
+- Handling 'Either-Or' Questions in IELTS

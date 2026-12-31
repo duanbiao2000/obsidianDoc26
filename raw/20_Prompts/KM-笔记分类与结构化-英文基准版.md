@@ -9,9 +9,9 @@ sources:
 tags: [prompt, knowledge-management, note-structuring]
 confidence: high
 related:
-  - "[[Concept-Note-Classification-Matrix]]"
-  - "[[Concept-Note-Extraction-Schema]]"
-  - "[[KM-Universal-Note-Restructuring-Engine]]"
+  - "Concept-Note-Classification-Matrix"
+  - "Concept-Note-Extraction-Schema"
+  - "KM-Universal-Note-Restructuring-Engine"
 ---
 
 # KM-Note-Structuring-Engine
@@ -93,5 +93,5 @@ status: {{Status}}
 
 ## Related Concept Pages
 
-- [[Concept-Note-Classification-Matrix]]
-- [[Concept-Note-Extraction-Schema]]
+- Concept-Note-Classification-Matrix
+- Concept-Note-Extraction-Schema

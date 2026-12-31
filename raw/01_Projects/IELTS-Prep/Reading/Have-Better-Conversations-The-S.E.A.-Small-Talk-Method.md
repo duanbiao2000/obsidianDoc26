@@ -24,7 +24,7 @@ aliases:
 
 prompts: https://prompts.chat/prompts/cmjy4d2z10001k004piau1594_transcript-to-notes
 
-[[GENERATIVE AI STUDY ASSISTANT V2]]
+GENERATIVE AI STUDY ASSISTANT V2
 
 ## SOURCE INFORMATION
 

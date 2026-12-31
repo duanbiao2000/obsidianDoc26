@@ -20,7 +20,7 @@
  [[raw/03_Resources/Tools/MOC-Tools|MOC-Tools]]
  [[raw/03_Resources/Tools/Neovim---现代化可扩展编辑器|Neovim---现代化可扩展编辑器]]
  [[raw/03_Resources/Tools/Omarchy中文用户须知|Omarchy中文用户须知]]
- [[raw/03_Resources/Tools/Prompts技巧/_Index_of_Prompts技巧|_Index_of_Prompts技巧]]
+ _Index_of_Prompts技巧
  [[raw/03_Resources/Tools/The Basic Tools|The Basic Tools]]
  [[raw/03_Resources/Tools/从转录到精华视频-可回溯工作流笔记|从转录到精华视频-可回溯工作流笔记]]
  [[raw/03_Resources/Tools/电子书按章节拆分方案|电子书按章节拆分方案]]

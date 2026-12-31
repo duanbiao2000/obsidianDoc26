@@ -308,8 +308,8 @@ A: 检查：
 - [Dev 文档](https://neovim.io/doc/developer/)
 
 ### 社区资源
-- [[Neovim 从入门到精通]]
-- [[Neovim Lua 配置最佳实践]]
+- Neovim 从入门到精通
+- Neovim Lua 配置最佳实践
 
 ### 深入阅读
 

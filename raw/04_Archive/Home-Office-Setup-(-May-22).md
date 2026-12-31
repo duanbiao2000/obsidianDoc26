@@ -2,7 +2,7 @@
 title: "Home Office Setup (-May '22)"
 source: "https://notes.nicolasdeville.com/home-office/setup-jan-22/"
 author:
-  - "[[Nic Deville]]"
+  - "Nic Deville"
 published: 2022-01-01
 created: 2026-02-20
 description: "My over-the-top setup"

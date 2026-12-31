@@ -26,15 +26,15 @@ Created: 2026-04-09
 
 ### 1. 微观层面：顿悟的快感 (The "Click" Moment)
 * **人话意思：** 学习大多数时候都是枯燥无味的磨磨蹭蹭（*unglamorous grind*），比如跑不通的代码、看不懂的论文。但突然通了的那一秒（*click into place*），之前的折磨瞬间全值了。
-* 🔗 **关联概念：** [[Epistemic Breakthrough]]
+* 🔗 **关联概念：** Epistemic Breakthrough
 
 ### 2. 中观层面：看世界的视界重塑 (Perceptual Recalibration)
 * **人话意思：** 刚开始你觉得知识是捡石头（囤积事实）；学到后面你发现，知识改写了你的思维方式。你看待世界、看不同学科之间的连接时，脑子里多了一套“透视视界”。
-* 🔗 **关联概念：** [[Perceptual Recalibration]]
+* 🔗 **关联概念：** Perceptual Recalibration
 
 ### 3. 宏观层面：智识上的谦逊 (Intellectual Humility)
 * **人话意思：** 越学越发现自己啥都不懂。但这不是打击你，反而让人很轻松（*liberating*）。知道自己的边界在哪，能让你永远保持接地气、不装逼。
-* 🔗 **关联概念：** [[Perimeter of Ignorance]] | [[Intellectual Humility]]
+* 🔗 **关联概念：** Perimeter of Ignorance | Intellectual Humility
 
 ---
 

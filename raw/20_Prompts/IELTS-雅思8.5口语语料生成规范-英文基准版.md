@@ -12,9 +12,9 @@ tags:
   - speaking
 confidence: high
 related:
-  - "[[IELTS-Official-Speaking-Question-Set-Generator]]"
+  - "IELTS-Official-Speaking-Question-Set-Generator"
   - "[[Oral-Fluency-First-Principles]]"
-  - "[[Lexical-Chunk-Training]]"
+  - "Lexical-Chunk-Training"
 ---
 
 # IELTS-8.5-Speaking-Corpus-Generation-Rules
@@ -78,5 +78,5 @@ When generating new speaking material, instruct the model:
 
 ## Related Pages
 
-- [[IELTS-Official-Speaking-Question-Set-Generator]]
+- IELTS-Official-Speaking-Question-Set-Generator
 - [[Oral-Fluency-First-Principles]]

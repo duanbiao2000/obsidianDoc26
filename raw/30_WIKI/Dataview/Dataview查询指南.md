@@ -441,5 +441,5 @@ SORT priority ASC, due ASC
 
 ### 高级用法
 
-- [[Dataview 插件高级功能]]
-- [[Dataview 与 Lua 脚本结合]]
+- Dataview 插件高级功能
+- Dataview 与 Lua 脚本结合

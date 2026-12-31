@@ -2,7 +2,7 @@
 title: "how to *actually* improve your English speaking skills (episode 2)"
 source: "https://www.youtube.com/watch?v=KLq0fTA9MAs&list=PLYaLdgNAMCnnWiEOVJAN69veWfDNbo53T&index=3"
 author:
-  - "[[English is EZ with Connor]]"
+  - "English is EZ with Connor"
 published: 2024-08-21
 created: 2026-04-23
 description: "Watch my videos every day to get fluent FAST ⚡️Click 'JOIN' to become a channel member and get access to premium benefits! 💪(or follow on Patreon.com/Englishwithconnor ♥️) ➡️ Learn English through"

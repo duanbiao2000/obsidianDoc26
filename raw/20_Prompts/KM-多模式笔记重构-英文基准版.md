@@ -9,9 +9,9 @@ sources:
 tags: [prompt, knowledge-management, note-restructuring]
 confidence: high
 related:
-  - "[[Prompt-Quality-Assessment-Standard]]"
-  - "[[Note-Modularization-Principles]]"
-  - "[[Zettelkasten-Atomic-Card-System]]"
+  - "Prompt-Quality-Assessment-Standard"
+  - "Note-Modularization-Principles"
+  - "Zettelkasten-Atomic-Card-System"
 ---
 
 # KM-Universal-Note-Restructuring-Engine
@@ -104,6 +104,6 @@ Choose the mode based on your goal:
 
 ## Related Pages
 
-- [[Prompt-Quality-Assessment-Standard]]
-- [[Note-Modularization-Principles]]
-- [[Zettelkasten-Atomic-Card-System]]
+- Prompt-Quality-Assessment-Standard
+- Note-Modularization-Principles
+- Zettelkasten-Atomic-Card-System

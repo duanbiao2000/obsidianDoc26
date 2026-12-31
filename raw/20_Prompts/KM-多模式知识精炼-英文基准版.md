@@ -9,10 +9,10 @@ sources:
 tags: [prompt, knowledge-management, knowledge-refinement]
 confidence: high
 related:
-  - "[[Concept-Knowledge-Refinement-Modes]]"
-  - "[[Concept-Semantic-Compression]]"
-  - "[[Concept-Knowledge-Distillation]]"
-  - "[[Concept-Concept-Compression-Pack]]"
+  - "Concept-Knowledge-Refinement-Modes"
+  - "Concept-Semantic-Compression"
+  - "Concept-Knowledge-Distillation"
+  - "Concept-Concept-Compression-Pack"
 ---
 
 # KM-Universal-Knowledge-Refiner
@@ -84,7 +84,7 @@ You are a top-tier knowledge refiner and cognitive efficiency expert. You master
 
 ## Related Concept Pages
 
-- [[Concept-Knowledge-Refinement-Modes]]
-- [[Concept-Semantic-Compression]]
-- [[Concept-Knowledge-Distillation]]
-- [[Concept-Concept-Compression-Pack]]
+- Concept-Knowledge-Refinement-Modes
+- Concept-Semantic-Compression
+- Concept-Knowledge-Distillation
+- Concept-Concept-Compression-Pack

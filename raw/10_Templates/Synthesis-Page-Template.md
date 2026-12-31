@@ -5,12 +5,12 @@ created: YYYY-MM-DD
 updated: YYYY-MM-DD
 status: active
 sources:
-  - "[[raw/...]]"
-  - "[[raw/...]]"
+  - "..."
+  - "..."
 tags: [synthesis]
 confidence: high | medium
 related:
-  - "[[相关概念]]"
+  - "相关概念"
 ---
 
 # {{Synthesis Title}}

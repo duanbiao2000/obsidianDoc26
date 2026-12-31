@@ -870,7 +870,7 @@ Currently rathole is binary-only. Publishing a library crate enables embedding:
 name = "rathole"
 path = "src/lib.rs"
 
-[[bin]]
+bin
 name = "rathole"
 path = "src/main.rs"
 ```

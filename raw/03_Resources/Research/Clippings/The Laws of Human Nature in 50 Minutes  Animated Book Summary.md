@@ -2,7 +2,7 @@
 title: "The Laws of Human Nature in 50 Minutes | Animated Book Summary"
 source: "https://www.youtube.com/watch?v=E7w3Zn8h8AY"
 author:
-  - "[[Antidote]]"
+  - "Antidote"
 published: 2025-04-18
 created: 2026-08-31
 description: "This animated book summary breaks down The Laws of Human Nature in 50 Minutes.🎧 Watch or listen on Spotify 👉 https://open.spotify.com/show/4Gn1oVe2c3AM6sp5utxXhw🟦 Blueprint 👉 https://www.antid"

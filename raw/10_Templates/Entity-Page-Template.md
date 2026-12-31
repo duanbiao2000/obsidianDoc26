@@ -5,11 +5,11 @@ created: YYYY-MM-DD
 updated: YYYY-MM-DD
 status: active
 sources:
-  - "[[raw/...]]"
+  - "..."
 tags: [entity]
 confidence: high | medium
 related:
-  - "[[相关概念]]"
+  - "相关概念"
 ---
 
 # {{Entity Name}}
@@ -29,9 +29,9 @@ related:
 
 ## Connections
 
-- [[相关 Entity 1]]
-- [[相关 Entity 2]]
-- [[相关 Concept]]
+- 相关 Entity 1
+- 相关 Entity 2
+- 相关 Concept
 
 ## Notes
 

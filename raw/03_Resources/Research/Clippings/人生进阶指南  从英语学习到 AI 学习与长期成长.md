@@ -2,7 +2,7 @@
 title: "人生进阶指南 | 从英语学习到 AI 学习与长期成长"
 source: "https://byoungd.github.io/up/#/threads/part-1/7-ai"
 author:
-  - "[[byoungd]]"
+  - "byoungd"
 published:
 created: 2026-07-30
 description: "从英语学习出发，系统提升听说读写，用 AI 学习职业技能、编程、写作与行业研究，并记录创业复盘、低谷修复与长期成长的人生进阶指南。"

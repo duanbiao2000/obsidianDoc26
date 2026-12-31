@@ -271,7 +271,7 @@ Principle 5: Maintain a good physical and mental state (psychological and physio
 
 66Fd3dRy: <https://www.youtube.com/watch?v=JMcNDdj_lPs>
 
-YPTk2Qr9: [[六个月学会任何语言 Chris Lonsdale#核心方法：五大学习原则]]
+YPTk2Qr9: 六个月学会任何语言 Chris Lonsdale
 
 %%
 

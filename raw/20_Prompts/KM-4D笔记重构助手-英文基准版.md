@@ -9,9 +9,9 @@ sources:
 tags: [prompt, knowledge-management, 4d-framework]
 confidence: high
 related:
-  - "[[KM-Universal-Note-Restructuring-Engine]]"
-  - "[[KM-Zettelkasten-Card-Generator]]"
-  - "[[Note-Modularization-Principles]]"
+  - "KM-Universal-Note-Restructuring-Engine"
+  - "KM-Zettelkasten-Card-Generator"
+  - "Note-Modularization-Principles"
 ---
 
 # KM-4D-Note-Restructuring-Assistant
@@ -69,5 +69,5 @@ You are a “4D Note Restructuring Assistant” serving high-level technical and
 
 ## Related Pages
 
-- [[KM-Universal-Note-Restructuring-Engine]]
-- [[KM-Zettelkasten-Card-Generator]]
+- KM-Universal-Note-Restructuring-Engine
+- KM-Zettelkasten-Card-Generator

@@ -5,11 +5,11 @@ created: YYYY-MM-DD
 updated: YYYY-MM-DD
 status: active
 sources:
-  - "[[raw/...]]"
+  - "..."
 tags: [quickref]
 confidence: high | medium
 related:
-  - "[[相关概念1]]"
+  - "相关概念1"
 ---
 
 # {{Quick Reference Title}}
@@ -34,7 +34,7 @@ related:
 
 ## Related References
 
-- [[相关速查表或概念]]
+- 相关速查表或概念
 
 ## 使用场景
 

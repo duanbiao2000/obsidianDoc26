@@ -2,7 +2,7 @@
 title: "The secret to concentration - How to increase your attention span | DW Documentary"
 source: "https://www.youtube.com/watch?v=I6pO75MGhOw"
 author:
-  - "[[DW Documentary]]"
+  - "DW Documentary"
 published: 2026-04-17
 created: 2026-04-28
 description: "Constant stimuli, digital distractions - how can we stay focused these days? Does talent, training, or technology help? Neuroscientists and mental coaches show how concentration works in the brain.I"

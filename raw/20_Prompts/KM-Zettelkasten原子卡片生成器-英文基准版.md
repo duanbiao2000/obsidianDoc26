@@ -9,9 +9,9 @@ sources:
 tags: [prompt, knowledge-management, zettelkasten, atomic-notes]
 confidence: high
 related:
-  - "[[KM-4D-Note-Restructuring-Assistant]]"
-  - "[[KM-Universal-Note-Restructuring-Engine]]"
-  - "[[Zettelkasten-Atomic-Card-System]]"
+  - "KM-4D-Note-Restructuring-Assistant"
+  - "KM-Universal-Note-Restructuring-Engine"
+  - "Zettelkasten-Atomic-Card-System"
 ---
 
 # KM-Zettelkasten-Card-Generator
@@ -97,6 +97,6 @@ related:
 
 ## Related Pages
 
-- [[KM-4D-Note-Restructuring-Assistant]]
-- [[KM-Universal-Note-Restructuring-Engine]]
-- [[Zettelkasten-Atomic-Card-System]]
+- KM-4D-Note-Restructuring-Assistant
+- KM-Universal-Note-Restructuring-Engine
+- Zettelkasten-Atomic-Card-System

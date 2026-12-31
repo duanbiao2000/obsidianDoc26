@@ -291,33 +291,33 @@ IBC1WDpk: https://youtu.be/oXMKF8zqG6E
 
 gNMuBNc6: https://www.visual-thinking-workshop.com/
 
-YOmsuZUF: [[Obsidian ExcaliBrain]]
+YOmsuZUF: Obsidian ExcaliBrain
 
-rJF3dIzB: [[Obsidian Dataview]]
+rJF3dIzB: Obsidian Dataview
 
-urzrarct: [[Obsidian Map View]]
+urzrarct: Obsidian Map View
 
-ffjNl1fD: [[Tools/Image Library]]
+ffjNl1fD: Image Library
 
-LfWXKTzB: [[Tools/Image Library]]
+LfWXKTzB: Image Library
 
-MR6xGMOf: [[Tools/Vault diagnostics]]
+MR6xGMOf: Vault diagnostics
 
-A0n6oEyF: [[Obsidian ExcaliBrain]]
+A0n6oEyF: Obsidian ExcaliBrain
 
 KtBT5lyF: [[raw/02_Areas/PKM/MOC-PKM]]
 
-blIbm0rb: [[29 Incredible Stats that Prove the Power of Visual Marketing]]
+blIbm0rb: 29 Incredible Stats that Prove the Power of Visual Marketing
 
-mRihJJSd: [[Building a Second Brain]]
+mRihJJSd: Building a Second Brain
 
-mg14G4CW: [[_MOC - Sketchnoting]]
+mg14G4CW: _MOC - Sketchnoting
 
 VWvmcTvi: https://www.zsolt.blog/2021/01/keeping-your-notes-tidy.html
 
-IoVDNA1w: [[2022.06 Róma]]
+IoVDNA1w: 2022.06 Róma
 
-4WZUSzg4: [[Vault diagnostics]]
+4WZUSzg4: Vault diagnostics
 
 %%
 ## Drawing

@@ -9,8 +9,8 @@ sources:
 tags: [prompt, quality-assessment, prompt-engineering]
 confidence: high
 related:
-  - "[[KM-Universal-Note-Restructuring-Engine]]"
-  - "[[Prompt-Engineering-Best-Practices]]"
+  - "KM-Universal-Note-Restructuring-Engine"
+  - "Prompt-Engineering-Best-Practices"
 ---
 
 # Prompt-Quality-Assessment-Standard
@@ -86,5 +86,5 @@ Prompts are considered for archiving when:
 
 ## Related Pages
 
-- [[KM-Universal-Note-Restructuring-Engine]]
-- [[Prompt-Engineering-Best-Practices]]
+- KM-Universal-Note-Restructuring-Engine
+- Prompt-Engineering-Best-Practices

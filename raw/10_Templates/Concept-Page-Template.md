@@ -5,12 +5,12 @@ created: YYYY-MM-DD
 updated: YYYY-MM-DD
 status: active
 sources:
-  - "[[raw/...]]"
+  - "..."
 tags: [concept]
 confidence: high | medium | low
 related:
-  - "[[相关概念1]]"
-  - "[[相关概念2]]"
+  - "相关概念1"
+  - "相关概念2"
 ---
 
 # {{Concept Name}}
@@ -40,8 +40,8 @@ related:
 
 ## Related Concepts
 
-- [[相关概念1]] — [简要说明关系]
-- [[相关概念2]] — [简要说明关系]
+- 相关概念1 — [简要说明关系]
+- 相关概念2 — [简要说明关系]
 
 ## 使用场景
 

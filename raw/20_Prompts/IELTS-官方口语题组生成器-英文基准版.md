@@ -9,7 +9,7 @@ sources:
 tags: [prompt, ielts, speaking, question-generation]
 confidence: high
 related:
-  - "[[IELTS-8.5-Speaking-Corpus-Generation-Rules]]"
+  - "IELTS-8.5-Speaking-Corpus-Generation-Rules"
   - "[[雅思口语Part3速查卡]]"
   - "[[高频串题通用框架库]]"
 ---
@@ -72,6 +72,6 @@ Extract 5–8 high-impact lexical chunks or load-bearing facts. Provide:
 
 ## Related Pages
 
-- [[IELTS-8.5-Speaking-Corpus-Generation-Rules]]
+- IELTS-8.5-Speaking-Corpus-Generation-Rules
 - [[雅思口语Part3速查卡]]
 - [[高频串题通用框架库]]

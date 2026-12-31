@@ -69,8 +69,8 @@ related: [[concept_xxx], [playbook_xxx]]
 [原文中的例子，或根据上下文补充]
 
 ## 关联概念
-- 上游/基础：[[concept_xxx]]
-- 下游/应用：[[playbook_xxx]]
+- 上游/基础：concept_xxx
+- 下游/应用：playbook_xxx
 ```
 
 ### 2. Playbook 文件（playbook_{主题}.md）
@@ -89,22 +89,22 @@ required_concepts: [[concept_1], [concept_2]]
 [什么时候用这个 Playbook]
 
 ## 前置准备
-- 已掌握：[[concept_xxx]]
+- 已掌握：concept_xxx
 - 工具/环境：[需要的东西]
 
 ## 执行步骤
 ### Step 1: [动作名称]
-参考 [[concept_xxx]]，执行 [具体操作]。验证标准：[可检查的结果]
+参考 concept_xxx，执行 [具体操作]。验证标准：[可检查的结果]
 
 ### Step 2: [动作名称]
 ...
 
 ## 常见问题
 **Q: [问题]**  
-A: [解答，可引用 [[concept_xxx]]]
+A: [解答，可引用 concept_xxx]
 
 ## 进阶路径
-完成本 Playbook 后，可学习 [[concept_xxx]] 或执行 [[playbook_xxx]]
+完成本 Playbook 后，可学习 concept_xxx 或执行 playbook_xxx
 ```
 
 ### 3. Index 文件（index.md）
@@ -127,16 +127,16 @@ concept_A --> playbook_1 --> concept_B
 
 ## 快速入口
 ### 核心概念（Concepts）
-1. [[concept_1_xxx]] - [一句话描述]
-2. [[concept_2_xxx]] - [一句话描述]
+1. concept_1_xxx - [一句话描述]
+2. concept_2_xxx - [一句话描述]
 ...
 
 ### 操作指南（Playbooks）
-1. [[playbook_xxx]] - [适用场景描述]
+1. playbook_xxx - [适用场景描述]
 
 ## 使用建议
 - **人类学习路径**：建议按 C1 → C2 → P1 顺序阅读
-- **Agent 调用指令**："基于本 Bundle 中的 [[concept_xxx]] 和 [[playbook_xxx]]，帮我完成 [任务]"
+- **Agent 调用指令**："基于本 Bundle 中的 concept_xxx 和 playbook_xxx，帮我完成 [任务]"
 ```
 
 ## 输出要求
@@ -195,8 +195,8 @@ PEEP 是一种确保故事完整且逻辑清晰的叙述结构：
 - P：因此这成为我人生中最难忘的旅程
 
 ## 关联概念
-- 应用方法：[[playbook_1_storytelling]]
-- 相关限制：[[concept_2_time_control]]
+- 应用方法：playbook_1_storytelling
+- 相关限制：concept_2_time_control
 ````
 
 ````markdown:concept_2_time_control.md
@@ -205,7 +205,7 @@ title: 2 分钟时间控制
 type: concept
 concept_id: C2
 tags: [ielts, speaking, time-management]
-related: [[concept_1_peep_structure]]
+related: concept_1_peep_structure
 ---
 # 2 分钟时间控制
 
@@ -231,8 +231,8 @@ required_concepts: [[concept_1_peep_structure], [concept_2_time_control]]
 拿到 Part 2 话题卡（Cue Card）后，1 分钟准备时间内的快速构思与 2 分钟陈述执行。
 
 ## 前置准备
-- 已理解 [[concept_1_peep_structure]] 的四个环节
-- 已掌握 [[concept_2_time_control]] 的 pacing 技巧
+- 已理解 concept_1_peep_structure 的四个环节
+- 已掌握 concept_2_time_control 的 pacing 技巧
 
 ## 执行步骤
 ### Step 1: 审题与定位（10秒）
@@ -246,7 +246,7 @@ required_concepts: [[concept_1_peep_structure], [concept_2_time_control]]
 - P: [重复主题用词]
 
 ### Step 3: 陈述执行（2分钟）
-按 [[concept_1_peep_structure]] 的顺序展开，每环节分配约 30 秒。监控语速，确保不超时（参考 [[concept_2_time_control]]）。
+按 concept_1_peep_structure 的顺序展开，每环节分配约 30 秒。监控语速，确保不超时（参考 concept_2_time_control）。
 
 ## 验证标准
 - [ ] 故事包含明确的 Example 细节

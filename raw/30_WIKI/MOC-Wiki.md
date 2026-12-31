@@ -63,8 +63,8 @@ related:
 
 ### 领域入口
 
-- [[English]]
-- [[Career]]
+- English
+- Career
 
 ### 概念卡系列（90 概念 · series-card）
 

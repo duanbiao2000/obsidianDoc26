@@ -23,7 +23,7 @@ tags: [urban-planning, cities, jane-jacobs, activism, death-and-life]
 
 - **1952**: 开始为《建筑论坛》撰稿，开启城市规划批评生涯
 - **1958**: 发表《 Downtown Is for People》，挑战当时的主流规划思想
-- **1961**: 出版[[The Death and Life of Great American Cities]]，成为城市规划经典
+- **1961**: 出版The Death and Life of Great American Cities，成为城市规划经典
 - **1968**: 因反对曼哈顿下城高速公路而被捕，随后迁居多伦多
 - **2005**: 被多伦多市授予荣誉市民称号
 
@@ -66,7 +66,7 @@ Jane Jacobs 认为充满活力的城市街道必须具备四个条件:
 
 ### 4. 城市经济的进化论视角
 
-在[[The Economy of Cities]] 和[[Cities and the Wealth of Nations]]中，Jacobs 提出:
+在The Economy of Cities 和Cities and the Wealth of Nations中，Jacobs 提出:
 
 - **城市先于农业**: 最早的城市是贸易和创新中心，农业发展服务于城市需求
 - **进口替代**(Import Replacement): 城市发展的核心机制
@@ -76,11 +76,11 @@ Jane Jacobs 认为充满活力的城市街道必须具备四个条件:
 
 | 年份 | 作品 | 核心贡献 |
 |------|------|----------|
-| 1961 | [[The Death and Life of Great American Cities]] | 城市研究范式转换 |
-| 1969 | [[The Economy of Cities]] | 城市作为经济发展引擎 |
-| 1984 | [[Cities and the Wealth of Nations]] | 国家经济衰落分析 |
-| 1992 | [[Systems of Survival]] | 道德系统的二元论 |
-| 2004 | [[Dark Age Ahead]] | 文明衰落预警 |
+| 1961 | The Death and Life of Great American Cities | 城市研究范式转换 |
+| 1969 | The Economy of Cities | 城市作为经济发展引擎 |
+| 1984 | Cities and the Wealth of Nations | 国家经济衰落分析 |
+| 1992 | Systems of Survival | 道德系统的二元论 |
+| 2004 | Dark Age Ahead | 文明衰落预警 |
 
 ## 实践活动
 
@@ -101,7 +101,7 @@ Jane Jacobs 认为充满活力的城市街道必须具备四个条件:
 
 - 成功阻止 Spadina Expressway
 - 推动「混合用途」 zoning 政策
-- 参与[[St. Lawrence neighbourhood]] 设计
+- 参与St. Lawrence neighbourhood 设计
 
 ## 影响与遗产
 
@@ -119,11 +119,11 @@ Jane Jacobs 认为充满活力的城市街道必须具备四个条件:
 
 ### 相关概念
 
-- [[Tactical Urbanism]]
-- [[Walkable City]]
-- [[Mixed-use development]]
-- [[15-minute city]]
-- [[Eyes on the street]]
+- Tactical Urbanism
+- Walkable City
+- Mixed-use development
+- 15-minute city
+- Eyes on the street
 
 ## 深入阅读建议
 
@@ -144,9 +144,9 @@ Jane Jacobs 认为充满活力的城市街道必须具备四个条件:
 
 ## 相关人物
 
-- [[Robert Moses]]: Jacobs 的主要对手，大规模城市更新的推动者
-- [[Lewis Mumford]]: 早期支持者，后期关系复杂
-- [[William H. Whyte]]: 《The Social Life of Small Urban Spaces》作者，实证补充 Jacobs 理论
+- Robert Moses: Jacobs 的主要对手，大规模城市更新的推动者
+- Lewis Mumford: 早期支持者，后期关系复杂
+- William H. Whyte: 《The Social Life of Small Urban Spaces》作者，实证补充 Jacobs 理论
 
 ---
 

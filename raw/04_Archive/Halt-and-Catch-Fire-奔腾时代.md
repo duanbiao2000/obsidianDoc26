@@ -19,7 +19,7 @@ Every frame carries that understated Apple-era elegance — clean, obsessive, qu
 这种风格不仅体现在视觉上，更渗透在产品与用户体验的深层逻辑中。
 因此，“Apple-era”在此并非特指某款产品，而是象征一种融合科技、人文与审美的理想主义设计理念。
 
-![[Pasted image 20260523132725.png]]
+Pasted image 20260523132725.png
 #### 导言：潜台词的物理学
 《奔腾年代》的对白美学核心在于 **“位移（Displacement）”**：角色永远不直接讨论核心冲突，而是将冲突投射到中性的技术客体或日常琐事上。对白不是为了传递信息，而是为了展示 **防御、逃避与权力的暗流**。
 
@@ -208,7 +208,7 @@ Every frame carries that understated Apple-era elegance — clean, obsessive, qu
     - 没有任何人歇斯底里，一方留下一句极其日常、甚至温和的话（如：*“我先走了，明天见”*），然后离开。观众此时清晰地意识到：这段关系已经彻底死亡。
 
 ---
-### 🚀 拓展篇：[[Halt and Catch Fire：关系重力场与情感-技术同构机制]]
+### 🚀 拓展篇：Halt and Catch Fire：关系重力场与情感-技术同构机制
 
 在《奔腾年代》（Halt and Catch Fire）中，科技史的演进只是表象，**人物关系的引力场漂移才是驱动剧情板块位移的深层能量**。
 
@@ -293,7 +293,7 @@ Every frame carries that understated Apple-era elegance — clean, obsessive, qu
 
 ---
 
-### 🚀 深度补全篇：[[Halt and Catch Fire：命运节点与剧作硬核拆解]]
+### 🚀 深度补全篇：Halt and Catch Fire：命运节点与剧作硬核拆解
 
 针对你提出的关于 Cameron 与 Tom 的情感逻辑、Gordon 之死的戏剧功能，以及 Donna 与 Gordon 离婚叙事的重要疑问，以下从**心理学现实依据**、**戏剧结构工程**与**剧本剪辑手法**三个维度进行深度拆解。
 

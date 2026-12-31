@@ -116,4 +116,4 @@ LIMIT 1
 
 ---
 
-> **Tip:** Pin this note or the [[30_WIKI/Canvas/Project-Monitor|Project Monitor canvas]] for quick access on Sundays.
+> **Tip:** Pin this note or the Project Monitor canvas for quick access on Sundays.

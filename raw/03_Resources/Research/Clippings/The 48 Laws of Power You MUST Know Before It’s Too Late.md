@@ -2,7 +2,7 @@
 title: "The 48 Laws of Power You MUST Know Before It’s Too Late"
 source: "https://www.youtube.com/watch?v=-PzvC2zICIc"
 author:
-  - "[[The Power Code]]"
+  - "The Power Code"
 published: 2026-08-27
 created: 2026-08-31
 description: "In this video, we break down The 48 Laws of Power into a fast, practical summary designed to help you understand the key principles of power, influence, strategy, and human behavior in under 30 minute"

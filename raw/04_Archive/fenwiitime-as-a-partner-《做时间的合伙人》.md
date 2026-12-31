@@ -2,7 +2,7 @@
 title: "fenwii/time-as-a-partner: 《做时间的合伙人》"
 source: "https://github.com/fenwii/time-as-a-partner/blob/main/time-as-a-partner-vol-VI/time-as-a-partner-vol-VI.md"
 author:
-  - "[[GitHub]]"
+  - "GitHub"
 published:
 created: 2026-03-23
 description: "《做时间的合伙人》. Contribute to fenwii/time-as-a-partner development by creating an account on GitHub."

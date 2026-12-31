@@ -28,5 +28,5 @@ related: [[concept_04_aristotelian_categorization], [playbook_01_philosopher_jou
 
 ## 关联概念
 
-- 上游/基础：[[concept_04_aristotelian_categorization]]
+- 上游/基础：concept_04_aristotelian_categorization
 - 下游/应用：[[playbook_01_philosopher_journal]]

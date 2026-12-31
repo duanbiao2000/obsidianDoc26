@@ -11,7 +11,7 @@ updated: 2026-12-28
 ## 从这里开始
 
 - [[plan|8 周学习规划与退出标准]]
-- [[lessons/0001-diagnostic|课程入口]]
+- 课程入口
 - [[materials/00-使用指南|口语话题素材库]]
 - [[learning-records/0001-initial-state|初始诊断]]
 - [[learning-records/0003-materials-library-generated|素材库记录]]

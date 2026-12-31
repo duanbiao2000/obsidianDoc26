@@ -5,12 +5,12 @@ created: YYYY-MM-DD
 updated: YYYY-MM-DD
 status: active
 sources:
-  - "[[raw/...]]"
+  - "..."
 tags: [prompt]
 confidence: high | medium
 related:
-  - "[[相关概念1]]"
-  - "[[相关概念2]]"
+  - "相关概念1"
+  - "相关概念2"
 ---
 
 # {{Prompt Name}}
@@ -43,7 +43,7 @@ related:
 
 ## Related Prompts / Concepts
 
-- [[相关提示词或概念]]
+- 相关提示词或概念
 
 ## 使用场景
 

@@ -2,7 +2,7 @@
 title: "shareAI-lab/Kode-Agent: Kode Agent — Design for post-human workflows. One unit agent for every human & computer task."
 source: "https://github.com/shareAI-lab/Kode-Agent/blob/main/README.zh-CN.md"
 author:
-  - "[[GitHub]]"
+  - "GitHub"
 published:
 created: 2026-03-20
 description: "Kode Agent — Design for post-human workflows. One unit agent for every human & computer task. - shareAI-lab/Kode-Agent"
