@@ -10,7 +10,6 @@ sources:
 tags: [prompt, knowledge-management, knowledge-graph]
 confidence: high
 related:
-  - "[[KM-Zettelkasten原子卡片生成器-英文基准版]]"
   - "[[DA-文本语义分析与知识图谱]]"
 ---
 
@@ -65,5 +64,4 @@ Repeat for each pair. End with one line: **What this note is really about** — 
 ## 配套提示词
 
 - [[KM-知识图谱构建分析师]]
-- [[KM-Zettelkasten原子卡片生成器-英文基准版]]
 - [[DA-文本语义分析与知识图谱]]

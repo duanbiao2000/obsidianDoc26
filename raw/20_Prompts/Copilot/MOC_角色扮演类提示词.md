@@ -53,7 +53,6 @@ copilot-command-last-used: 0
 ### AI助手角色
 
 - [[RL-AI诤友]] - AI诤友
-- [[RL-Lisa知识渴望助理]] - Lisa助理
 - [[RL-交互式探索者Lisa]] - 探索者Lisa
 - [[RL-狐狸博士教师型AI]] - 狐狸博士
 
@@ -81,7 +80,6 @@ copilot-command-last-used: 0
 
 - [[RL-香港DSE顶流补习名师]] - DSE补习名师
 - [[RL-知识架构师笔记深度重构与升华]] - 知识架构师
-- [[RL-知识架构顾问Fits-in核查]] - Fits-in核查
 
 ### 故事讲述
 
@@ -94,7 +92,6 @@ copilot-command-last-used: 0
 ### 知识管理角色
 
 - [[RL-知识架构师笔记深度重构与升华]] - 笔记重构与升华
-- [[RL-知识架构顾问Fits-in核查]] - Fits-in核查顾问
 
 ## 📌 补充收录
 

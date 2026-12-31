@@ -12,7 +12,6 @@ copilot-command-last-used: 1754500309653
 view-count: 5
 update: 2026-01-08 22:44
 related:
-  - "[[RL-知识架构顾问Fits-in核查]]"
   - "[[TH-第一性原理思考者]]"
   - "[[WR-英式风格文章犀利审校]]"
   - "[[TH-基于笔记深度追问与知识补充]]"

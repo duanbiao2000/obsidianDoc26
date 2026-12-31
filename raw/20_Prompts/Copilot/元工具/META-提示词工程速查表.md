@@ -7,7 +7,6 @@ copilot-command-last-used: 0
 view-count: 7
 update: 2026-01-06 19:32
 related:
-  - "[[KM-专业笔记优化助手]]"
   - "[[KM-万能笔记重构引擎]]"
 tags:
   - Domain/AI/PromptEngineering

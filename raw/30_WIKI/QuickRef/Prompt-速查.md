@@ -29,7 +29,6 @@ created: 2026-06-26
 
 | Zettelkasten | [[KM-Zettelkasten卡片生成器]] |
 
-| 降熵重构 | [[KM-笔记降熵重构]] |
 
 ## 🧠 思维框架 (TH)
 

@@ -2,7 +2,6 @@
 tags:
   - prompt
 sources:
-  - "[[KM-Zettelkasten原子卡片生成器-英文基准版]]"
 created: 2026-05-29
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
