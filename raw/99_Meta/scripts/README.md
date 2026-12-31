@@ -2,21 +2,24 @@
 
 本目录是 Vault 维护脚本的索引。常规维护优先从下方“按目的选择命令”开始；当前主要入口是 Windows PowerShell 和 Python。脚本应从自身位置推导 Vault 根目录，不要写入个人机器路径。Python 工具使用标准库，无需额外安装依赖（Python 3.10+）。
 
-## 按目的选择命令
+## 日常核心入口（推荐只用这 3 个）
 
-从 Vault 根目录运行。需要日常维护时，优先使用第一项；其他命令用于专项检查。
+从 Vault 根目录运行。日常维护优先使用以下 3 个核心入口，其余工具**按需调用**、无需常驻：
 
 | 想完成的事 | 命令 | 结果与写入行为 |
 |---|---|---|
-| 打开只读维护菜单，按编号选择检查 | `.\raw\99_Meta\scripts\maintenance-menu.ps1` | 交互式菜单；只运行下列只读检查，不移动、修改或删除笔记。 |
-| 常规维护：统计 Inbox 并生成目录报告 | `.\raw\99_Meta\scripts\weekly_maintenance.ps1` | 统计 `01_Inbox/`（排除 `_Index_of_*.md`），默认另生成 L4 与全量结构报告。只写报告，不移动、修改或删除笔记。 |
-| 只检查 Inbox，不生成报告 | `.\raw\99_Meta\scripts\weekly_maintenance.ps1 -SkipStructureReport` | 在终端显示数量和阈值状态；不写文件。 |
-| 检查全库链接、附件、属性和配置问题 | `py -3 .\raw\99_Meta\scripts\vault_audit.py` | 只读扫描并将结果输出到终端；这是启发式检查，不等同于 Obsidian 链接解析。 |
-| 查看近 7 天（可自定义范围）认知投入占比 | `py -3 .\raw\99_Meta\scripts\cognitive_ratio.py` | 只读统计 `OUTPUT / INPUT / BUILDING / AREA_OTHER / ARCHIVE` 文件数与改动行数占比；支持 `--days N`、`--since YYYY-MM-DD --until YYYY-MM-DD`、`--source mtime`、`--show-files`、`--json`。 |
-| 获取机器可读的全库审计结果 | `py -3 .\raw\99_Meta\scripts\vault_audit.py --json` | JSON 输出到终端；加 `--report <path>` 时会另写 Markdown 报告，JSON 仍只输出到终端。 |
-| 查找没有入链或出链的 Wiki 笔记 | `py -3 .\raw\99_Meta\scripts\find-orphans.py` | 只报告 `raw/30_WIKI/` 候选，不修改笔记。 |
+| 常规维护：检查 Inbox（默认跳过静态报告） | `.\raw\99_Meta\scripts\weekly_maintenance.ps1 -SkipStructureReport` | 只读统计 `01_Inbox/`（排除 `_Index_of_*.md`）并提示 15 条阈值；不写文件。 |
+| 检查全库链接、附件、属性和配置问题 | `py -3 .\raw\99_Meta\scripts\vault_audit.py` | 只读扫描并输出到终端；支持 `--json` 与 `--report <path>`。 |
+| 查看近 7 天（可自定义范围）认知投入占比 | `py -3 .\raw\99_Meta\scripts\cognitive_ratio.py` | 只读统计 `OUTPUT / INPUT / BUILDING / AREA_OTHER / ARCHIVE`；支持 `--days N`、`--since/--until`、`--source mtime`、`--exclude-generated`、`--show-files`、`--json`。 |
+
+## 按需专项工具（冻结，不作日常入口）
+
+| 想完成的事 | 命令 | 说明 |
+|---|---|---|
+| 交互式只读维护菜单 | `.\raw\99_Meta\scripts\maintenance-menu.ps1` | 与 `weekly_maintenance.ps1` 入口重叠；按编号选择只读检查。 |
+| 生成 Vault 目录树快照（建议仅预览） | `py -3 .\raw\99_Meta\scripts\gen_vault_tree.py --stdout` | 落盘产物 `raw/99_Meta/reports/vault-structure-*.md` 已被 `.gitignore` 忽略，不再入库。 |
+| 查找没有入链或出链的 Wiki 笔记 | `py -3 .\raw\99_Meta\scripts\find-orphans.py` | 与 `vault_audit.py` 有部分重叠，仅在专项排查 `raw/30_WIKI/` 时使用。 |
 | 找出可能未加入 MOC 的页面 | `py -3 .\raw\99_Meta\scripts\suggest-moc-links.py` | 只输出补链建议，不修改 MOC。 |
-| 生成 Vault 结构报告 | `py -3 .\raw\99_Meta\scripts\gen_vault_tree.py` | 写入 `raw/99_Meta/reports/`；加 `--stdout` 则只在终端预览，不写文件。 |
 | 运行脚本回归测试 | `py -3 -m unittest discover -s .\raw\99_Meta\scripts\tests -v` | 测试使用临时目录，不修改实际 Vault。 |
 | 手动双击生成结构报告 | `.\raw\99_Meta\scripts\vault-tree.cmd` | Windows 兼容包装器；结束时等待按键，不用于自动化。 |
 

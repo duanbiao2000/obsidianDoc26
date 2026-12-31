@@ -30,6 +30,17 @@ BUCKET_LABELS = {
 }
 
 
+def is_generated_snapshot(rel_posix: str) -> bool:
+    """Return True for regenerable report snapshots excluded by --exclude-generated."""
+    p = rel_posix.replace("\\", "/")
+    while p.startswith("./"):
+        p = p[2:]
+    return (
+        p.startswith("raw/99_Meta/reports/vault-structure-")
+        or p.startswith("raw/99_Meta/reports/vault-audit-")
+    ) and p.endswith(".md")
+
+
 def find_vault_root(explicit: str | None) -> Path:
     if explicit:
         root = Path(explicit).resolve()
@@ -98,7 +109,9 @@ def parse_window(days: int, since_s: str | None, until_s: str | None) -> tuple[d
     return today - dt.timedelta(days=days - 1), today
 
 
-def collect_from_git(vault: Path, since: dt.date, until: dt.date) -> dict[str, dict]:
+def collect_from_git(
+    vault: Path, since: dt.date, until: dt.date, exclude_generated: bool = False
+) -> tuple[dict[str, dict], int, int]:
     since_arg = f"{since.isoformat()} 00:00:00"
     until_arg = f"{until.isoformat()} 23:59:59"
     cmd = [
@@ -119,6 +132,8 @@ def collect_from_git(vault: Path, since: dt.date, until: dt.date) -> dict[str, d
 
     file_churn: dict[str, int] = defaultdict(int)
     file_commits: dict[str, int] = defaultdict(int)
+    excluded_files: set[str] = set()
+    excluded_weight = 0
     for raw_line in res.stdout.splitlines():
         line = raw_line.strip()
         if not line:
@@ -139,17 +154,25 @@ def collect_from_git(vault: Path, since: dt.date, until: dt.date) -> dict[str, d
             continue
         added = 0 if added_s == "-" else int(added_s)
         deleted = 0 if deleted_s == "-" else int(deleted_s)
+        if exclude_generated and is_generated_snapshot(path):
+            excluded_files.add(path)
+            excluded_weight += added + deleted
+            continue
         file_churn[path] += added + deleted
         file_commits[path] += 1
 
-    return _aggregate(file_churn, file_commits)
+    return _aggregate(file_churn, file_commits), len(excluded_files), excluded_weight
 
 
-def collect_from_mtime(vault: Path, since: dt.date, until: dt.date) -> dict[str, dict]:
+def collect_from_mtime(
+    vault: Path, since: dt.date, until: dt.date, exclude_generated: bool = False
+) -> tuple[dict[str, dict], int, int]:
     start_ts = dt.datetime.combine(since, dt.time.min).timestamp()
     end_ts = dt.datetime.combine(until, dt.time.max).timestamp()
     file_churn: dict[str, int] = {}
     file_touches: dict[str, int] = {}
+    excluded_files = 0
+    excluded_weight = 0
 
     for path in vault.rglob("*"):
         if not path.is_file():
@@ -165,10 +188,14 @@ def collect_from_mtime(vault: Path, since: dt.date, until: dt.date) -> dict[str,
         except OSError:
             continue
         if start_ts <= st.st_mtime <= end_ts:
+            if exclude_generated and is_generated_snapshot(rel):
+                excluded_files += 1
+                excluded_weight += st.st_size
+                continue
             file_churn[rel] = st.st_size
             file_touches[rel] = 1
 
-    return _aggregate(file_churn, file_touches)
+    return _aggregate(file_churn, file_touches), excluded_files, excluded_weight
 
 
 def _aggregate(file_weight: dict[str, int], file_hits: dict[str, int]) -> dict[str, dict]:
@@ -223,11 +250,23 @@ def main() -> int:
     parser.add_argument("--vault", type=str, default=None, help="Override Vault root path")
     parser.add_argument("--json", action="store_true", help="Print JSON instead of Markdown table")
     parser.add_argument("--show-files", action="store_true", help="List top 5 files per bucket")
+    parser.add_argument(
+        "--exclude-generated",
+        action="store_true",
+        help="Exclude regenerable report snapshots (vault-structure-*.md / vault-audit-*.md)",
+    )
     args = parser.parse_args()
 
     vault = find_vault_root(args.vault)
     since, until = parse_window(args.days, args.since, args.until)
-    data = collect_from_git(vault, since, until) if args.source == "git" else collect_from_mtime(vault, since, until)
+    if args.source == "git":
+        data, excluded_files, excluded_weight = collect_from_git(
+            vault, since, until, exclude_generated=args.exclude_generated
+        )
+    else:
+        data, excluded_files, excluded_weight = collect_from_mtime(
+            vault, since, until, exclude_generated=args.exclude_generated
+        )
 
     total_files = sum(data[b]["files"] for b in BUCKETS)
     total_weight = sum(data[b]["weight"] for b in BUCKETS)
@@ -244,6 +283,9 @@ def main() -> int:
             "days": (until - since).days + 1,
             "source": args.source,
             "weight_unit": weight_unit,
+            "exclude_generated": args.exclude_generated,
+            "excluded_files": excluded_files,
+            "excluded_weight": excluded_weight,
             "total_files": total_files,
             "total_weight": total_weight,
             "buckets": {
@@ -261,7 +303,12 @@ def main() -> int:
 
     span_days = (until - since).days + 1
     print(f"# 认知投入占比快照（{since.isoformat()} ~ {until.isoformat()}，共 {span_days} 天）")
-    print(f"数据源：`{args.source}`（权重口径：{weight_unit}） | 变动文件总数：**{total_files}**\n")
+    filter_note = (
+        f" | 过滤：已排除生成快照 {excluded_files} 文件 / {excluded_weight:,} {weight_unit}"
+        if args.exclude_generated
+        else ""
+    )
+    print(f"数据源：`{args.source}`（权重口径：{weight_unit}） | 变动文件总数：**{total_files}**{filter_note}\n")
     print(f"| 分类 | 文件数 | 文件占比 | {weight_unit} | 权重占比 |")
     print("| :--- | :---: | :---: | :---: | :---: |")
     for b in BUCKETS:

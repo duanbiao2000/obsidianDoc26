@@ -41,3 +41,7 @@ Desktop.ini
 ~$*
 __pycache__/
 *.pyc.copilot/
+
+
+# Generated Vault structure snapshots (regenerable via gen_vault_tree.py)
+raw/99_Meta/reports/vault-structure-*.md
