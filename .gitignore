@@ -18,6 +18,7 @@
 .smart-env
 .makemd/
 .agent-state/
+.workbuddy/
 .workbuddy-ai/
 .omo/
 .sisyphus/
