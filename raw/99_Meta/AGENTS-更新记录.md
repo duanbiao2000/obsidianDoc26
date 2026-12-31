@@ -27,3 +27,4 @@ source: AGENTS.md
 - 2026-12-31：同步规则收紧——§6 明确 Obsidian 仓库每次本地提交后同步执行 `git push origin main` 并向用户报告同步结果（push 前仍须检查敏感内容）。
 - 2026-12-31：更新记录迁出至本文件；`AGENTS.md` §7 改为指向本文件，「更新记录」节只留指针。
 - 2026-12-31：补齐工具目录清单——§6「工具目录不入库」增列 `.workbuddy/`、`.workbuddy-ai/`（均已在 `.gitignore` 忽略，`git ls-files .workbuddy` 为 0）。
+- 2026-12-31：提交规则统一为「自动提交并暴露结果」——§6 改为日常文档写完可直接 `git add` + `git commit`，回复给出实际命令、提交哈希、变更文件列表与 `git status`；提交后仍按 §6 同步执行 `git push origin main` 并报告；批量改名/移动/删除等高风险变更仍先审后交。
