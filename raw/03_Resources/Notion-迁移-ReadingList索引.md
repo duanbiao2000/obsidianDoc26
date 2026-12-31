@@ -1,15 +1,12 @@
 ---
-type: index
-status: archive
-created: 2026-12-31
-updated: 2026-12-31
-tags:
-  - notion-migration
-source: "Notion Life Wiki / Media (Reading List)"
 title: "Notion 迁移索引｜Media (Reading List)"
+source: "Notion Life Wiki / Media (Reading List)"
 migrated_at: "2026-12-31"
 record_count: 78
 truncated_snapshot: false
+status: "index-reference"
+tags:
+  - notion-migration
 ---
 
 # Notion 迁移索引｜Media (Reading List)

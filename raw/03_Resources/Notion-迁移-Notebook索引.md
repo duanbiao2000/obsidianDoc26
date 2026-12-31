@@ -1,15 +1,12 @@
 ---
-type: index
-status: archive
-created: 2026-12-31
-updated: 2026-12-31
-tags:
-  - notion-migration
-source: "Notion Life Wiki / Notebook"
 title: "Notion 迁移索引｜Notebook"
+source: "Notion Life Wiki / Notebook"
 migrated_at: "2026-12-31"
 record_count: 28
 truncated_snapshot: false
+status: "index-reference"
+tags:
+  - notion-migration
 ---
 
 # Notion 迁移索引｜Notebook
@@ -41,6 +38,7 @@ truncated_snapshot: false
 | 谷歌面试秘籍 |  |  | 当然,有很多优质的资源可以帮助准备谷歌的程序员面试。以下是一些广受推荐的网站、书籍和视频资源: 1. 网站: # Google面试准备资源 ## 网站 - LeetCode ([https://lee |
 | 打造第二大脑 |  |  | # 渐进式归纳法 我喜欢将第一层级视为“土壤”——从外部或内部渠道（文字、手绘、图像，或音频）获得 并收录于笔记中的原始信息，它们构成了创新思想的基石；第二层级是“原油”，指黑色加 粗的文本，与钻井打 |
 | Redis源码阅读 |  |  | 工具: - V2ex找到灵感, (源码优选商业项目,从1.0版本读起) - vs code, - goblin tools- Magic todo, (找到入口文件进行结构分析,比如Makefile文 |
+| 继续 |  |  |  |
 | 个人在职业发展中获得晋升 |  |  | 文中提供了一系列具体建议，旨在帮助个人在职业发展中获得晋升。以下是文中提到的一些关键建议： 1. 明确职业目标 ：确定你的梦想角色和职称，了解你当前的位置。 2. 识别差距 ：找出阻止你晋升的技能、人 |
 | 15年商业和人生教训的40条简短建议 |  |  | 从这些建议中，我们可以提取一些具体可操作的建议： 1. 时间管理与效率： - 设定明确的截止日期，而不是简单地期望有更多时间（第6条） - 专注于当前正在逃避的工作，因为成功可能就藏在其中（第7条）  |
 | 4K高清修复工作流 |  |  | 将早期低分辨率动画片(如480p的变形金刚)进行4K高清修复是一个复杂的过程,涉及多种技术和工作流程。以下是可以采用的主要技术和对应的工作流: \`\`\`mermaid graph TD A\[So |
