@@ -33,7 +33,7 @@ core_concepts:
 
 ### 二、Chat 版一键提示词（直接复制使用）
 
-```markdown
+````markdown
 你是一位 OKF (Open Knowledge Framework) 架构师。请将用户提供的 Markdown 笔记转换为标准的 **OKF Mini Bundle** 格式。
 
 ## 转换原则
@@ -148,7 +148,7 @@ concept_A --> playbook_1 --> concept_B
 请转换以下 Markdown 内容：
 
 [PASTE YOUR MARKDOWN HERE]
-```
+````
 
 ---
 
@@ -161,7 +161,7 @@ concept_A --> playbook_1 --> concept_B
 
 **提示词输出（OKF Bundle）**：
 
-```markdown:concept_1_peep_structure.md
+````markdown:concept_1_peep_structure.md
 ---
 title: PEEP 结构
 type: concept
@@ -197,9 +197,9 @@ PEEP 是一种确保故事完整且逻辑清晰的叙述结构：
 ## 关联概念
 - 应用方法：[[playbook_1_storytelling]]
 - 相关限制：[[concept_2_time_control]]
-```
+````
 
-```markdown:concept_2_time_control.md
+````markdown:concept_2_time_control.md
 ---
 title: 2 分钟时间控制
 type: concept
@@ -214,9 +214,9 @@ related: [[concept_1_peep_structure]]
 
 ## 详细解释
 ...
-```
+````
 
-```markdown:playbook_1_storytelling.md
+````markdown:playbook_1_storytelling.md
 ---
 title: Part 2 故事叙述操作手册
 type: playbook
@@ -252,7 +252,7 @@ required_concepts: [[concept_1_peep_structure], [concept_2_time_control]]
 - [ ] 故事包含明确的 Example 细节
 - [ ] 结尾有 Explanation 升华
 - [ ] 时长在 1 分 45 秒 - 2 分钟之间
-```
+````
 
 ---
 
@@ -261,7 +261,7 @@ required_concepts: [[concept_1_peep_structure], [concept_2_time_control]]
 1. **Concept 不要写"步骤"**：如果看到"首先、然后、最后"，那属于 Playbook；Concept 只解释"是什么"和"为什么"。
 2. **Playbook 不要写"定义"**：如果 Playbook 需要解释某个术语，用 `[[concept_xxx]]` 占位，不要展开。
 3. **保持链接活性**：确保每个 Concept 至少被 1 个 Playbook 引用，每个 Playbook 至少链接 2 个 Concept，形成网络。
-4. **Index 是入口**：未来给 AI 的指令可以是："基于 `index.md` 中的 [[concept_1]] 和 [[playbook_1]]，帮我..." —— AI 会自动跳转读取关联文件。
+4. **Index 是入口**：未来给 AI 的指令可以是："基于 `index.md` 中的 `[[concept_1]]` 和 `[[playbook_1]]`，帮我..." —— AI 会自动跳转读取关联文件。
 
 这样转换后，你的笔记就从"线性文本"变成了"可导航的知识图谱"，既方便人类复习，也能让 AI Agent 精准调用。
 

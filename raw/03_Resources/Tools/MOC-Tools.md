@@ -2,7 +2,7 @@
 type: moc
 status: active
 created: 2026-06-26
-updated: 2026-12-30
+updated: 2026-12-31
 tags: [moc, tools]
 source:
 ---
@@ -40,6 +40,14 @@ source:
 - [[raw/03_Resources/Tools/2026-08-18-Youtube视频转FlashCard pipline设计|YouTube 视频转 FlashCard Pipeline]]
 - [[raw/03_Resources/Tools/2026-08-05-Markdown文档制作PPT的方案对比|Markdown 文档制作 PPT 方案对比]]
 - [[raw/03_Resources/Tools/电子书按章节拆分方案|电子书按章节拆分方案]]
+
+## Notion 迁移归档索引
+
+> 仅作历史检索参考，不作为活跃主正文维护。
+
+- [[raw/03_Resources/Notion-迁移-Notebook索引|Notion 迁移索引｜Notebook]]
+- [[raw/03_Resources/Notion-迁移-ReadingList索引|Notion 迁移索引｜Media (Reading List)]]
+- [[raw/03_Resources/Notion-迁移-代码仓库001期索引|Notion 迁移索引｜代码仓库001期]]（`truncated_snapshot: true`，不完整快照）
 
 ## 关联入口
 

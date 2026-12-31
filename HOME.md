@@ -1,7 +1,7 @@
 ---
 tags: [moc, home, dashboard]
 created: 2026-06-26
-updated: 2026-12-28
+updated: 2026-12-31
 aliases: [主页, Dashboard, 指挥台]
 cssclasses: [dashboard]
 ---

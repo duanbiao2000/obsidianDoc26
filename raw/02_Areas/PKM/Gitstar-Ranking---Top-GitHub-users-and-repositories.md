@@ -30,7 +30,7 @@ favicon: https://ddia.vonng.com/favicon.svg
 ```
 [目录 – 设计数据密集型应用（第二版）](https://ddia.vonng.com/toc/)
 
-![[Pasted image 20260312185330.png]]
+![[Pasted-image-20260312185330.png]]
 
-![[Pasted image 20260312185651.png]]
+![[Pasted-image-20260312185651.png]]
 

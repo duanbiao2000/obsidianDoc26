@@ -66,5 +66,5 @@ source:
         - 融合组织发展、心理学、瑜伽与Roy Hart的声乐研究
 
 ![How to Speak So That People Want to Listen \| Julian Treasure \| TED - YouTube](https://www.youtube.com/watch?v=eIho2S0ZahI)
-![[Pasted image 20260311151950.png]]
+![[Pasted-image-20260311151950.png]]
 

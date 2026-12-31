@@ -46,6 +46,7 @@ from pathlib import Path
 TOOL_DIRS = {
     ".git", ".omo", ".sisyphus", ".agent-state", ".claude", "copilot",
     ".claude-skills", ".opencode", ".agents", ".copilot", ".obsidian",
+    ".workbuddy-ai",
 }
 # Outgoing links from templates/prompts/skills are placeholders, and links in
 # archived material are historical; skip them when computing the clean baseline.
@@ -421,11 +422,11 @@ class Vault:
                 issues.append(".gitignore contains unresolved merge conflict markers")
         crlf = []
         for p in self.files:
-            if p.suffix.lower() in (".sh", ".ps1", ".cmd") and stat_path(p).st_size < 2_000_000:
+            if p.suffix.lower() in (".sh",) and stat_path(p).st_size < 2_000_000:
                 if b"\r\n" in read_bytes(p):
                     crlf.append(self.rel[p])
         if crlf:
-            issues.append(f"{len(crlf)} text files use CRLF (scripts may fail under bash/zsh)")
+            issues.append(f"{len(crlf)} shell script(s) use CRLF (may fail under bash/zsh)")
         stale = []
         path_re = re.compile(r"/mnt/d/[^\s'\")\]]+|D:\\MyDocs")
         for p in self.files:
