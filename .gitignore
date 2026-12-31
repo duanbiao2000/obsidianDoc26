@@ -40,7 +40,12 @@ Desktop.ini
 *.temp
 ~$*
 __pycache__/
-*.pyc.copilot/
+*.pyc
+.copilot/
+
+# Large / copyrighted ebooks (stored on E:\70_知识与输出\课程与阅读\电子书\)
+raw/03_Resources/Research/books/*.pdf
+raw/03_Resources/Research/books/*.epub
 
 
 # Generated Vault structure snapshots (regenerable via gen_vault_tree.py)
