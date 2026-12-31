@@ -1,9 +1,12 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/KnowledgeManagement
+  - Type/Tool
+  - Status/Done
+sources:
+  - "[[KM-多模式笔记重构-英文基准版]]"
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: true
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -11,14 +14,8 @@ copilot-command-model-key: ""
 view-count: 0
 update: 2026-01-24
 related:
-  - "[[分层组织和简化]]"
-  - "[[知识图谱构建分析师]]"
-  - "[[笔记深度重构与洞察提取]]"
-  - "[[清晰度架构师]]"
-tags:
-  - Domain/KnowledgeManagement
-  - Type/Tool
-  - Status/Done
+  - "[[KM-知识图谱构建分析师]]"
+  - "[[TH-清晰度架构师]]"
 copilot-command-last-used: 0
 ---
 

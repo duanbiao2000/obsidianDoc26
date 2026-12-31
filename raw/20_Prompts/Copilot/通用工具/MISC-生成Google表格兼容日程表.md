@@ -7,7 +7,7 @@ copilot-command-last-used: 0
 view-count: 5
 update: 2026-01-08 23:51
 related:
-  - "[[模式调用-Plan then Execution]]"
+  - "[[TH-模式调用Plan-then-Execution]]"
 tags:
   - Domain/Technology/Go
   - Domain/AI/PromptEngineering

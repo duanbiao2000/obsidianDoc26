@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,14 +12,11 @@ copilot-command-last-used: 0
 view-count: 8
 update: 2026-01-09 11:25
 related:
-  - "[[高级学术研究与分析系统]]"
-  - "[[学术情报分析师]]"
-  - "[[首席技术专家]]"
-  - "[[深度研读与学术分析助手]]"
-  - "[[知识图谱构建分析师]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[KM-高级学术研究与分析系统]]"
+  - "[[KM-学术情报分析师]]"
+  - "[[RL-首席技术专家]]"
+  - "[[KM-深度研读与学术分析助手]]"
+  - "[[KM-知识图谱构建分析师]]"
 ---
 # Role: 领域专家系统架构 (Multi-Agent Knowledge Architect)
 

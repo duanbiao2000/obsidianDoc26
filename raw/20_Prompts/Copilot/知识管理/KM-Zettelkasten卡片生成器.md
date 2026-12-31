@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+sources:
+  - "[[KM-Zettelkasten原子卡片生成器-英文基准版]]"
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -60,9 +60,9 @@ copilot-command-last-used: 1779978702016
 
 **[Connectivity]**
 
-- **Prerequisite**: [[#^prev_anchor]] (Why it's needed).
-- **Derivative**: [[#^next_anchor]] (What it enables).
-- **Comparison**: [[#^peer_anchor]] (Key difference).
+- **Prerequisite**:  (Why it's needed).
+- **Derivative**:  (What it enables).
+- **Comparison**:  (Key difference).
 
 ---
 

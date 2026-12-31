@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,13 +12,9 @@ copilot-command-last-used: 0
 view-count: 5
 update: 2026-01-08 21:33
 related:
-  - "[[首席技术专家]]"
-  - "[[个体发展刻意练习理论CLO]]"
-  - "[[学术情报分析师]]"
-  - "[[200字卡片笔记]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[RL-首席技术专家]]"
+  - "[[KM-学术情报分析师]]"
+  - "[[KM-200字卡片笔记]]"
 ---
 #### 🎯 核心指令 (Prime Directive)
 

@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,12 +12,8 @@ copilot-command-last-used: 0
 view-count: 3
 update: 2026-01-07 13:23
 related:
-  - "[[核心语义识别框架]]"
-  - "[[知识架构师：对笔记进行深度重构与升华]]"
-  - "[[建模分析]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[RL-知识架构师笔记深度重构与升华]]"
+  - "[[TH-建模分析]]"
 ---
 你现在是一名语义建模与知识工程专家，负责对用户提供的文本 {activeNote} 进行「核心语义框架」分析与重构。
 

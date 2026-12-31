@@ -7,9 +7,9 @@ copilot-command-last-used: 0
 view-count: 7
 update: 2026-01-08 23:27
 related:
-  - "[[科学记忆阅读法助手]]"
-  - "[[认知审计员 (Cognitive Auditor)]]"
-  - "[[基于 CIS 架构的 ToT 扩展]]"
+  - "[[LR-科学记忆阅读法助手]]"
+  - "[[TH-认知审计员]]"
+  - "[[TH-基于CIS架构的ToT扩展]]"
 tags:
   - Domain/AI/PromptEngineering
   - Type/Reference

@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,13 +12,10 @@ copilot-command-last-used: 0
 view-count: 10
 update: 2026-01-08 23:09
 related:
-  - "[[退后提示 (Step-back Prompting)]]"
-  - "[[C-level知识架构顾问-Fits-in核查]]"
-  - "[[PERE元认知引擎-结构化目标]]"
-  - "[[01清晰度架构师]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-退后提示Step-back-Prompting]]"
+  - "[[RL-C-level知识架构顾问]]"
+  - "[[TH-知识结构与研究问题生成]]"
+  - "[[TH-清晰度架构师]]"
 ---
 # Role: 结构化思维专家 (Structural Thinking Analyst)
 

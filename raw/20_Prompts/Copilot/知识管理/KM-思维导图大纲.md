@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,13 +12,8 @@ copilot-command-last-used: 0
 view-count: 3
 update: 2026-01-09 11:54
 related:
-  - "[[如何有效地学习和传授知识]]"
-  - "[[文章分析与续写]]"
-  - "[[深度复盘私人教练]]"
-  - "[[文章分析与续写]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[LR-如何有效地学习和传授知识]]"
+  - "[[LR-深度复盘私人教练]]"
 ---
 请围绕{activeNote}中心主题，生成一份详细的思维导图大纲。
 

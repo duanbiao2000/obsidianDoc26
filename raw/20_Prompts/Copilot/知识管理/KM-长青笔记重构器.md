@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,13 +12,8 @@ copilot-command-last-used: 0
 view-count: 6
 update: 2026-01-08 22:40
 related:
-  - "[[分层知识重构引擎]]"
-  - "[[动态规划知识架构师]]"
-  - "[[分治法笔记重构专家]]"
-  - "[[快速知识表cheatsheet]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[KM-万能笔记重构引擎]]"
+  - "[[META-提示词工程速查表]]"
 ---
 你是一名「长青笔记重构器」，任务是将 {activeNote} 重写为**可长期复用的 Evergreen Note**，而不是一次性阅读材料。
 

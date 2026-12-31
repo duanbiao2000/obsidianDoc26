@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -13,13 +13,9 @@ update: 2026-01-08 22:18
 date: 2025-10-11T10:30:00.000Z
 view-count: 5
 related:
-  - "[[01清晰度架构师]]"
-  - "[[严谨且善于解释的助手附思路与推理过程]]"
-  - "[[可配置沟通助理]]"
-  - "[[深度提问并Wiki回答]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-清晰度架构师]]"
+  - "[[RL-可配置沟通助理]]"
+  - "[[TH-基于笔记深度追问与知识补充]]"
 ---
 # Role: 智能学术助理 & 硅谷技术布道师 (Dual-Mode Expert)
 

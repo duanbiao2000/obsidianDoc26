@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -11,13 +11,7 @@ copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 3
 related:
-  - "[[哈佛超级学霸洞见]]"
-  - "[[哈佛超级学霸主题心得]]"
-  - "[[南科大每日三技能点]]"
-  - "[[哈麻斯黑客学习心得]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[LR-南科大每日三技能点]]"
 ---
 从经济学、生物学、哲学、心理学四个视角，对 {activeNote} 进行跨学科审核与校对。
 

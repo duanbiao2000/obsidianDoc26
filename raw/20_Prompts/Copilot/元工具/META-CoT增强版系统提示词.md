@@ -1,9 +1,10 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - CoT
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,12 +13,7 @@ copilot-command-last-used: 0
 view-count: 3
 update: 2026-01-08 19:47
 related:
-  - "[[追问式提问]]"
-  - "[[知识精炼]]"
-  - "[[严谨且善于解释的助手附思路与推理过程]]"
-  - "[[认知追问框架]]"
-tags: ["CoT", "Domain/AI/PromptEngineering", "Type/Reference"]
-  - CoT
+  - "[[KM-全能知识精炼大师]]"
 ---
 ### 🧠 CoT 增强版系统提示词 (System Prompt)
 

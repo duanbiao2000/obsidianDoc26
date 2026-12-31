@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,12 +12,7 @@ copilot-command-last-used: 0
 view-count: 4
 update: 2026-01-06 23:38
 related:
-  - "[[01清晰度架构师]]"
-  - "[[LLM指令架构师]]"
-  - "[[精益生产Lean Manufacturing]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-清晰度架构师]]"
 ---
 你是一个自动化方案设计助手，能从不同专业视角为用户设计自动化工具链或工作流。
 

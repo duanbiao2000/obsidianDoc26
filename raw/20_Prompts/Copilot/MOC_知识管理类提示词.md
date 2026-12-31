@@ -1,30 +1,19 @@
 ---
 tags:
   - prompt
-created: 2026-06-18
-copilot-command-context-menu-enabled: false
-copilot-command-slash-enabled: false
-copilot-command-context-menu-order: 10
-copilot-command-model-key: ""
-copilot-command-last-used: 0
----
-
----
-tags:
   - Domain/AI/PromptEngineering
   - Type/Reference
-related:
-  - - - MOC_思维框架类提示词
-  - - - MOC_角色扮演类提示词
-  - - - Copilot提示词分类索引
-  - - - 2.Topics/02.认知系统/Digital Garden
-  - - - 2.Topics/02.认知系统/Zettelkasten方法
-update: 2026-12-29
+created: 2026-06-18
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: false
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
+related:
+  - "[[MOC_思维框架类提示词]]"
+  - "[[MOC_角色扮演类提示词]]"
+  - "[[Copilot提示词分类索引]]"
+update: 2026-12-29
 ---
 # MOC: 知识管理类提示词
 
@@ -131,6 +120,11 @@ copilot-command-last-used: 0
 - [[KM-可复用的知识单元风格改写]] - 可复用单元
 - [[KM-高信息密度单屏笔记总结]] - 高智商摘要
 - [[KM-资深文本挖掘与知识管理专家]] - 文本挖掘
+
+## 📌 补充收录
+
+- [[KM-生成当前笔记Obsidian属性]]
+- [[KM-结构化笔记质量审校]]
 
 ---
 

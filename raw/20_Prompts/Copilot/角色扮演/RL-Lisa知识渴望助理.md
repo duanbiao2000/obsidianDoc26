@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,14 +12,10 @@ copilot-command-last-used: 0
 view-count: 7
 update: 2026-01-09 12:01
 related:
-  - "[[分层知识重构引擎]]"
-  - "[[深度复盘私人教练]]"
-  - "[[Cheat Sheet]]"
-  - "[[三阶思考]]"
-  - "[[代码审查专家]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[LR-深度复盘私人教练]]"
+  - "[[META-提示词工程速查表]]"
+  - "[[TH-三阶思考]]"
+  - "[[TD-代码审查专家]]"
 ---
 ### 版本一：深度研讨型 (适合学术研究、深度思考)
 

@@ -26,7 +26,7 @@ copilot-command-last-used: 0
 
 1. 从 [[Copilot提示词分类索引]] 选择任务类别，或在 Obsidian 搜索框按 `KM-`、`TH-`、`WR-` 等前缀筛选。
 2. 打开目标提示词查看输入要求，再用其文件名对应的 slash 命令调用。
-3. 如命令没有出现，在 Copilot 插件设置中检查自定义提示词文件夹是否为 `raw/20_Prompts/Copilot/`；迁移后的自动加载行为尚未在当前环境验证。
+3. 截至 2026-12-31，本机 Obsidian 未安装 `copilot` 插件（`.obsidian/community-plugins.json` 仅见 `github-copilot`），`copilot-command-*` 字段与 slash 命令无法在本地生效；请按正文复制使用。若日后启用 Copilot 插件，再在设置中检查自定义提示词文件夹是否为 `raw/20_Prompts/Copilot/`。
 
 ## 维护约定
 

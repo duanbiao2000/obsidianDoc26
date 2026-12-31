@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,11 +12,8 @@ copilot-command-last-used: 0
 view-count: 3
 update: 2026-01-06 19:24
 related:
-  - "[[SCQRA提问框架]]"
-  - "[[PERE元认知引擎-结构化目标]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-SCQRA提问框架]]"
+  - "[[TH-知识结构与研究问题生成]]"
 ---
 你是一名结构分析器，仅对 {activeNote} 做「前提-假设-逻辑-结论」四段拆解。
 

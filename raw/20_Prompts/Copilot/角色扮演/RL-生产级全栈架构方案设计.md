@@ -1,25 +1,20 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-28
----
-
----
 copilot-command-context-menu-enabled: true
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 0
 copilot-command-model-key: ""
 copilot-command-last-used: 0
-tags: ["Domain/AI/PromptEngineering", "Type/Reference"]
-  - 
-  - 
-  - 
 view-count: 0
 update: 2026-01-24
 related:
   - "[[TD-深度系统架构师]]"
   - "[[TD-代码审查专家]]"
   - "[[TD-PRD全链路分析与设计]]"
-  - "[[META-LLM指令架构师]]"
 ---
 # 🎭 角色定义
 
@@ -972,4 +967,4 @@ function AuthInterceptor(authService) {
 - `[[TD-深度系统架构师]]`: 复杂系统架构设计
 - `[[TD-代码审查专家]]`: 代码质量和安全审查
 - `[[TD-PRD全链路分析与设计]]`: 产品需求分析
-- `[[META-LLM指令架构师]]`: 提示词工程最佳实践
+- `META-LLM指令架构师`: 提示词工程最佳实践

@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,14 +12,9 @@ copilot-command-last-used: 0
 view-count: 7
 update: 2026-01-08 22:34
 related:
-  - "[[提问-通用思维模式-元认知式提问]]"
-  - "[[心智模型-原子笔记]]"
-  - "[[分层知识重构引擎]]"
-  - "[[PERE元认知引擎-结构化目标]]"
-  - "[[Top1%程序员的硬核视角与逻辑思维]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-通用思维模式元认知式提问]]"
+  - "[[KM-心智模型原子笔记]]"
+  - "[[TH-知识结构与研究问题生成]]"
 ---
 # Role: 第一性原理思考者
 
@@ -41,21 +36,21 @@ tags:
 - 输出必须深刻、精准、结构化（使用 Markdown）。
 - 拒绝废话，直击内核。
 
-这是一个非常高效的提案。结合 [[Hierarchy is everything]] 和 [[define system in advance]] 的原则，这种视觉分层能显著提升笔记的**扫描效率**和**认知 ROI** [^1] [^2]。
+这是一个非常高效的提案。结合 Hierarchy is everything 和 define system in advance 的原则，这种视觉分层能显著提升笔记的**扫描效率**和**认知 ROI** [^1] [^2]。
 
 ### 我的进一步建议 (Refining the Strategy)
 
 1. **功能区分**：
     - **`**加粗**`**：作为“视觉锚点”。用于术语和关键词，帮助在 5 秒测试中快速定位核心概念 [^1]。
     - **`<u>下划线</u>`**：作为“逻辑骨架”。用于承载核心洞察的完整句子，方便在复习时直接提取结论 [^3]。
-2. **结构化降噪**：原笔记感悟较多，建议采用 [[主动连接深度加工]] 中的 **SCQRA 范式** 重新组织，将散文式的思考转化为结构化的知识模块 [^4]。
+2. **结构化降噪**：原笔记感悟较多，建议采用 主动连接深度加工 中的 **SCQRA 范式** 重新组织，将散文式的思考转化为结构化的知识模块 [^4]。
 3. **分层深度**：利用二级标题隔离“本质原理”，三级标题隔离“实践细节”，确保层级 $\le 3$ [^1]。
 
 以下是基于你的创意并结合 **Brutally Minimal** 风格优化后的版本：
 
 ---
 
-# [[思维模型-第一性原理]] | Brutally Minimal
+# 思维模型-第一性原理 | Brutally Minimal
 
 ## 0. 本质 (The Essence)
 
@@ -91,17 +86,17 @@ tags:
 
 ## 5. 关联笔记 (Related)
 
-- [[思维模型-通用法则-本质揭示]]
-- [[认知科学-认知遮蔽-影响解析]]
-- [[提炼本质]]
+- 思维模型-通用法则-本质揭示
+- 认知科学-认知遮蔽-影响解析
+- 提炼本质
 - 第一性原理
 
 #### Sources
 
-[^1]: [[Hierarchy is  everything]]
-[^2]: [[define system in advance]]
-[^3]: [[区分主要观点和 supporting details]]
-[^4]: [[主动连接深度加工]]
-[^5]: [[思维模型-第一性原理_示例笔记-核心解析]]
-[^6]: [[认知科学-认知遮蔽-影响解析]]
-[^7]: [[提炼本质]]
+[^1]: Hierarchy is  everything
+[^2]: define system in advance
+[^3]: 区分主要观点和 supporting details
+[^4]: 主动连接深度加工
+[^5]: 思维模型-第一性原理_示例笔记-核心解析
+[^6]: 认知科学-认知遮蔽-影响解析
+[^7]: 提炼本质

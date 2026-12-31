@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,16 +12,9 @@ copilot-command-last-used: 0
 view-count: 5
 update: 2026-01-09 12:28
 related:
-
-- "[[建模分析]]"
-- "[[建模分析]]"
-- "[[01清晰度架构师]]"
-- "[[如何将笔记结构化]]"
-- "[[PERE元认知引擎-结构化目标]]"
-tags:
-- Domain/AI/PromptEngineering
-- Type/Reference
-
+  - "[[TH-建模分析]]"
+  - "[[TH-清晰度架构师]]"
+  - "[[TH-知识结构与研究问题生成]]"
 ---
 
 ### **选项一：系统工程师风格 (侧重结构与依赖)**

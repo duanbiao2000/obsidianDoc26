@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -11,12 +11,6 @@ copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 14
 update: 2026-01-09 00:02
-related:
-  - "[[2025-12-11-视野分层]]"
-  - "[[1.Projects/Quizz/Quizz/_Index_of_Quizz|_Index_of_Quizz]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 # 🎓 Prompt: Academic Intel Engine (Scan & Synthesize)
 

@@ -7,8 +7,8 @@ copilot-command-last-used: 0
 view-count: 4
 update: 2026-01-08 23:27
 related:
-  - "[[C-level知识架构顾问-Fits-in核查]]"
-  - "[[知识架构顾问-Fits-in核查]]"
+  - "[[RL-C-level知识架构顾问]]"
+  - "[[RL-知识架构顾问Fits-in核查]]"
 tags:
   - Domain/AI/PromptEngineering
   - Type/Reference

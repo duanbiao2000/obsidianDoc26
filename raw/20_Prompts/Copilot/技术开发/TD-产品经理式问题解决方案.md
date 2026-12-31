@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,10 +12,7 @@ copilot-command-last-used: 0
 view-count: 4
 update: 2026-01-09 19:05
 related:
-  - "[[独立开发者兼产品创意]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[RL-独立开发者兼产品创意]]"
 ---
 # Prompt: 问题诊断与行动路线图生成器
 

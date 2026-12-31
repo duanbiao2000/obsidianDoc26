@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,14 +12,9 @@ copilot-command-last-used: 0
 view-count: 5
 update: 2026-01-09 11:11
 related:
-  - "[[知识爆破手]]"
-  - "[[产品经理式问题解决方案]]"
-  - "[[高级学术研究与分析系统]]"
-  - "[[PracticalExample]]"
-  - "[[关键概念提取与应用路径分析]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TD-产品经理式问题解决方案]]"
+  - "[[KM-高级学术研究与分析系统]]"
+  - "[[KM-关键概念提取与应用路径分析]]"
 ---
 # Prompt: 知识探索蓝图生成器
 

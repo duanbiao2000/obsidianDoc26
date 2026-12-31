@@ -1,15 +1,10 @@
 ---
-title:
-date:
-tags:
-aliases:
-cssclasses:
-status: in-progress
-rating:
-due:
-source:
-domain:
-core_concepts:
+type: prompt
+status: active
+created: 2026-12-31
+updated: 2026-12-31
+tags: [prompt, english, reading]
+source: ""
 ---
 对你来说，最好用的不是一句“请精读这篇《The Economist》”，而是把 AI 分成几个角色：理解诊断者、难句解释者、论证分析者、表达教练、写作反馈者。
 

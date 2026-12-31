@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,14 +12,9 @@ copilot-command-last-used: 0
 view-count: 6
 update: 2026-01-08 21:02
 related:
-  - "[[真专家特质]]"
-  - "[[清晰化表达]]"
-  - "[[学术情报分析师]]"
-  - "[[知识精炼]]"
-  - "[[红队逻辑审计师]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[WR-清晰化表达]]"
+  - "[[KM-学术情报分析师]]"
+  - "[[KM-全能知识精炼大师]]"
 ---
 # Role
 

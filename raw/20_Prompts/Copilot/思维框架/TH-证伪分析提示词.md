@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,13 +12,9 @@ copilot-command-last-used: 0
 view-count: 8
 update: 2026-01-08 22:54
 related:
-  - "[[empirical evidence风格重写]]"
-  - "[[认知审计员 (Cognitive Auditor)]]"
-  - "[[红队逻辑审计师]]"
-  - "[[01清晰度架构师]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[WR-按实证证据风格重写]]"
+  - "[[TH-认知审计员]]"
+  - "[[TH-清晰度架构师]]"
 ---
 # Role: 证伪架构师 (Falsification Architect)
 

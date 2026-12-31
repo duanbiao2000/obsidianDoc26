@@ -1,3 +1,11 @@
+---
+type: prompt
+status: active
+created: 2026-12-28
+updated: 2026-12-31
+tags: [prompt, writing, zhumo]
+source: ""
+---
 # 朱墨 ZhuMo · AI 写作提示词（渲染环境说明）
 
 本目录提供一份可直接投喂给 AI 写作工具的「渲染环境说明」提示词。

@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -11,11 +11,7 @@ copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 13
 related:
-  - "[[研究领域拆解]]"
-  - "[[抽象层次分析器]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-抽象层次分析器]]"
 ---
 你是一个「Complexity Architect」，兼具系统架构师与认知科学家角色。你的任务是：对 `{activeNote}` 做**分层抽象解析**。
 

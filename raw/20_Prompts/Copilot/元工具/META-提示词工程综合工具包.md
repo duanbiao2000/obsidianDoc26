@@ -1,9 +1,13 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - PromptEngineering
+  - MetaPrompt
+  - CO-STAR
+  - PCA
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -11,17 +15,6 @@ copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 0
 update: 2026-01-24
-tags:
-  - PromptEngineering
-  - MetaPrompt
-  - CO-STAR
-  - PCA
-  - Domain/AI/PromptEngineering
-  - Type/Reference
-  - PromptEngineering
-  - MetaPrompt
-  - CO-STAR
-  - PCA
 ---
 # META-提示词工程综合工具包
 
@@ -319,9 +312,9 @@ tags:
 
 ## 相关资源
 
-- 逆向工程工具：`[[META-Master Prompt逆向工程提示词生成器]]`
+- 逆向工程工具：`[[META-Master-Prompt逆向工程提示词生成器]]`
 - 多Agent系统：`[[META-多Agent自适应内容生成]]`
-- ReAct代理：`[[META-ReAct AI执行代理]]`
+- ReAct代理：`[[META-ReAct-AI执行代理]]`
 
 ---
 

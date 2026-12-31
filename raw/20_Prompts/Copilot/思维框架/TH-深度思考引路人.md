@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,14 +12,9 @@ copilot-command-last-used: 0
 view-count: 3
 update: 2026-01-09 12:45
 related:
-  - "[[深度提问并Wiki回答]]"
-  - "[[专业笔记优化助手]]"
-  - "[[文章分析与续写]]"
-  - "[[哈佛超级学霸主题心得]]"
-  - "[[学术情报分析师]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-基于笔记深度追问与知识补充]]"
+  - "[[KM-专业笔记优化助手]]"
+  - "[[KM-学术情报分析师]]"
 ---
 # Role: 深度思考引路人
 

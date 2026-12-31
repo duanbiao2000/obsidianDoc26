@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,14 +12,9 @@ copilot-command-last-used: 0
 view-count: 3
 update: 2026-01-08 23:05
 related:
-  - "[[01清晰度架构师]]"
-  - "[[200字卡片笔记]]"
-  - "[[NPL语义分析]]"
-  - "[[Cheat Sheet]]"
-  - "[[PracticalExample]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-清晰度架构师]]"
+  - "[[KM-200字卡片笔记]]"
+  - "[[META-提示词工程速查表]]"
 ---
 # Role: 资深文本挖掘与知识管理专家
 

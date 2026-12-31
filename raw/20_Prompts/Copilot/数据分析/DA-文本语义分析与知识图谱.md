@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-29
----
-
----
 view-count: 8
 copilot-command-context-menu-enabled: true
 copilot-command-slash-enabled: true
@@ -12,13 +12,10 @@ copilot-command-model-key: ""
 copilot-command-last-used: 0
 update: 2026-01-09 19:15
 related:
-  - "[[明确意图-沟通价值与可维护]]"
-  - "[[PRD全链路分析与设计]]"
-  - "[[清晰化表达]]"
-  - "[[PERE元认知引擎-结构化目标]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-明确意图沟通价值与可维护]]"
+  - "[[TD-PRD全链路分析与设计]]"
+  - "[[WR-清晰化表达]]"
+  - "[[TH-知识结构与研究问题生成]]"
 ---
 **角色设定**：\
 你是一位精通 NLP（自然语言处理）与知识图谱构建的专家。你的任务是跳过传统的浅层句法分析，利用高级语义分析技术对笔记 {activeNote} 进行解构和可视化。

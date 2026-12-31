@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,14 +12,11 @@ copilot-command-last-used: 1767528055768
 view-count: 6
 update: 2026-01-09 13:31
 related:
-  - "[[深度思考引路人]]"
-  - "[[首席智库专家]]"
-  - "[[深度提问并Wiki回答]]"
-  - "[[PERE元认知引擎-结构化目标]]"
-  - "[[退后提示 (Step-back Prompting)]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-深度思考引路人]]"
+  - "[[RL-首席智库专家]]"
+  - "[[TH-基于笔记深度追问与知识补充]]"
+  - "[[TH-知识结构与研究问题生成]]"
+  - "[[TH-退后提示Step-back-Prompting]]"
 ---
 # Role
 

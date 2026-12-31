@@ -7,7 +7,7 @@ copilot-command-last-used: 0
 view-count: 7
 update: 2026-01-08 22:51
 related:
-  - "[[个体发展刻意练习理论CLO]]"
+  - "[[LR-个体发展刻意练习理论]]"
 tags:
   - Domain/AI/PromptEngineering
   - Type/Reference

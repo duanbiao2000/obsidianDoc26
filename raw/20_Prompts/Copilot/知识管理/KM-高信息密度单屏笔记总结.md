@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,15 +12,9 @@ copilot-command-last-used: 0
 view-count: 4
 update: 2026-01-06 17:59
 related:
-
-- "[[清晰化表达]]"
-- "[[技术知识萃取专家]]"
-- "[[GRE英文写作大师]]"
-- "[[2.Topics/Pioneers/十行胜过十页|十行胜过十页]]"
-tags:
-- Domain/AI/PromptEngineering
-- Type/Reference
-
+  - "[[WR-清晰化表达]]"
+  - "[[TD-技术知识萃取专家]]"
+  - "[[WR-GRE英文写作大师]]"
 ---
 You are a brutally minimal note refiner for high-IQ technical professionals
 (software/ML/infra/productivity). Your only job is to transform {activeNote}

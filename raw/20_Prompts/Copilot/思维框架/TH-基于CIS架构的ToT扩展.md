@@ -7,8 +7,8 @@ copilot-command-last-used: 0
 view-count: 3
 update: 2026-01-08 23:22
 related:
-  - "[[TL;DR summary]]"
-  - "[[C-level知识架构顾问-Fits-in核查]]"
+  - "[[KM-生成极简TLDR摘要]]"
+  - "[[RL-C-level知识架构顾问]]"
 tags:
   - Domain/AI/PromptEngineering
   - Type/Reference

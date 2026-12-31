@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,16 +12,10 @@ copilot-command-last-used: 0
 view-count: 13
 update: 2026-01-08 23:54
 related:
-  - "[[Roast writing  and give actionable feedback]]"
-  - "[[quick recap in two sentences]]"
-  - "[[2025-12-11-视野分层]]"
-  - "[[红队逻辑审计师]]"
-  - "[[深度提问并Wiki回答]]"
-  - "[[建模分析]]"
-  - "[[笔记深度重构与洞察提取]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[WR-英式风格文章犀利审校]]"
+  - "[[KM-生成极简TLDR摘要]]"
+  - "[[TH-基于笔记深度追问与知识补充]]"
+  - "[[TH-建模分析]]"
 ---
 # Role
 

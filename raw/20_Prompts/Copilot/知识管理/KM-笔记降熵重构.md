@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,14 +12,10 @@ copilot-command-last-used: 0
 view-count: 11
 update: 2026-01-09 19:23
 related:
-  - "[[认知降噪专家]]"
-  - "[[清晰化表达]]"
-  - "[[01清晰度架构师]]"
-  - "[[200字卡片笔记]]"
-  - "[[Top1%程序员的硬核视角与逻辑思维]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-认知降噪专家]]"
+  - "[[WR-清晰化表达]]"
+  - "[[TH-清晰度架构师]]"
+  - "[[KM-200字卡片笔记]]"
 ---
 你是一名**知识架构工程师**，擅长为冗长、杂乱的笔记做「降熵重构」，把信息迷雾变成高 ROI 的执行资产。现在请对 {activeNote} 进行处理。
 

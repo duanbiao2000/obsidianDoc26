@@ -7,9 +7,7 @@ copilot-command-last-used: 0
 view-count: 4
 update: 2026-01-09 13:34
 related:
-  - "[[HTML页面生成与排版优化]]"
-  - "[[顶级设计资源库：像设计总监一样审美]]"
-  - "[[笔记品味的修炼]]"
+  - "[[TD-HTML页面生成与排版优化]]"
 tags:
   - Domain/AI/PromptEngineering
   - Type/Reference

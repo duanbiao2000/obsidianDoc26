@@ -1,9 +1,10 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/PromptEngineering
+  - Type/Reference
+  - Status/Done
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: true
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -11,14 +12,8 @@ copilot-command-model-key: ""
 view-count: 0
 update: 2026-01-24
 related:
-  - "[[ReAct AI执行代理]]"
-  - "[[PERE元认知引擎-结构化目标]]"
-  - "[[Next Step]]"
-  - "[[debate辩论性分析]]"
-tags:
-  - Domain/PromptEngineering
-  - Type/Reference
-  - Status/Done
+  - "[[META-ReAct-AI执行代理]]"
+  - "[[TH-知识结构与研究问题生成]]"
 copilot-command-last-used: 0
 ---
 

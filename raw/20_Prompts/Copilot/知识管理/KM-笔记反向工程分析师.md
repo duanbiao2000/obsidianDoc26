@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,12 +12,9 @@ copilot-command-last-used: 0
 view-count: 9
 update: 2026-01-06 23:33
 related:
-  - "[[PALC结构分析器]]"
-  - "[[PERE元认知引擎-结构化目标]]"
-  - "[[C-level知识架构顾问-Fits-in核查]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-前提假设逻辑结论分析]]"
+  - "[[TH-知识结构与研究问题生成]]"
+  - "[[RL-C-level知识架构顾问]]"
 ---
 # Role: 笔记反向工程分析师
 

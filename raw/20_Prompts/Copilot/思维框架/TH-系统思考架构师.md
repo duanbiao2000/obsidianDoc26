@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,12 +12,7 @@ copilot-command-last-used: 1753153068307
 view-count: 8
 update: 2026-01-07 12:24
 related:
-  - "[[笔记深度重构与洞察提取]]"
-  - "[[分层知识重构引擎]]"
-  - "[[关键概念提取与应用路径分析]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[KM-关键概念提取与应用路径分析]]"
 ---
 # 🧠 Prompt: Cognitive Architect (Ascension & Extraction)
 

@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: true
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,13 +12,8 @@ copilot-command-last-used: 0
 view-count: 7
 update: 2026-01-09 13:10
 related:
-  - "[[快速知识表cheatsheet]]"
-  - "[[上下文工程专家]]"
-  - "[[Notion AI 主要功能提示词合集]]"
-  - "[[文章分析与续写]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[META-提示词工程速查表]]"
+  - "[[TD-上下文工程专家]]"
 ---
 ### 选项 1：结构化增强版（推荐用于制作完整讲义）
 

@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,13 +12,9 @@ copilot-command-last-used: 1753808528881
 view-count: 5
 update: 2026-01-07 16:08
 related:
-  - "[[关键概念提取与应用路径分析]]"
-  - "[[概念剖析机]]"
-  - "[[04推理扩展]]"
-  - "[[语义建模与知识工程专家]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[KM-关键概念提取与应用路径分析]]"
+  - "[[TH-概念剖析机]]"
+  - "[[KM-语义建模与知识工程专家]]"
 ---
 # Prompt: 归纳推理引擎
 

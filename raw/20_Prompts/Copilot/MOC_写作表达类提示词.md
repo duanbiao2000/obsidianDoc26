@@ -3,10 +3,8 @@ tags:
   - Domain/AI/PromptEngineering
   - Type/Reference
 related:
-  - - - MOC_知识管理类提示词
-  - - - Copilot提示词分类索引
-  - - - 2.Topics/03.内容创作/Writing/
-  - - - 2.Topics/06.语言与移民/英语/
+  - "[[MOC_知识管理类提示词]]"
+  - "[[Copilot提示词分类索引]]"
 update: 2026-12-29
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: false
@@ -66,6 +64,29 @@ copilot-command-last-used: 0
 
 - [[WR-清晰化表达]] - 清晰表达
 - [[WR-极简主义技术文档专家]] - 极简文档
+
+## 📌 补充收录
+
+- [[IELTS-从笔记提取口语动词短语]]
+- [[IELTS-从视频生成官方格式口语题组]]
+- [[IELTS-雅思8.5口语语料生成规范]]
+- [[雅思高分素材提取器]]
+- [[WR-为文本添加语义相关Emoji]]
+- [[WR-从文本生成术语表]]
+- [[WR-修正语法与拼写]]
+- [[WR-扩写文本]]
+- [[WR-按六年级阅读水平简化文本]]
+- [[WR-改写为单条推文]]
+- [[WR-改写为推文串]]
+- [[WR-改写为自然人类表达]]
+- [[WR-文本认知负荷诊断与低负荷重构]]
+- [[WR-生成分级目录]]
+- [[WR-生成要点摘要]]
+- [[WR-用五岁儿童能懂的方式解释]]
+- [[WR-移除文本中的URL]]
+- [[WR-简单清晰英语风格改写]]
+- [[WR-精简文本]]
+- [[WR-翻译为中文]]
 
 ---
 

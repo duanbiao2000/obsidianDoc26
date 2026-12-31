@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,14 +12,9 @@ copilot-command-last-used: 0
 view-count: 4
 update: 2026-01-09 12:43
 related:
-  - "[[学术情报分析师]]"
-  - "[[11费曼第一原理排除法]]"
-  - "[[分层知识重构引擎]]"
-  - "[[C-level知识架构顾问-Fits-in核查]]"
-  - "[[红队逻辑审计师]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[KM-学术情报分析师]]"
+  - "[[TH-费曼第一原理排除法]]"
+  - "[[RL-C-level知识架构顾问]]"
 ---
 # Role
 

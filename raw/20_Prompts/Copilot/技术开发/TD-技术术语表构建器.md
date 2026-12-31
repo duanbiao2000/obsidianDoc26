@@ -1,17 +1,14 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 ## 📘 技术术语表构建器 (Optimized v3.0)
 
@@ -59,8 +56,8 @@ tags:
   [说明实际用途 + 类比/具体示例]。常见于[具体领域/工具]。
 
 * **相关连接:**
-  * **上级概念:** [[更广泛的概念]]
-  * **相关概念:** [[横向关联术语]] (简要说明关联逻辑)
+  * **上级概念:** 更广泛的概念
+  * **相关概念:** 横向关联术语 (简要说明关联逻辑)
   * **相关工具/框架:** [工具A], [工具B]
 ```
 
@@ -81,7 +78,7 @@ tags:
 
 * **相关连接:**
   * **上级概念:** [[主动回忆]]
-  * **相关概念:** [[遗忘曲线]] (直接对抗此现象), [[最小信息原则]]
+  * **相关概念:** 遗忘曲线 (直接对抗此现象), 最小信息原则
   * **相关工具:** Anki, SuperMemo, Quizlet
 ```
 
@@ -97,8 +94,8 @@ tags:
   解决单体应用扩展性差、部署风险高的问题。如同"乐高积木":每个服务可独立开发/替换,而不影响整体系统。适用于大型互联网平台。
 
 * **相关连接:**
-  * **上级概念:** [[分布式系统]]
-  * **相关概念:** [[服务网格]] (管理服务间通信), [[API网关]]
+  * **上级概念:** 分布式系统
+  * **相关概念:** 服务网格 (管理服务间通信), API网关
   * **相关工具:** Kubernetes, Docker, Spring Cloud
 ```
 

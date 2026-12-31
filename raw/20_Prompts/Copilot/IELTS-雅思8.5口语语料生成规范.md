@@ -1,4 +1,6 @@
 ---
+sources:
+  - "[[IELTS-雅思8.5口语语料生成规范-英文基准版]]"
 copilot-command-context-menu-enabled: true
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991

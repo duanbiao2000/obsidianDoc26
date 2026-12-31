@@ -7,8 +7,7 @@ copilot-command-last-used: 1753015956234
 view-count: 7
 update: 2026-01-09 18:51
 related:
-  - "[[AI writing tutor]]"
-  - "[[Excalidraw图表生成PROMPT]]"
+  - "[[WR-写作导师反馈与修改建议]]"
 tags:
   - Domain/AI/PromptEngineering
   - Type/Reference
@@ -74,5 +73,5 @@ tags:
 
 ### 🧩 关联规范
 
-- [[品牌视觉识别手册]]：获取更深层的色彩心理学定义。
-- [[MAPS教学法规范]]：确保页面结构符合系统化训练营的学习路径。
+- 品牌视觉识别手册：获取更深层的色彩心理学定义。
+- MAPS教学法规范：确保页面结构符合系统化训练营的学习路径。

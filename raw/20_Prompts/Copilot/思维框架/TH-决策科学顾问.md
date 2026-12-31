@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,11 +12,7 @@ copilot-command-last-used: 0
 view-count: 5
 update: 2026-01-06 19:29
 related:
-  - "[[三阶思考]]"
-  - "[[2.Topics/Pioneers/十行胜过十页|十行胜过十页]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-三阶思考]]"
 ---
 # Role: 决策科学顾问 & 战略清晰度专家 (Decision Science Consultant)
 

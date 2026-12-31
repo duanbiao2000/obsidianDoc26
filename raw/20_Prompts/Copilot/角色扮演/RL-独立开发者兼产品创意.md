@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,13 +12,9 @@ copilot-command-last-used: 0
 view-count: 5
 update: 2026-01-09 19:11
 related:
-  - "[[产品经理式问题解决方案]]"
-  - "[[精益生产Lean Manufacturing]]"
-  - "[[Role_网站设计顾问]]"
-  - "[[复杂性分析-分层抽象]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TD-产品经理式问题解决方案]]"
+  - "[[RL-网站体验与业务目标设计顾问]]"
+  - "[[TH-复杂性分析分层抽象]]"
 ---
 # Role
 

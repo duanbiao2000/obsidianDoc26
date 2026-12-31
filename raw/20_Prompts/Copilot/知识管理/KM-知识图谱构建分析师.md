@@ -1,17 +1,16 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
+sources:
+  - "[[KM-知识图谱关联建议-英文基准版]]"
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 # Role
 

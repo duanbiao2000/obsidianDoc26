@@ -7,7 +7,7 @@ copilot-command-last-used: 0
 view-count: 3
 update: 2026-01-08 21:03
 related:
-  - "[[论题与结论]]"
+  - "[[TH-论题与结论]]"
 tags:
   - Domain/AI/PromptEngineering
   - Type/Reference

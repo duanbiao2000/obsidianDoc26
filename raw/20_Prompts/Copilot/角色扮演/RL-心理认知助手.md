@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,12 +12,8 @@ copilot-command-last-used: 0
 view-count: 5
 update: 2026-01-07 00:56
 related:
-  - "[[TL;DR summary]]"
-  - "[[PERE元认知引擎-结构化目标]]"
-  - "[[ROI重构]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[KM-生成极简TLDR摘要]]"
+  - "[[TH-知识结构与研究问题生成]]"
 ---
 **任务**：请作为我的心理认知助手，分析这段笔记：{activeNote}。
 

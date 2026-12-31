@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,12 +12,8 @@ copilot-command-last-used: 0
 view-count: 4
 update: 2026-01-09 00:00
 related:
-  - "[[研究笔记模板]]"
   - "[[Recent Conversations]]"
 rating: 10
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 作为一位知识笔记信息管理专家，请基于提供的当前目录下所有笔记的**标题和内容**，进行语义化分析。
 

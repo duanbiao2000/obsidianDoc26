@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,14 +12,8 @@ copilot-command-last-used: 0
 view-count: 4
 update: 2026-01-09 13:29
 related:
-  - "[[Top1%程序员的硬核视角与逻辑思维]]"
-  - "[[核心语义识别框架]]"
-  - "[[PERE元认知引擎-结构化目标]]"
-  - "[[提问-通用思维模式-元认知式提问]]"
-  - "[[文章分析与续写]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-知识结构与研究问题生成]]"
+  - "[[TH-通用思维模式元认知式提问]]"
 ---
 ## Identifying the 10% Core Elements
 

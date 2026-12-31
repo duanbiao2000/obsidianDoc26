@@ -1,4 +1,6 @@
 ---
+sources:
+  - "[[IELTS-官方口语题组生成器-英文基准版]]"
 copilot-command-context-menu-enabled: true
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991

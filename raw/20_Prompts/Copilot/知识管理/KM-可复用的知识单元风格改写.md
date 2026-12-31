@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,12 +12,7 @@ copilot-command-last-used: 0
 view-count: 6
 update: 2026-01-06 23:09
 related:
-  - "[[quick recap in two sentences]]"
-  - "[[无脑get重点的改写建议]]"
-  - "[[ROI重构]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[KM-生成极简TLDR摘要]]"
 ---
 以「完整句子，清晰內聚，獨立理解」的原則对{activeNote} 进行优化
 

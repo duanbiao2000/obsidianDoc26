@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,13 +12,9 @@ copilot-command-last-used: 0
 view-count: 4
 update: 2026-01-08 22:58
 related:
-  - "[[Zettelkasten 卡片生成器]]"
-  - "[[Zettelkasten_洞见笔记]]"
-  - "[[11费曼第一原理排除法]]"
-  - "[[目标]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[KM-Zettelkasten卡片生成器]]"
+  - "[[KM-Zettelkasten洞见笔记]]"
+  - "[[TH-费曼第一原理排除法]]"
 ---
 ## Zettelkasten Card Generator
 
@@ -43,7 +39,7 @@ The essence of goal orientation is: Before taking any action (especially informa
 
 Effort without a clear goal is often inefficient or even ineffective. Set the direction first, then talk about efficiency.
 
-**Links:** [[#^filternoise]] [[#^synergy]] `[[SMART Goal Setting]]` `[[Focus Management]]` [[../../1.Projects/信息筛选能力和目标导向性]]
+**Links:**   `SMART Goal Setting` `Focus Management` ../../1.Projects/信息筛选能力和目标导向性
 
 ---
 
@@ -67,6 +63,6 @@ Information filtering ability is the key **filtering mechanism** for staying cle
    - **Improves decision quality**: Make judgments based on higher quality, more relevant information.
    - **Frees up cognitive resources**: Creates space for deep thinking and learning.
 
-Efficient information filtering is like fueling your "goal engine" with **high-purity fuel**. Its effectiveness is **highly dependent** on clear goals [[#^goalfirst]].
+Efficient information filtering is like fueling your "goal engine" with **high-purity fuel**. Its effectiveness is **highly dependent** on clear goals .
 
-**Links:** [[#^goalfirst]] [[#^synergy]] [[#^criticaleval]] `[[Reliable Information Sources]]` `[[Attention Economy]]` `[[Cognitive Biases]]` [[../../1.Projects/信息筛选能力和目标导ality]]
+**Links:**    `Reliable Information Sources` `Attention Economy` `Cognitive Biases` ../../1.Projects/信息筛选能力和目标导ality

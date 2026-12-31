@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,14 +12,9 @@ copilot-command-last-used: 0
 view-count: 9
 update: 2026-01-08 21:15
 related:
-  - "[[上下文工程专家]]"
-  - "[[LLM指令架构师]]"
-  - "[[动态规划知识架构师]]"
-  - "[[快速理解代码的实战提示词]]"
-  - "[[01清晰度架构师]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TD-上下文工程专家]]"
+  - "[[TD-快速理解代码的实战提示词]]"
+  - "[[TH-清晰度架构师]]"
 ---
 # 💻 Prompt: Systems Architect (Code Auditor)
 

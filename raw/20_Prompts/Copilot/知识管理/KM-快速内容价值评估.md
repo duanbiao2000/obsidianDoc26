@@ -7,11 +7,10 @@ copilot-command-last-used: 0
 view-count: 8
 update: 2026-01-09 13:14
 related:
-  - "[[文章分析与续写]]"
-  - "[[首席智库专家]]"
-  - "[[思维导图大纲]]"
-  - "[[Cheat Sheet]]"
-  - "[[代码审查专家]]"
+  - "[[RL-首席智库专家]]"
+  - "[[KM-思维导图大纲]]"
+  - "[[META-提示词工程速查表]]"
+  - "[[TD-代码审查专家]]"
 tags:
   - Domain/AI/PromptEngineering
   - Type/Reference

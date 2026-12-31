@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,10 +12,7 @@ copilot-command-last-used: 0
 view-count: 6
 update: 2026-01-09 19:21
 related:
-  - "[[一页法则战略顾问|一页法则战略顾问]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[RL-一页法则战略顾问]]"
 ---
 # Role
 

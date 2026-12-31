@@ -1,18 +1,15 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 8
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 ### 核心逻辑：心智模型优先
 
@@ -57,5 +54,5 @@ tags:
 
 ### 关联笔记
 
-- [[认知负荷管理]]：通过分层降低理解代码时的瞬间认知压力。
-- [[第一性原理思维]]：透过语法糖直击系统的底层设计目标。
+- 认知负荷管理：通过分层降低理解代码时的瞬间认知压力。
+- [[TH-第一性原理思考者]]：透过语法糖直击系统的底层设计目标。

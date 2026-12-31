@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -11,12 +11,6 @@ copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 3
 update: 2026-01-08 21:04
-related:
-  - "[[上下文工程思维模式应用蓝图生成器]]"
-  - "[[精益生产Lean Manufacturing]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 ### **核心结论：业余者空谈愿景，工程师构建现实。**
 

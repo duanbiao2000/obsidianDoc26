@@ -7,10 +7,9 @@ copilot-command-last-used: 0
 view-count: 3
 update: 2026-01-08 23:52
 related:
-  - "[[Hierarchy is  everything]]"
-  - "[[TL;DR summary]]"
-  - "[[a straightforward tone]]"
-  - "[[认知降噪专家]]"
+  - "[[KM-生成极简TLDR摘要]]"
+  - "[[WR-简单清晰英语风格改写]]"
+  - "[[TH-认知降噪专家]]"
 tags:
   - Domain/AI/PromptEngineering
   - Type/Reference

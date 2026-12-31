@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,15 +12,12 @@ copilot-command-last-used: 0
 view-count: 6
 update: 2026-01-06 18:57
 related:
-  - "[[知识图谱构建分析师]]"
-  - "[[深度研读与学术分析助手]]"
-  - "[[概念剖析机]]"
-  - "[[知识解构]]"
-  - "[[深度复盘私人教练]]"
-  - "[[专业笔记优化助手]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[KM-知识图谱构建分析师]]"
+  - "[[KM-深度研读与学术分析助手]]"
+  - "[[TH-概念剖析机]]"
+  - "[[KM-知识解构]]"
+  - "[[LR-深度复盘私人教练]]"
+  - "[[KM-专业笔记优化助手]]"
 ---
 # Role
 

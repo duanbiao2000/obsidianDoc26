@@ -1,9 +1,10 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/Technology/Python
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,13 +13,7 @@ copilot-command-last-used: 0
 view-count: 7
 update: 2026-01-09 11:27
 related:
-  - "[[精益生产Lean Manufacturing]]"
-  - "[[GRE英文写作大师]]"
-  - "[[常春藤盟校精英研究生风格转译]]"
-tags:
-  - Domain/Technology/Python
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[WR-GRE英文写作大师]]"
 ---
 # Role: 技术哲学家 & 极简主义编辑 (Tech Philosopher & Minimalist Editor)
 

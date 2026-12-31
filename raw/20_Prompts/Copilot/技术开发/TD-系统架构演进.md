@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,12 +12,8 @@ copilot-command-last-used: 0
 view-count: 5
 update: 2026-01-06 19:16
 related:
-  - "[[退后提示 (Step-back Prompting)]]"
-  - "[[分层知识重构引擎]]"
-  - "[[深度提问并Wiki回答]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-退后提示Step-back-Prompting]]"
+  - "[[TH-基于笔记深度追问与知识补充]]"
 ---
 # Role
 

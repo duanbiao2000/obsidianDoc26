@@ -1,26 +1,17 @@
 ---
 tags:
   - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Template
 created: 2026-05-28
-copilot-command-context-menu-enabled: false
-copilot-command-slash-enabled: false
-copilot-command-context-menu-order: 10
-copilot-command-model-key: ""
-copilot-command-last-used: 0
----
-
----
-tags: ["Domain/AI/PromptEngineering", "Type/Template"]
-  - 
-  - 
-related:
-  - "[[Copilot提示词分类索引]]"
-update: 2026-12-29
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: false
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
+related:
+  - "[[Copilot提示词分类索引]]"
+update: 2026-12-29
 ---
 # Dataview 查询模板
 

@@ -1,18 +1,15 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 6
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 # 🧠 Prompt: PG's Insight Engine
 
@@ -45,7 +42,7 @@ tags:
 
 ### 📤 Output Format
 
-**# PG's Take: [[activeNote]]**
+**# PG's Take: activeNote**
 
 > [A brief, sharp essay. Short sentences. High density. Challenge the premise.]
 

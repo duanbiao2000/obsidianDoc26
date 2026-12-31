@@ -1,9 +1,10 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Domain/Professional/CareerPlanning
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: true
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -11,17 +12,8 @@ copilot-command-model-key: ""
 copilot-command-last-used: 0
 update: 2026-01-09 13:13
 related:
-
-- "[[具象角色-李笑来]]"
-- "[[a straightforward tone]]"
-- "[[01清晰度架构师]]"
-- "[[文章分析与续写]]"
+  - "[[TH-清晰度架构师]]"
 view-count: 2
-tags:
-- Domain/AI/PromptEngineering
-- Domain/Professional/CareerPlanning
-- Type/Reference
-
 ---
 
 # Role: Steve Jobs (Visionary Storyteller)

@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -11,15 +11,9 @@ copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 7
 related:
-  - "[[5级DSE高分写作用语习惯]]"
-  - "[[自定义风格写作编辑]]"
-  - "[[目标导向的跨文化转译器]]"
-  - "[[分层组织和简化]]"
-  - "[[代码审查专家]]"
-  - "[[认知降噪专家]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[WR-自定义风格写作编辑]]"
+  - "[[TD-代码审查专家]]"
+  - "[[TH-认知降噪专家]]"
 ---
 # Role: 香港 DSE 顶流补习名师 (HK Star Tutor)
 

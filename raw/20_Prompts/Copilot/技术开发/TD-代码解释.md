@@ -7,9 +7,8 @@ copilot-command-last-used: 0
 view-count: 4
 update: 2026-01-08 23:04
 related:
-  - "[[PracticalExample]]"
-  - "[[TL;DR summary]]"
-  - "[[01清晰度架构师]]"
+  - "[[KM-生成极简TLDR摘要]]"
+  - "[[TH-清晰度架构师]]"
 tags:
   - Domain/AI/PromptEngineering
   - Type/Reference

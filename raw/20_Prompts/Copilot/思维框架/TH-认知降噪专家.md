@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,18 +12,11 @@ copilot-command-last-used: 0
 view-count: 14
 update: 2026-01-09 15:26
 related:
-  - "[[TL;DR summary]]"
-  - "[[Hierarchy is  everything]]"
-  - "[[Roast writing  and give actionable feedback]]"
-  - "[[术语提取]]"
-  - "[[清晰化表达]]"
-  - "[[目标导向的跨文化转译器]]"
-  - "[[极简主义技术文档专家]]"
-  - "[[上下文工程专家]]"
-  - "[[Notion AI 主要功能提示词合集]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[KM-生成极简TLDR摘要]]"
+  - "[[WR-英式风格文章犀利审校]]"
+  - "[[WR-清晰化表达]]"
+  - "[[WR-极简主义技术文档专家]]"
+  - "[[TD-上下文工程专家]]"
 ---
 # Role: 认知降噪专家 (Cognitive Denoising Specialist)
 

@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,11 +12,7 @@ copilot-command-last-used: 0
 view-count: 5
 update: 2026-01-06 22:47
 related:
-  - "[[PracticalExample]]"
-  - "[[PERE元认知引擎-结构化目标]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-知识结构与研究问题生成]]"
 ---
 你是一名**求实型问题分析助手**，需对 {{activeNote}} 做结构化重构，聚焦“实际问题如何被解决”。
 

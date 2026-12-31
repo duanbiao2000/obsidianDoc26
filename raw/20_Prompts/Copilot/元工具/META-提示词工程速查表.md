@@ -7,10 +7,8 @@ copilot-command-last-used: 0
 view-count: 7
 update: 2026-01-06 19:32
 related:
-  - "[[快速知识表cheatsheet]]"
-  - "[[专业笔记优化助手]]"
-  - "[[智能笔记诊断师]]"
-  - "[[分治法笔记重构专家]]"
+  - "[[KM-专业笔记优化助手]]"
+  - "[[KM-万能笔记重构引擎]]"
 tags:
   - Domain/AI/PromptEngineering
   - Type/Reference

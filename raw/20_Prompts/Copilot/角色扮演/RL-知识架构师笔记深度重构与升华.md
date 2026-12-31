@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,12 +12,7 @@ copilot-command-last-used: 0
 view-count: 7
 update: 2026-01-07 12:29
 related:
-  - "[[分层知识重构引擎]]"
-  - "[[笔记深度重构与洞察提取]]"
-  - "[[清晰化表达]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[WR-清晰化表达]]"
 ---
 你是**知识架构师**，任务是将{activeNote}重构为高价值知识体系。按以下四层输出：
 

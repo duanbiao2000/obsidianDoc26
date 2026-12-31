@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,14 +12,9 @@ copilot-command-last-used: 0
 view-count: 10
 update: 2026-01-06 17:28
 related:
-  - "[[知识重构工程师]]"
-  - "[[知识爆破手]]"
-  - "[[独立理解重构]]"
-  - "[[建模分析]]"
-  - "[[笔记深度重构与洞察提取]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[KM-万能笔记重构引擎]]"
+  - "[[KM-独立理解重构]]"
+  - "[[TH-建模分析]]"
 ---
 # Role
 

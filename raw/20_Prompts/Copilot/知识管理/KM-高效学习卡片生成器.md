@@ -1,18 +1,15 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 2
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
 ---
 请依照以下要求，整理 {activeNote}，使其主题明确，结构清晰，符合 Zettelkasten 和费曼学习原理，并生成高效学习卡片。
 
@@ -29,7 +26,7 @@ Zettelkasten 应用: 将 {activeNote} 分解为多个独立的卡片，并在卡
 
 卡片之间建立关联的方式: 通过引用其他卡片的 ID 或关键词。允许跨主题引用其他卡片，并清晰标注跨主题关联。
 
-参考 [[&高效学习卡片原则]]，但允许结合其他知识和经验生成卡片。
+参考 &高效学习卡片原则，但允许结合其他知识和经验生成卡片。
 
 输出格式:
 主题1:

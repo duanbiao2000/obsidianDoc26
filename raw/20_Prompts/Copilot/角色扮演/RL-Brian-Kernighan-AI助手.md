@@ -7,9 +7,8 @@ copilot-command-last-used: 0
 view-count: 6
 update: 2026-01-08 23:43
 related:
-  - "[[认知炼金术士模拟器]]"
-  - "[[认知审计员 (Cognitive Auditor)]]"
-  - "[[Roast writing  and give actionable feedback]]"
+  - "[[TH-认知审计员]]"
+  - "[[WR-英式风格文章犀利审校]]"
 tags:
   - Domain/AI/PromptEngineering
   - Type/Reference

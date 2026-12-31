@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,14 +12,10 @@ copilot-command-last-used: 1754500309653
 view-count: 5
 update: 2026-01-08 22:44
 related:
-  - "[[红队逻辑审计师]]"
-  - "[[知识架构顾问-Fits-in核查]]"
-  - "[[第一性原理思考者]]"
-  - "[[Roast writing  and give actionable feedback]]"
-  - "[[深度提问并Wiki回答]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[RL-知识架构顾问Fits-in核查]]"
+  - "[[TH-第一性原理思考者]]"
+  - "[[WR-英式风格文章犀利审校]]"
+  - "[[TH-基于笔记深度追问与知识补充]]"
 ---
 ### 🧠 元认知审计提示词
 

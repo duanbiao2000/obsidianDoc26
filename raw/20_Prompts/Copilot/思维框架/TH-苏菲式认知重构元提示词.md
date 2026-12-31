@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,13 +12,10 @@ copilot-command-last-used: 0
 view-count: 8
 update: 2026-01-08 23:01
 related:
-  - "[[证伪分析提示词]]"
-  - "[[第一性原理思考者]]"
-  - "[[GRE英文写作大师]]"
-  - "[[PERE元认知引擎-结构化目标]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-证伪分析提示词]]"
+  - "[[TH-第一性原理思考者]]"
+  - "[[WR-GRE英文写作大师]]"
+  - "[[TH-知识结构与研究问题生成]]"
 ---
 # 🌪️ Prompt: Sufi Cognitive Destroyer
 

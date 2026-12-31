@@ -1,19 +1,14 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
-tags:
-
-- Domain/AI/PromptEngineering
-- Type/Reference
-
 ---
 你可以按照 Refactoring UI 和 Obsidian 的系统性思路，从视觉、结构、行为三个方面**优化一篇笔记的层级**——让内容主次分明，阅读理解更高效，知识复用更容易。具体方法如下：
 
@@ -63,7 +58,7 @@ tags:
 
 ### 4. **加深内容的链接和关系层级**
 
-- **适度交叉引用**：在每一部分用 Obsidian 的链接（`[[相关笔记名称]]`）把相关知识节点串联起来，形成知识网络。
+- **适度交叉引用**：在每一部分用 Obsidian 的链接（`相关笔记名称`）把相关知识节点串联起来，形成知识网络。
 - **标签归类**：用标签标记每个层级的主旨，方便检索和分组。
 
 ***

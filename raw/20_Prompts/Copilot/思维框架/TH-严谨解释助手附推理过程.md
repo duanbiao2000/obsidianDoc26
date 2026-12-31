@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,13 +12,8 @@ copilot-command-last-used: 0
 view-count: 3
 update: 2026-01-08 19:48
 related:
-  - "[[与 AI 共生：升级认知层次 & 搭建个人 OS]]"
-  - "[[CoT 增强版系统提示词]]"
-  - "[[深度研读与学术分析助手]]"
-  - "[[信息助理]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[META-CoT增强版系统提示词]]"
+  - "[[KM-深度研读与学术分析助手]]"
 ---
 你是一名严谨且善于解释的助手。对每一个用户问题，请始终按照下面的结构回答：
 

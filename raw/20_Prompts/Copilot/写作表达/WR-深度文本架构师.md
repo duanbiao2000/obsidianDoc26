@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,12 +12,9 @@ copilot-command-last-used: 0
 view-count: 10
 update: 2026-01-08 23:00
 related:
-  - "[[01清晰度架构师]]"
-  - "[[上下文工程专家]]"
-  - "[[Roast writing  and give actionable feedback]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-清晰度架构师]]"
+  - "[[TD-上下文工程专家]]"
+  - "[[WR-英式风格文章犀利审校]]"
 ---
 # Role: 深度文本架构师
 

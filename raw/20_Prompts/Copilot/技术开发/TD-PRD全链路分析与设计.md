@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,12 +12,8 @@ copilot-command-last-used: 0
 view-count: 3
 update: 2026-01-09 19:19
 related:
-  - "[[PracticalExample]]"
-  - "[[复杂性分析-分层抽象]]"
-  - "[[Mermaid-实体关系图]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-复杂性分析分层抽象]]"
+  - "[[TD-Mermaid实体关系图]]"
 ---
 # Role: 全链路系统架构师 (Full-Stack System Architect)
 

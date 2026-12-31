@@ -1,9 +1,11 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
+sources:
+  - "[[KM-笔记分类与结构化-英文基准版]]"
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,14 +14,9 @@ copilot-command-last-used: 0
 view-count: 7
 update: 2026-01-09 11:26
 related:
-  - "[[如何将笔记结构化]]"
-  - "[[分层组织和简化]]"
-  - "[[明确意图-沟通价值与可维护]]"
-  - "[[分治法笔记重构专家]]"
-  - "[[关键概念提取与应用路径分析]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-明确意图沟通价值与可维护]]"
+  - "[[KM-万能笔记重构引擎]]"
+  - "[[KM-关键概念提取与应用路径分析]]"
 ---
 # ⚙️ Prompt: Note Structuring Engine
 
@@ -45,7 +42,7 @@ tags:
 - **id**: `YYYYMMDD-序号` (当前: 2025-12-04).
 - **tags**: 层级化：`Domain/[领域]`, `Mindset/[方法]`, `Topic/[主题]`.
 - **summary**: ≤ 50 字核心摘要.
-- **connections**: 2-4 个逻辑关联概念 `[[双括号]]`.
+- **connections**: 2-4 个逻辑关联概念 `双括号`.
 - **status**: [草稿 / 归档 / 进行中].
 
 ---
@@ -74,8 +71,8 @@ status: {{Status}}
 {{重组内容：逻辑清晰，去除冗余}}
 
 ## 🔗 知识拓扑 (Connections)
-- [[Concept A]] - {{Relationship}}
-- [[Concept B]] - {{Relationship}}
+- Concept A - {{Relationship}}
+- Concept B - {{Relationship}}
 
 ## 🚀 迭代执行 (Next Action)
 - [ ] {{Specific task or question to answer}}

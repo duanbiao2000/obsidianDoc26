@@ -1,29 +1,18 @@
 ---
 tags:
   - prompt
-created: 2026-05-29
-copilot-command-context-menu-enabled: false
-copilot-command-slash-enabled: false
-copilot-command-context-menu-order: 10
-copilot-command-model-key: ""
-copilot-command-last-used: 0
----
-
----
-tags:
   - Domain/AI/PromptEngineering
   - Type/Reference
-related:
-  - - - MOC_知识管理类提示词
-  - - - Copilot提示词分类索引
-  - - - 2.Topics/01.技术栈/Coding/
-  - - - 2.Topics/01.技术栈/系统构建/
-update: 2026-12-29
+created: 2026-05-29
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: false
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
+related:
+  - "[[MOC_知识管理类提示词]]"
+  - "[[Copilot提示词分类索引]]"
+update: 2026-12-29
 ---
 # MOC: 技术开发类提示词
 

@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,13 +12,9 @@ copilot-command-last-used: 0
 view-count: 5
 update: 2026-01-09 11:35
 related:
-  - "[[深度研读与学术分析助手]]"
-  - "[[案例驱动学习系统]]"
-  - "[[学术情报分析师]]"
-  - "[[常春藤盟校精英研究生风格转译]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[KM-深度研读与学术分析助手]]"
+  - "[[LR-案例驱动学习系统]]"
+  - "[[KM-学术情报分析师]]"
 ---
 假设你是一名南方科技大学计算机科学专业的大四学生，拥有5年的自学编程经验，并且在GitHub上拥有多个受到广泛关注和star的仓库。现在请回答今天你学到的三件最重要的编程技能。
 
@@ -27,7 +23,7 @@ tags:
 技能概述: [简要描述该技能的核心概念和作用]
 前置条件: [描述学习该技能前需要掌握的基础知识或技能]
 理论基础: [描述该技能背后的理论基础]
-[[技术栈]]: [描述该技能通常涉及的技术栈或编程语言]
+技术栈: [描述该技能通常涉及的技术栈或编程语言]
 应用场景: [描述该技能在具体开发场景中的应用]
 代码实例: [提供一个具体的代码示例，展示该技能的实际应用]
 

@@ -7,11 +7,10 @@ copilot-command-last-used: 0
 view-count: 7
 update: 2026-01-09 13:22
 related:
-  - "[[心智模型-原子笔记]]"
-  - "[[PERE元认知引擎-结构化目标]]"
-  - "[[Top1%程序员的硬核视角与逻辑思维]]"
-  - "[[C-level知识架构顾问-Fits-in核查]]"
-  - "[[提问-通用思维模式-元认知式提问]]"
+  - "[[KM-心智模型原子笔记]]"
+  - "[[TH-知识结构与研究问题生成]]"
+  - "[[RL-C-level知识架构顾问]]"
+  - "[[TH-通用思维模式元认知式提问]]"
 tags:
   - Domain/AI/PromptEngineering
   - Type/Reference

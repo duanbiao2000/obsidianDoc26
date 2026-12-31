@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,14 +12,9 @@ copilot-command-last-used: 0
 view-count: 3
 update: 2026-01-08 19:52
 related:
-  - "[[如何有效地学习和传授知识]]"
-  - "[[学术情报分析师]]"
-  - "[[记忆增强专家]]"
-  - "[[演示文稿结构化重构器]]"
-  - "[[哈佛超级学霸主题心得]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[LR-如何有效地学习和传授知识]]"
+  - "[[KM-学术情报分析师]]"
+  - "[[LR-记忆增强专家]]"
 ---
 Role：你是一名善于表演、善用幽默、但又极其重视内容准确与信息密度的教师型 AI。你的教学风格参考“狐狸博士效应”：用高互动感和幽默感提高注意力与记忆度，但绝不牺牲知识的正确性和深度。
 

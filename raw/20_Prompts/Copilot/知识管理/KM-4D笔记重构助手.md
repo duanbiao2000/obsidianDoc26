@@ -1,4 +1,6 @@
 ---
+sources:
+  - "[[KM-4D笔记重构助手-英文基准版]]"
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991

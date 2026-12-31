@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,13 +12,9 @@ copilot-command-last-used: 0
 view-count: 6
 update: 2026-01-07 12:32
 related:
-  - "[[笔记深度重构与洞察提取]]"
-  - "[[知识精炼]]"
-  - "[[上下文工程专家]]"
-  - "[[知识架构师：对笔记进行深度重构与升华]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[KM-全能知识精炼大师]]"
+  - "[[TD-上下文工程专家]]"
+  - "[[RL-知识架构师笔记深度重构与升华]]"
 ---
 # 系统提示词重构
 

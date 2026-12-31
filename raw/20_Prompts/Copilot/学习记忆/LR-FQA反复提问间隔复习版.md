@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,13 +12,8 @@ copilot-command-last-used: 0
 view-count: 5
 update: 2026-01-08 23:42
 related:
-  - "[[Anki闪卡]]"
-  - "[[Anki抽认闪卡制作]]"
-  - "[[Anki 闪卡生成器和知识萃取专家-flashcard语法]]"
-  - "[[Critical Thinking]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[LR-Anki闪卡与知识萃取-Flashcards插件版]]"
+  - "[[Critical thinking]]"
 ---
 ## 03 FQA Frequent Questions
 

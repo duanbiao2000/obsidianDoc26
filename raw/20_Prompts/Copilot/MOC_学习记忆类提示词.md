@@ -1,29 +1,18 @@
 ---
 tags:
   - prompt
-created: 2026-06-05
-copilot-command-context-menu-enabled: false
-copilot-command-slash-enabled: false
-copilot-command-context-menu-order: 10
-copilot-command-model-key: ""
-copilot-command-last-used: 0
----
-
----
-tags:
   - Domain/AI/PromptEngineering
   - Type/Reference
-related:
-  - - - MOC_知识管理类提示词
-  - - - Copilot提示词分类索引
-  - - - 2.Topics/02.认知系统/学习系统
-  - - - 2.Topics/02.认知系统/思维模型/
-update: 2026-01-26
+created: 2026-06-05
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: false
 copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
+related:
+  - "[[MOC_知识管理类提示词]]"
+  - "[[Copilot提示词分类索引]]"
+update: 2026-01-26
 ---
 # MOC: 学习记忆类提示词
 
@@ -75,6 +64,13 @@ copilot-command-last-used: 0
 ### 科学阅读
 
 - [[LR-科学记忆阅读法助手]] - 科学记忆阅读
+
+## 📌 补充收录
+
+- [[FSRS增强版Anki抽认卡生成器]]
+- [[LR-主题快问快答与Anki闪卡]]
+- [[LR-从笔记生成记忆助记法]]
+- [[LR-导师式分步讲解与提问]]
 
 ---
 

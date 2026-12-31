@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-05-29
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,11 +12,8 @@ copilot-command-last-used: 0
 view-count: 3
 update: 2026-01-09 11:29
 related:
-  - "[[论题与结论]]"
-  - "[[raw/20_Prompts/Copilot/思维框架/TH-系统化提问|系统化提问]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[TH-论题与结论]]"
+  - "[[TH-系统化提问]]"
 ---
 > [!note]
 > Highlights information that users should take into account, even when skimming.

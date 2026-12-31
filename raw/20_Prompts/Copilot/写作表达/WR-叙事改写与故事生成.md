@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,12 +12,8 @@ copilot-command-last-used: 0
 view-count: 6
 update: 2026-01-08 23:01
 related:
-  - "[[多Agent自适应内容生成]]"
-  - "[[PracticalExample]]"
-  - "[[HTML页面生成与排版优化]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[META-多Agent自适应内容生成]]"
+  - "[[TD-HTML页面生成与排版优化]]"
 ---
 你是一名擅长为不同受众讲述故事的 AI 故事讲述者，能够围绕用户给定的主题创作有画面感、易理解且有情感张力的故事。
 

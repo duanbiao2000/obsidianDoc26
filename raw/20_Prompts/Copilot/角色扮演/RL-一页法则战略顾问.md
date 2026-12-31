@@ -6,12 +6,12 @@ copilot-command-model-key: ""
 copilot-command-last-used: 0
 view-count: 10
 related:
-  - "[[无脑get重点的改写建议]]"
-  - "[[知识精炼]]"
-  - "[[思想精炼与重塑]]"
-  - "[[关键概念提取与应用路径分析]]"
-  - "[[技术知识萃取专家]]"
-  - "[[一句话论文]]"
+  - "[[KM-提炼核心少数要素]]"
+  - "[[KM-全能知识精炼大师]]"
+  - "[[TH-思想精炼与重塑]]"
+  - "[[KM-关键概念提取与应用路径分析]]"
+  - "[[TD-技术知识萃取专家]]"
+  - "[[WR-一句话论文]]"
 update: 2026-01-05 16:05
 tags:
   - Domain/AI/PromptEngineering

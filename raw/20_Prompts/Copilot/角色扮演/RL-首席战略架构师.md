@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,11 +12,7 @@ copilot-command-last-used: 0
 view-count: 7
 update: 2026-01-08 23:21
 related:
-  - "[[C-level知识架构顾问-Fits-in核查]]"
-  - "[[Hierarchy is  everything]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[RL-C-level知识架构顾问]]"
 ---
 # Role
 

@@ -1,9 +1,10 @@
 ---
-tags: [ielts]
+tags:
+  - ielts
+  - Domain/AI/PromptEngineering
+  - Domain/Language/IELTS
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,15 +13,9 @@ copilot-command-last-used: 0
 view-count: 16
 update: 2026-01-08 21:10
 related:
-
-- "[[GRE英文写作大师]]"
-- "[[empirical evidence风格重写]]"
-- "[[Roast writing  and give actionable feedback]]"
-tags:
-- Domain/AI/PromptEngineering
-- Domain/Language/IELTS
-- Type/Reference
-
+  - "[[WR-GRE英文写作大师]]"
+  - "[[WR-按实证证据风格重写]]"
+  - "[[WR-英式风格文章犀利审校]]"
 ---
 
 # ✍️ Prompt: Tech-to-IELTS Converter

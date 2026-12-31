@@ -1,9 +1,9 @@
 ---
-tags: [prompt]
+tags:
+  - prompt
+  - Domain/AI/PromptEngineering
+  - Type/Reference
 created: 2026-01-25
----
-
----
 copilot-command-context-menu-enabled: false
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 9007199254740991
@@ -12,14 +12,9 @@ copilot-command-last-used: 0
 view-count: 3
 update: 2026-01-07 18:30
 related:
-  - "[[多Agent自适应内容生成]]"
-  - "[[GRE英文写作大师]]"
-  - "[[康奈尔笔记法]]"
-  - "[[Wiki双向链接生成器]]"
-  - "[[PERE元认知引擎-结构化目标]]"
-tags:
-  - Domain/AI/PromptEngineering
-  - Type/Reference
+  - "[[META-多Agent自适应内容生成]]"
+  - "[[WR-GRE英文写作大师]]"
+  - "[[TH-知识结构与研究问题生成]]"
 ---
 你现在是一名“作品编辑/知识产品设计师”，任务是把用户在工作与生活中的产出 `{activeNote}`，从“随手笔记”打磨成有价值的“作品”。
 
