@@ -12,6 +12,7 @@
 | 常规维护：统计 Inbox 并生成目录报告 | `.\raw\99_Meta\scripts\weekly_maintenance.ps1` | 统计 `01_Inbox/`（排除 `_Index_of_*.md`），默认另生成 L4 与全量结构报告。只写报告，不移动、修改或删除笔记。 |
 | 只检查 Inbox，不生成报告 | `.\raw\99_Meta\scripts\weekly_maintenance.ps1 -SkipStructureReport` | 在终端显示数量和阈值状态；不写文件。 |
 | 检查全库链接、附件、属性和配置问题 | `py -3 .\raw\99_Meta\scripts\vault_audit.py` | 只读扫描并将结果输出到终端；这是启发式检查，不等同于 Obsidian 链接解析。 |
+| 查看近 7 天（可自定义范围）认知投入占比 | `py -3 .\raw\99_Meta\scripts\cognitive_ratio.py` | 只读统计 `OUTPUT / INPUT / BUILDING / AREA_OTHER / ARCHIVE` 文件数与改动行数占比；支持 `--days N`、`--since YYYY-MM-DD --until YYYY-MM-DD`、`--source mtime`、`--show-files`、`--json`。 |
 | 获取机器可读的全库审计结果 | `py -3 .\raw\99_Meta\scripts\vault_audit.py --json` | JSON 输出到终端；加 `--report <path>` 时会另写 Markdown 报告，JSON 仍只输出到终端。 |
 | 查找没有入链或出链的 Wiki 笔记 | `py -3 .\raw\99_Meta\scripts\find-orphans.py` | 只报告 `raw/30_WIKI/` 候选，不修改笔记。 |
 | 找出可能未加入 MOC 的页面 | `py -3 .\raw\99_Meta\scripts\suggest-moc-links.py` | 只输出补链建议，不修改 MOC。 |
