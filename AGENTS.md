@@ -79,7 +79,7 @@ Vault 根目录/
 
 - **先审查、后提交**：agent 完成新增或修订后先保留未提交状态，列出改动文件，经用户明确确认后再 `git add` + `git commit`（用户明确要求直接提交的除外）。
 - **一个逻辑变更一次提交**：同一主题正文与其索引/生成产物可同提交；IELTS 批量生成、配置变更、工具文件、文档批次不得混在一个提交。
-- **工具目录不入库**：`.agents/`、`.claude/`、`.claude-skills/`、`.opencode/`、`.copilot/`、`.omo/`、`.sisyphus/`、`.agent-state/` 是本地 agent 运行态，不纳入 Git 跟踪；不要用 `git add -f` 绕过 `.gitignore`。`.obsidian/` 不进 Git，关键配置单独本地备份。
+- **工具目录不入库**：`.agents/`、`.claude/`、`.claude-skills/`、`.opencode/`、`.copilot/`、`.omo/`、`.sisyphus/`、`.agent-state/`、`.workbuddy/`、`.workbuddy-ai/` 是本地 agent 运行态，不纳入 Git 跟踪；不要用 `git add -f` 绕过 `.gitignore`。`.obsidian/` 不进 Git，关键配置单独本地备份。
 - **敏感边界**：密码、验证码、两步验证恢复码、助记词、私钥永不进 Vault；证件、财务、合同、医疗等档案只在 E 盘加密环境，不进 Vault（本库有 GitHub 公开远端）。新增内容不得引用或复制上述信息。
 - **远端**：Vault 的 GitHub 仓库由用户确认为**有意公开**（2026-12-30）；**每次完成本地提交后，均应同步执行 `git push origin main`（不再仅停留在本地提交）**，并在回复中明确告知同步结果（推送命令、分支与哈希范围、`git push` 输出）。push 前必须检查是否含敏感内容；不重写历史，误提交后的处理以更换凭据与清理历史为先。
 
