@@ -4,6 +4,18 @@ All changes to wiki conversion skills are tracked here.
 
 ---
 
+## [1.3] - 2027-01-01
+
+### Added
+
+- `.agents/skills/wiki-conversion/SKILL.md`：4 个转换技能（conversion-agent / wiki-conversion / page-type-decision / multi-type-conversion）的 Agent 自动发现入口，含加载顺序与共享治理规则摘要；`references/README.md` 作为按需参考索引。本目录 4 个 `.skill.md` 仍是唯一事实源，无重复正文。
+
+### Unchanged
+
+- 4 个转换技能正文与版本号保持不变（conversion-agent 仍为 1.2）。
+
+---
+
 ## [1.2] - 2026-12-31
 
 ### Changed

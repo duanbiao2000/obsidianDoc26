@@ -55,6 +55,8 @@ Parameters use <code>name=value</code>; quote values with spaces.
 bases/base:query、templates、tabs ids / workspace ids、link-aware move/rename。
 完整命令家族、打开笔记的分类规则与 `eval` 示例见
 [references/commands.md](references/commands.md)；插件/主题开发与 `dev:*` 调试也在该文件。
+本库的安全用法、`vault=`/`path=` 约定与相关笔记见
+[references/vault-usage.md](references/vault-usage.md)。
 
 ## Preserve the host session
 

@@ -33,6 +33,15 @@ won't run it); from cmd, run the quoted path without the `&`:
 
 Both print the result to stdout.
 
+### Optional: fetch and save as a vault note
+
+```powershell
+python .agents/skills/copilot-youtube-transcript/scripts/fetch_to_vault.py "<youtube-url>" --out "01_Inbox/YYYY-MM-DD-<slug>.md" --title "<Title>"
+```
+
+Vault capture conventions (Inbox → youtube / IELTS routes, transcript hygiene):
+see [references/VAULT-CAPTURE.md](references/VAULT-CAPTURE.md).
+
 ## If Copilot Plus is not active
 
 If the script exits saying Copilot Plus is unavailable, do NOT retry it. Do what

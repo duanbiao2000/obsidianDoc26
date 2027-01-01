@@ -54,6 +54,14 @@ folder boundary for the active vault, including from Project chats.
 The script prints `{ "results": [ { "path": ..., "content": ... } ], "count": N }`.
 Cite the `path` of any note you use so the user can open it.
 
+Vault-specific retrieval order (grep/CLI first, Miyo for meaning), query
+phrasing and result verification: see [references/vault-search.md](references/vault-search.md).
+Convenience formatter:
+
+```powershell
+python .agents/skills/miyo-search/scripts/search_notes.py "<question>" -n 5
+```
+
 ## If it reports a problem
 
 The script exits with a clear message when Miyo can't be used:

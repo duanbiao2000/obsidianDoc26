@@ -32,11 +32,23 @@ On Windows PowerShell:
 The wrapper prints the parsed Markdown/text to stdout. Use that output to
 answer the user's question.
 
+### Optional: parse and save as a vault note
+
+For vault capture use the helper script (wraps the same `.cmd`/`.sh`, adds
+minimal frontmatter when `--out` is given):
+
+```powershell
+python .agents/skills/miyo-parse/scripts/parse_to_markdown.py "<document.pdf>" --out "raw/03_Resources/Research/books/<name>.md" --title "<Title>"
+```
+
+Vault placement, size limits and fallback decisions: see
+[references/VAULT-WORKFLOW.md](references/VAULT-WORKFLOW.md).
+
 ## If it reports a problem
 
-Report the error clearly and stop parsing that document. Never fall back to
-`copilot-read-pdf` or any other cloud document parser: selecting Miyo is an
-explicit local-processing choice. Do not retry in a loop.
+Report the error clearly and stop parsing that document. Never fall back to any
+cloud document parser: selecting Miyo is an explicit local-processing choice.
+Do not retry in a loop.
 
 If it reports that the Miyo CLI is not installed, say that pointing Copilot at a
 remote Miyo server does not help here, and that the user's options are to

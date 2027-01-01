@@ -90,8 +90,13 @@ embedding note, or the active file depending on where the Base is rendered.
   leading punctuation.
 
 Read [Functions reference](references/FUNCTIONS_REFERENCE.md) for function and
-type-specific operations, and [Examples](references/EXAMPLES.md) for complete
-task-tracker and daily-notes Bases.
+type-specific operations, [Examples](references/EXAMPLES.md) for complete
+task-tracker and daily-notes Bases, and [Vault examples](references/VAULT-EXAMPLES.md)
+for the 10 `.base` files already used in this vault. Lint changes with:
+
+```powershell
+python .agents/skills/obsidian-bases/scripts/validate_base.py <file>.base
+```
 
 ## Validation checklist
 

@@ -20,6 +20,7 @@
 | 生成 Vault 目录树快照（建议仅预览） | `py -3 .\raw\99_Meta\scripts\gen_vault_tree.py --stdout` | 落盘产物 `raw/99_Meta/reports/vault-structure-*.md` 已被 `.gitignore` 忽略，不再入库。 |
 | 查找没有入链或出链的 Wiki 笔记 | `py -3 .\raw\99_Meta\scripts\find-orphans.py` | 与 `vault_audit.py` 有部分重叠，仅在专项排查 `raw/30_WIKI/` 时使用。 |
 | 找出可能未加入 MOC 的页面 | `py -3 .\raw\99_Meta\scripts\suggest-moc-links.py` | 只输出补链建议，不修改 MOC。 |
+| 校验/同步 agent 技能投影 | `python raw/99_Meta/scripts/sync_agent_skills.py`（只读校验；`--sync` 从 `.agents/skills` 镜像到 `.opencode/skills`、`.claude/skills`、`copilot/skills` 子集） | 忽略 `_Index_of_*.md`/`__pycache__`；只改 `.agents/skills` 再同步。 |
 | 运行脚本回归测试 | `py -3 -m unittest discover -s .\raw\99_Meta\scripts\tests -v` | 测试使用临时目录，不修改实际 Vault。 |
 | 手动双击生成结构报告 | `.\raw\99_Meta\scripts\vault-tree.cmd` | Windows 兼容包装器；结束时等待按键，不用于自动化。 |
 

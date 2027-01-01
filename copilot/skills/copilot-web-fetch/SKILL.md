@@ -33,6 +33,15 @@ won't run it); from cmd, run the quoted path without the `&`:
 
 Both print the result to stdout.
 
+### Optional: fetch and save as a vault note
+
+```powershell
+python .agents/skills/copilot-web-fetch/scripts/fetch_to_vault.py "<url>" --out "01_Inbox/YYYY-MM-DD-<slug>.md" --title "<Title>"
+```
+
+Vault routing (Clippings / Glasp / Inbox), clipping hygiene and fallback rules:
+see [references/VAULT-CAPTURE.md](references/VAULT-CAPTURE.md).
+
 ## If Copilot Plus is not active
 
 If the script exits saying Copilot Plus is unavailable, do NOT retry it. Do what
@@ -46,6 +55,7 @@ friendly.
 
 Self-Host search providers do not provide a common full-page fetch contract. If
 the script reports that Self-Host mode is active, never use an agent-native web
-fetch tool. Use `copilot-web-search` when search results can answer the request;
-otherwise tell the user that fetching the page is unavailable.
+fetch tool. Answer from search results when they suffice (built-in `websearch`
+or whatever search provider the session exposes); otherwise tell the user that
+fetching the page is unavailable.
 

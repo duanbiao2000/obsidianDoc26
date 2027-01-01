@@ -82,6 +82,17 @@ Use <code>#nested/tag</code> for inline tags. Hide content from reading view wit
 <code>%%inline comments%%</code> or a matching pair of <code>%%</code> markers on
 separate lines.
 
+## Vault conventions and lint
+
+This vault's minimal frontmatter, wikilink spacing, capture naming and forbidden
+paste artifacts are summarized in
+[references/VAULT-CONVENTIONS.md](references/VAULT-CONVENTIONS.md). After
+editing notes, run the read-only hygiene lint:
+
+```powershell
+python .agents/skills/obsidian-markdown/scripts/lint_obsidian_markdown.py "<note.md>"
+```
+
 ## Attribution
 
 Adapted from <code>kepano/obsidian-skills</code> at revision

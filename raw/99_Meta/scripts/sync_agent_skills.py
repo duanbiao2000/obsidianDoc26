@@ -23,9 +23,7 @@ ROOT = Path(__file__).resolve().parents[3]
 SOURCE = ROOT / ".agents" / "skills"
 
 COPILOT_SKILLS = {
-    "copilot-fetch-x",
     "copilot-web-fetch",
-    "copilot-web-search",
     "copilot-youtube-transcript",
     "json-canvas",
     "miyo-parse",
@@ -33,7 +31,6 @@ COPILOT_SKILLS = {
     "obsidian-bases",
     "obsidian-cli",
     "obsidian-markdown",
-    "openartifacts-publish",
 }
 
 PROJECTIONS = {
@@ -55,7 +52,7 @@ def skill_files(skill_dir: Path) -> dict[str, str]:
     out: dict[str, str] = {}
     for p in sorted(skill_dir.rglob("*")):
         if p.is_file():
-            if p.name.startswith(INDEX_PREFIX):
+            if p.name.startswith(INDEX_PREFIX) or p.suffix == ".pyc" or "__pycache__" in p.parts:
                 continue
             out[p.relative_to(skill_dir).as_posix()] = digest(p)
     return out

@@ -91,7 +91,12 @@ grid when creating a new layout.
 - Nodes do not unintentionally overlap and group children sit inside bounds.
 
 Read [Examples](references/EXAMPLES.md) for complete connected and grouped
-canvases.
+canvases, and [Vault patterns](references/PATTERNS.md) for layout conventions
+used by this vault's `raw/30_WIKI/Canvas/` files. Run the validator after edits:
+
+```powershell
+python .agents/skills/json-canvas/scripts/validate_canvas.py <file>.canvas
+```
 
 ## Attribution
 

@@ -22,6 +22,8 @@ source: ""
 
 加载顺序：`wiki-conversion` → `page-type-decision` → `multi-type-conversion`；`conversion-agent` 只提供入口与治理规则，不重复三者的判定表。
 
+> **自动发现入口**：`.agents/skills/wiki-conversion/SKILL.md` 把以上 4 个文件收敛为一个可被 agent 自动发现的技能入口（含共享治理规则摘要与按需加载顺序）；本目录的 4 个 `.skill.md` 仍是唯一的 Git 跟踪事实源，不复制正文。
+
 ## 风格 / 写作辅助技能（按需手动加载）
 
 | File | Description |
@@ -49,6 +51,7 @@ source: ""
 
 ## 变更记录
 
+- 2027-01-01：新增 `.agents/skills/wiki-conversion` 自动发现入口（引用本目录 4 个转换技能作为单一事实源）；README 补充入口说明与新的技能清单链接。
 - 2026-12-31：`conversion-agent.skill.md` 改为入口索引，去掉与三个模块重复的规则副本；修正本文两条失效路径；补充列出 3 个按需技能；删除 Kimi 平台专用且引用文件缺失的 `2026-08-07-Kimi Widget.md`（详见 `skills-CHANGELOG.md`）。
 
 ---
