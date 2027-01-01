@@ -500,14 +500,20 @@ class Vault:
         if crlf:
             issues.append(f"{len(crlf)} shell script(s) use CRLF (may fail under bash/zsh)")
         stale = []
+        stale_hist = 0
         path_re = re.compile(r"/mnt/d/[^\s'\")\]]+|D:\\MyDocs")
+        hist_prefixes = (("raw", "04_Archive"), ("raw", "99_Meta", "archive"), ("raw", "99_Meta", "reports"))
         for p in self.files:
             if p.suffix.lower() in (".md", ".sh", ".ps1", ".cmd", ".txt"):
                 t = read_text(p)
                 if path_re.search(t):
-                    stale.append(self.rel[p])
+                    rel_parts = p.relative_to(self.root).parts
+                    if any(rel_parts[:len(hp)] == hp for hp in hist_prefixes):
+                        stale_hist += 1
+                    else:
+                        stale.append(self.rel[p])
         if stale:
-            issues.append(f"{len(stale)} files contain stale absolute paths (/mnt/d/ or D:\\MyDocs)")
+            issues.append(f"{len(stale)} active file(s) contain stale absolute paths (/mnt/d/ or D:\\MyDocs); {stale_hist} historical/archive file(s) ignored")
         backups = [p for p in self.content_files
                    if stat_path(p).st_size < 4096
                    and "backup" in p.name.lower()
