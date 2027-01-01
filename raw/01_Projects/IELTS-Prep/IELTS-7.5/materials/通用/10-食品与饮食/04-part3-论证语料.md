@@ -50,3 +50,10 @@
 **思路**：观点（应教基础烹饪/营养/预算）→ 原因（生活技能/健康/自主）→ 例子 → 让步（时间/课程/专业性）→ 建议。
 
 **示范**：I'd say schools should teach basic cooking, but not turn it into an extra burden for every child. The main reason is that cooking is a practical life skill: it helps people eat more cheaply and healthily, and it gives them a sense of what they are putting into their bodies. For example, a short term of simple recipes, food hygiene and budgeting could be part of a broader life-skills programme. That said, schools may lack time, equipment or expertise, and not every child will enjoy cooking, so the aim should be confidence and basic competence rather than becoming a chef. I'd also involve parents and local food providers where possible.
+
+## 练习任务
+
+- 任选 3 题，每题按框架答 5–8 句并录音；
+- 重点练第 2 题的"政府鼓励健康饮食"、第 3 题的"快餐问题"、第 5 题的"学校烹饪"；
+- 检查 diet / nutrition / food security / globalisation / food waste 的搭配与时态；
+- 把 2–3 个表达（a practical life skill / both benefits and concerns / where possible / an extra burden）加入 Anki。

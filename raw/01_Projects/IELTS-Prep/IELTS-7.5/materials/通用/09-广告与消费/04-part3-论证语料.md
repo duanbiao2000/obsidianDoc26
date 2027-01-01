@@ -50,3 +50,10 @@
 **思路**：观点（更精准/更碎片化/更难规避）→ 变化（数据/社交/短视频）→ 例子 → 让步（低成本/小众）→ 总结。
 
 **示范**：I'd say the internet has made advertising more precise, more fragmented and harder to avoid. The main change is that companies can use data to target specific interests, and platforms can show ads at the moment someone is likely to be receptive. For example, a short video ad can appear between videos on a phone, with a call to action that is one tap away. That said, targeting can also lower costs for small businesses and make ads more relevant, and users can use ad blockers or skip ads, so the experience varies. I'd say the internet has shifted advertising from mass exposure to personal targeting, with both benefits and privacy concerns.
+
+## 练习任务
+
+- 任选 3 题，每题按框架答 5–8 句并录音；
+- 重点练第 3 题的"限制广告/儿童"、第 4 题的"消费主义"、第 5 题的"互联网与定向"；
+- 检查 advertising / consumerism / target / ad blocker / misleading 的搭配与时态；
+- 把 2–3 个表达（a case in point / that said / both benefits and concerns / shift from … to …）加入 Anki。

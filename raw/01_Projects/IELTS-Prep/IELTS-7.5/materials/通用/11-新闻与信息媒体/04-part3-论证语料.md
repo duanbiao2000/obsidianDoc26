@@ -50,3 +50,10 @@
 **思路**：观点（媒体/记者首要，平台/政府/受众各有责任）→ 原因 → 例子 → 让步（不能靠一个主体）→ 建议。
 
 **示范**：I'd say responsibility is shared, but journalists and newsrooms should carry the primary responsibility for accuracy. The main reason is that they have the expertise, access and editorial standards to check facts before publishing. For example, a newsroom that corrects errors publicly and distinguishes reporting from opinion builds more trust than one that rushes a story. That said, platforms shape what gets seen and can amplify false content, governments can regulate or censor, and audiences share claims without checking, so no single group can solve it alone. I'd expect clear standards from all four, with the media leading on verification and correction.
+
+## 练习任务
+
+- 任选 3 题，每题按框架答 5–8 句并录音；
+- 重点练第 2 题的"言论自由 vs 监管"、第 3 题的"假新闻"、第 5 题的"责任主体"；
+- 检查 press / misinformation / fact-check / editorial standards / amplify 的搭配与时态；
+- 把 2–3 个表达（carry the primary responsibility / shape what gets seen / no single group / clear standards）加入 Anki。
