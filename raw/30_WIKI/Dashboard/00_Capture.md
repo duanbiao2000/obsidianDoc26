@@ -9,7 +9,7 @@ created: 2026-06-26
 > 在 Obsidian「设置 → 文件与链接」中，将「新建笔记的默认位置」设为指定文件夹 `01_Inbox`。
 > 之后按 `Ctrl+N` 即可直接在 Inbox 新建笔记。
 
-- [[01_Inbox/_Index_of_01_Inbox|打开 Inbox 索引]]
+- [[raw/30_WIKI/Dashboard/01_Inbox|打开 Inbox 处理区]]
 
 ### 捕获步骤
 
