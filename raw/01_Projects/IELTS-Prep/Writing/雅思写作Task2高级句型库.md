@@ -9,6 +9,9 @@ rating: 7.0+
 completed: false
 due:
 source: 基于《可抄可改写作句库.md》改写
+type: project
+created: 2026-03-07
+updated: 2027-01-01
 ---
 
 # 雅思写作Task 2高级句型库

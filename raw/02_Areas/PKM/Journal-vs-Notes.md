@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 根据这篇笔记的内容以及常见的用法，**Journal（日志/日记）** 和 **Notes（笔记）** 这两种体裁主要有以下区别：
 

@@ -10,6 +10,9 @@ due:
 source:
 domain:
 core_concepts:
+type: note
+created: 2026-08-14
+updated: 2027-01-01
 ---
 
 网上实用的 Codex 钩子（Hooks）主要集中在**自动化代码维护**、**安全检查**和**增强交互体验**这几个方面。这里有一些可以直接参考或使用的例子：

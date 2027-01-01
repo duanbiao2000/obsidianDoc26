@@ -1,5 +1,10 @@
 ---
 source: /mnt/c/Users/danny/.agent/skills/skills/loki-mode
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-01
+tags: []
 ---
 # 那些无人看管的夜晚
 

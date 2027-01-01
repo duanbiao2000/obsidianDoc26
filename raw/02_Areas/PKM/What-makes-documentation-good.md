@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source: https://github.com/openai/openai-cookbook/blob/main/articles/what_makes_documentation_good.md
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 这篇文章里有几个我觉得对你这种经常写技术文档的人特别有价值的洞见： [github](https://github.com/openai/openai-cookbook/blob/main/articles/what_makes_documentation_good.md)
 

@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-04-20
+type: project
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 **底层需求：** 掌握考场上自我修正的完整工具库，让rephrase听起来像思考，不像出错。

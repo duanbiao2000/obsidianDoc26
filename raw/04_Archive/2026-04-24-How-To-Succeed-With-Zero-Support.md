@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: archive
+created: 2026-04-24
+updated: 2027-01-01
 ---
 
 ## _How To Succeed With Zero Support — Machiavelli_

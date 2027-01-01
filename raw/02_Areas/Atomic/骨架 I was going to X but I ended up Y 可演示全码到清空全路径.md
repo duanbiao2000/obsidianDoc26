@@ -3,6 +3,8 @@ type: atomic
 created: 2026-08-26
 updated: 2026-08-26
 tags: [原子, domain/英语口语, type/实例]
+status: active
+source: ""
 ---
 
 # 骨架 I was going to X but I ended up Y 可演示全码到清空全路径

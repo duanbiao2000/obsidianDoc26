@@ -3,6 +3,8 @@ type: paradigm-index
 tags: [decision, paradigm, moc]
 created: 2026-08-03
 updated: 2026-08-03
+status: active
+source: ""
 ---
 
 # 范式索引 · 决策前的视角库

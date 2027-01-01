@@ -5,6 +5,7 @@ source: 纳西姆·塔勒布 (Nassim Taleb)；库内 [[高非对称性决策]]
 tags: [decision, paradigm]
 created: 2026-08-03
 status: active
+updated: 2027-01-01
 ---
 
 # 非对称决策 (Asymmetric Payoff)

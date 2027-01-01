@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-03-22
+type: project
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 
@@ -46,7 +50,7 @@ YouTube video by Keith O'Hare from the **English Speaking Success** channel (4.1
 
 ## NOTES
 
-## Tip 1 — Read More[[youtube](https://www.youtube.com/watch?v=L9vvQDs1cgM)]​
+## Tip 1 — Read More[youtube](https://www.youtube.com/watch?v=L9vvQDs1cgM)
 
 - Reading builds fluency, not just vocabulary
 
@@ -66,7 +70,7 @@ YouTube video by Keith O'Hare from the **English Speaking Success** channel (4.1
 > Thinking in English = no translation delay = faster, more fluent speech.  
 > Reading for fluency trains the brain to think directly in English.
 
-## Tip 2 — Speak More to Yourself[[youtube](https://www.youtube.com/watch?v=L9vvQDs1cgM)]​
+## Tip 2 — Speak More to Yourself[youtube](https://www.youtube.com/watch?v=L9vvQDs1cgM)
 
 - You do NOT need a teacher or native speaker to practice
 
@@ -96,7 +100,7 @@ YouTube video by Keith O'Hare from the **English Speaking Success** channel (4.1
 
 - This builds a **daily speaking habit** through consistency
 
-## Tip 3 — Stop Learning New Vocabulary[[youtube](https://www.youtube.com/watch?v=L9vvQDs1cgM)]​
+## Tip 3 — Stop Learning New Vocabulary[youtube](https://www.youtube.com/watch?v=L9vvQDs1cgM)
 
 - Clarification: Do not _completely_ stop — **change your focus**
 
@@ -121,7 +125,7 @@ YouTube video by Keith O'Hare from the **English Speaking Success** channel (4.1
 
   - **Shadow** podcasts, video clips, YouTube Shorts (short clips = ideal for shadowing)
 
-## Tip 4 — Practice with Strangers[[youtube](https://www.youtube.com/watch?v=L9vvQDs1cgM)]​
+## Tip 4 — Practice with Strangers[youtube](https://www.youtube.com/watch?v=L9vvQDs1cgM)
 
 - Does not require a teacher or native speaker
 
@@ -147,7 +151,7 @@ YouTube video by Keith O'Hare from the **English Speaking Success** channel (4.1
 
   - Builds confidence and adaptability
 
-## Tip 5 — Use Music to Learn Full Chunks[[youtube](https://www.youtube.com/watch?v=L9vvQDs1cgM)]​
+## Tip 5 — Use Music to Learn Full Chunks[youtube](https://www.youtube.com/watch?v=L9vvQDs1cgM)
 
 - **Chunks** = two or three words that typically go together
 
@@ -188,7 +192,7 @@ YouTube video by Keith O'Hare from the **English Speaking Success** channel (4.1
 
 - Benefits beyond fluency: **creative engagement**, **enjoyable learning**, **personalized content**
 
-## Bonus Tip — The Fake Accent Challenge[[youtube](https://www.youtube.com/watch?v=L9vvQDs1cgM)]​
+## Bonus Tip — The Fake Accent Challenge[youtube](https://www.youtube.com/watch?v=L9vvQDs1cgM)
 
 - When repeating English content, **imitate a specific accent**
 
@@ -393,4 +397,4 @@ text
 > [!success] You've Got This  
 > Every technique in this video is immediately actionable with zero cost and zero equipment. You already have the vocabulary — you just need to start using it. The learners who become fluent are not the ones who find the best resources; they are the ones who show up daily and produce output. Start with one minute of self-talk tomorrow morning.
 
-**END OF NOTES**[[youtube](https://www.youtube.com/watch?v=L9vvQDs1cgM)]​
+**END OF NOTES**[youtube](https://www.youtube.com/watch?v=L9vvQDs1cgM)

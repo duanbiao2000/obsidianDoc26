@@ -1,6 +1,10 @@
 ---
 tags: [pkm]
 created: 2026-03-07
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 ## 本日笔记

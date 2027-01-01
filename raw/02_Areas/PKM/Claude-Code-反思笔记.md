@@ -11,6 +11,9 @@ due:
 source:
 domain:
 core_concepts:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 # 当我在学习 ClaudeCode 时,我在学习什么
 

@@ -1,6 +1,10 @@
 ---
 tags: []
 created: 2026-03-07
+type: archive
+status: archived
+updated: 2027-01-01
+source: ""
 ---
 
 下面从 **功能能力 / 索引深度 / 查询表达力 / 规模支持 / 适用场景** 五个维度，对三者做系统级对比：

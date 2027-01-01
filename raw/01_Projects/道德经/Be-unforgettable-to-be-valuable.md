@@ -12,6 +12,9 @@ source:
 journal: Work
 journal-date: 2026-03-11
 journal-index: 1
+type: project
+created: 2026-12-28
+updated: 2027-01-01
 ---
 
 

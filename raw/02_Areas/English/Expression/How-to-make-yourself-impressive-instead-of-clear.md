@@ -1,6 +1,10 @@
 ---
 tags: []
 created: 2026-04-29
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 核心问题：清晰是传递信息，impressive是让人记住你、感受到你。两者的差距在于**有没有让对方产生情绪或画面**。

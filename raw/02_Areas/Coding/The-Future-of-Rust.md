@@ -14,6 +14,8 @@ duration: "11:42"
 status: TODO  
 aliases: ["RustConf 2025", "Future of Rust"]
 
+created: 2026-12-30
+updated: 2027-01-01
 ---
 
 ## SOURCE INFORMATION

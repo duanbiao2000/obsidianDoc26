@@ -3,6 +3,8 @@ type: atomic
 created: 2026-08-26
 updated: 2026-08-26
 tags: [原子, domain/LLM, type/机制]
+status: active
+source: ""
 ---
 
 # Harness让代码掌控制权、LLM降级为循环内推理算子

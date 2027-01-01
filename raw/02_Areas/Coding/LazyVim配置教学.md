@@ -1,6 +1,11 @@
 ---
 date: 2026-02-07
 tags: [LazyVim, Neovim, 配置, 插件]
+type: note
+status: active
+created: 2026-02-07
+updated: 2027-01-01
+source: ""
 ---
 
 # LazyVim 配置教学笔记

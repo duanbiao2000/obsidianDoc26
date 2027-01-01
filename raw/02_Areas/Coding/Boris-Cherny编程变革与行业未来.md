@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 
 ![Head of Claude Code: What happens after coding is solved \| Boris Cherny - YouTube](https://www.youtube.com/watch?v=We7BZVKbCVw)

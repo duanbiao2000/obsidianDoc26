@@ -1,3 +1,11 @@
+---
+type: note
+status: active
+created: 2026-12-29
+updated: 2027-01-01
+tags: []
+source: ""
+---
 先校准一个译名：Intellectual history 通常译为“思想史”；“知识史”更常对应 History of knowledge。两者高度交叉，但重心不同：
 
 - 思想史：人们在特定历史处境中，如何提出、争论、改变和运用思想？

@@ -8,6 +8,10 @@ status: in-progress
 rating:
 completed: false
 due:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
+source: ""
 ---
 有了 Obsidian CLI（1.12+），结合 **Claude Code**（Anthropic 的 AI 代码代理），你可以构建超级强大的自动化工作流，让 AI 直接读写你的知识库，实现“零手动”笔记管理。reddit+4
 
@@ -32,9 +36,9 @@ due:
     
     `claude 指令：根据今天所有 Markdown 更新，生成日报总结（关键事件、任务、insights），用 obsidian daily:append 写入。`
     
-    - Claude Code 扫描 Vault，生成脚本如：`obsidian daily:append content="## 总结\n- 任务1\n- Insight: ..."`。[[youtube](https://www.youtube.com/watch?v=6MBq1paspVU)]​reddit+1
+    - Claude Code 扫描 Vault，生成脚本如：`obsidian daily:append content="## 总结\n- 任务1\n- Insight: ..."`。[youtube](https://www.youtube.com/watch?v=6MBq1paspVU)reddit+1
         
-- **扩展**：集成浏览器扩展，抓取网页 → AI 总结 → append 到笔记。[[reddit](https://www.reddit.com/r/ObsidianMD/comments/1qln9d1/how_i_take_daily_notes_in_obsidian_with_claude/)]​
+- **扩展**：集成浏览器扩展，抓取网页 → AI 总结 → append 到笔记。[reddit](https://www.reddit.com/r/ObsidianMD/comments/1qln9d1/how_i_take_daily_notes_in_obsidian_with_claude/)
     
 
 ## 2. **知识提取与总结**
@@ -56,7 +60,7 @@ due:
     
 - **操作**：脚本循环 `obsidian tasks append "新任务"`，Claude 分类优先级、分配截止日期。github+1
     
-- **高级**：`obsidian search overdue` → AI 生成周报 → email 发送（结合其他 CLI）。[[notes.suhaib](https://notes.suhaib.in/docs/tech/utilities/building-a-local-knowledge-base-with-obsidian-and-cli-scripts/)]​
+- **高级**：`obsidian search overdue` → AI 生成周报 → email 发送（结合其他 CLI）。[notes.suhaib](https://notes.suhaib.in/docs/tech/utilities/building-a-local-knowledge-base-with-obsidian-and-cli-scripts/)
     
 
 ## 4. **内容创作与分发**
@@ -90,7 +94,7 @@ due:
 |自动化场景|示例脚本（Claude 生成）|益处|
 |---|---|---|
 |RSS 订阅总结|`curl RSS|claude summarize|
-|会议笔记模板|`obsidian create meeting-$(date).md --template agenda` + AI 填充|结构化记录。[[notes.suhaib](https://notes.suhaib.in/docs/tech/utilities/building-a-local-knowledge-base-with-obsidian-and-cli-scripts/)]​|
+|会议笔记模板|`obsidian create meeting-$(date).md --template agenda` + AI 填充|结构化记录。[notes.suhaib](https://notes.suhaib.in/docs/tech/utilities/building-a-local-knowledge-base-with-obsidian-and-cli-scripts/)|
 |Vault 备份/同步|`obsidian search all|claude clean|
 |AI 插件开发|Claude Code 在 Vault 里写 Obsidian 插件代码，CLI 测试。csdn+1|快速原型。|
 
@@ -102,9 +106,9 @@ due:
     
 3. **写指令**：自然语言描述 → Claude 执行 CLI 链式命令。
     
-4. **插件增强**：如 Obsidian-AI-CLI（集成 Claude 到侧边栏）。[[github](https://github.com/blackdragonbe/obsidian-ai-cli)]​
+4. **插件增强**：如 Obsidian-AI-CLI（集成 Claude 到侧边栏）。[github](https://github.com/blackdragonbe/obsidian-ai-cli)
     
 
-**实际效果**：从“手动记笔记”变成“告诉 AI 做什么，它就自动建好结构、填内容、链接关联”。特别适合你这种软件工程背景，能快速写脚本扩展。x+1[[youtube](https://www.youtube.com/watch?v=6MBq1paspVU)]​
+**实际效果**：从“手动记笔记”变成“告诉 AI 做什么，它就自动建好结构、填内容、链接关联”。特别适合你这种软件工程背景，能快速写脚本扩展。x+1[youtube](https://www.youtube.com/watch?v=6MBq1paspVU)
 
 想试具体场景（如“自动化 Git PR 笔记”）？告诉我需求，我帮你写 Claude 指令模板！

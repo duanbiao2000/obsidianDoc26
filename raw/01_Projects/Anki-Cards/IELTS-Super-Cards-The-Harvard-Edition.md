@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-06-05
+type: project
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 好的，根据 [[flashcard_design_guide]] 中的闪卡设计规则，我将为你生成 [[IELTS-Super-Cards-The-Harvard-Edition]] 笔记中的闪卡组。

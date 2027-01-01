@@ -10,6 +10,9 @@ due:
 source:
 domain:
 core_concepts:
+type: note
+created: 2026-08-14
+updated: 2027-01-01
 ---
 
 虽然《Attention Is All You Need》是一篇硬核的计算机科学论文，但它底层的设计哲学，其实暗合了许多关于**个人成长、认知升级和做重大决策**的通透智慧。

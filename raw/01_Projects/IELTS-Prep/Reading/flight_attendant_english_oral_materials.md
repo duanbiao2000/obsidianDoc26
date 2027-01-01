@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-04-20
+type: project
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 # ✈️ 英语口语精华库：豪华航班乘务员场景

@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 这个问题的本质是：**工具替换的摩擦成本是否值得**，以及 zellij 的设计哲学是否真的更优，还是只是"新"。
 

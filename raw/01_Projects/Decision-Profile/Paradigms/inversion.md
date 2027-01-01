@@ -5,6 +5,7 @@ source: 查理·芒格 (Charlie Munger)；库内 [[2026-07-02-对称性]]
 tags: [decision, paradigm]
 created: 2026-08-03
 status: active
+updated: 2027-01-01
 ---
 
 # 逆向思维 (Inversion)

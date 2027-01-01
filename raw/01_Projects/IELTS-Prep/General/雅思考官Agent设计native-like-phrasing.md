@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: project
+created: 2026-12-28
+updated: 2027-01-01
 ---
 本质需求：把"有经验的雅思考官+陪练+错误分析师"打包成一个可24小时运行的agent，核心是**诊断精度**和**反馈质量**，不是内容搬运。
 

@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: archive
+created: 2026-12-28
+updated: 2027-01-01
 ---
 **底层需求：** 建立AI时代的认知操作系统——在范式转移早期就看清本质，避免在错误假设上浪费时间和资源。
 

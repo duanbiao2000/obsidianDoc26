@@ -1,3 +1,11 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-01
+tags: []
+source: ""
+---
 让我直接调用 MCP Obsidian 来获取工具列表，同时也看看我已知的工具定义。
 
 根据我当前加载的 **MCP Obsidian 工具定义**，以下是所有可用工具的完整列表及说明：

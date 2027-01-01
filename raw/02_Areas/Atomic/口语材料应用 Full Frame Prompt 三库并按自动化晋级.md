@@ -3,6 +3,8 @@ type: atomic
 created: 2026-08-26
 updated: 2026-08-26
 tags: [原子, domain/英语口语, type/系统]
+status: active
+source: ""
 ---
 
 # 口语材料应用 Full Frame Prompt 三库并按自动化晋级

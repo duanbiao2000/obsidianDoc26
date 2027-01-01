@@ -1,5 +1,11 @@
 ---
 custom-width: 80
+type: archive
+status: archived
+created: 2026-12-28
+updated: 2027-01-01
+tags: []
+source: ""
 ---
 # 视频中的固定搭配 & 高分表达整理
 

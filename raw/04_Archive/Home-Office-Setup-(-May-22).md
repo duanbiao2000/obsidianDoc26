@@ -8,6 +8,9 @@ created: 2026-02-20
 description: "My over-the-top setup"
 tags:
   - "clippings"
+type: archive
+status: archived
+updated: 2027-01-01
 ---
 ![homeoffice_jan22_03.jpg](https://ik.imagekit.io/vhucnsp9j1u/images/homeoffice_jan22_03.jpg)
 

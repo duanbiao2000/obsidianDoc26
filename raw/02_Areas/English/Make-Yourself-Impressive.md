@@ -12,6 +12,7 @@ related:
   - "[[Eliminate-Weak-Language]]"
   - "[[Lexical-Chunk-System]]"
   - "[[Verb-Phrase-Mastery]]"
+source: ""
 ---
 
 # Make-Yourself-Impressive

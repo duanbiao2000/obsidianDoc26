@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-03-27
+type: project
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 Refined prompt (reconstructed in English):

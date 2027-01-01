@@ -1,6 +1,10 @@
 ---
 tags: []
 created: 2026-04-14
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 可以，tmux 完全支持在当前 session 内创建和切换其他 session，不是嵌套，是**平级并存**。

@@ -8,6 +8,10 @@ status: in-progress
 rating:
 completed: false
 due:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
+source: ""
 ---
 
 可以粗暴地记：**同步框架简单好用；异步框架在“高并发 I/O 场景”才明显有优势，CPU 密集型业务用异步意义不大。**hataftech+1
@@ -16,7 +20,7 @@ due:
 
 - 同步（sync）
   - 处理模型：每个请求同步执行，I/O 时阻塞当前线程/进程。builtin+1
-  - 典型：Flask、Django（默认模式）、Requests 等。[[dev](https://dev.to/engrmark/synchronous-vs-asynchronous-in-python-understanding-the-key-differences-d7g)]​
+  - 典型：Flask、Django（默认模式）、Requests 等。[dev](https://dev.to/engrmark/synchronous-vs-asynchronous-in-python-understanding-the-key-differences-d7g)
 - 异步（async）
   - 处理模型：基于事件循环，I/O 使用非阻塞调用，可以在等待期间切换处理其他请求。superfastpython+1
   - 典型：FastAPI、Sanic、aiohttp、Django+ASGI（Channels）、基于 asyncio 的各类框架。geekflare+2
@@ -54,7 +58,7 @@ due:
     - 对外 API，大量短连接请求。
     - 爬虫、批量 HTTP 请求任务，动辄成百上千并发。
 - 需要长连接 / 实时通信：
-  - WebSocket、实时推送、聊天系统、在线协作、SSE 等，需要维护大量长连接。[[superfastpython](https://superfastpython.com/python-async-web-servers-and-frameworks/)]​
+  - WebSocket、实时推送、聊天系统、在线协作、SSE 等，需要维护大量长连接。[superfastpython](https://superfastpython.com/python-async-web-servers-and-frameworks/)
 - 下游依赖有高延迟 I/O：
   - 调用外部第三方 API、慢数据库、云存储等，等待时间长，async 可以在等待时处理其他请求。hataftech+1
 

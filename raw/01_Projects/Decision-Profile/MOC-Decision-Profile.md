@@ -3,6 +3,8 @@ type: moc
 tags: [moc, decision, project]
 created: 2026-08-03
 updated: 2026-12-30
+status: active
+source: ""
 ---
 
 # 🎯 Decision-Profile · 决策画像

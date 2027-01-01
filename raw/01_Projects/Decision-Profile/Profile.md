@@ -5,6 +5,8 @@ version: v2
 created: 2026-08-03
 updated: 2026-12-31
 status: active
+tags: []
+source: ""
 ---
 
 # 我的决策画像 v2

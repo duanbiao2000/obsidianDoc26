@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-05-29
+type: project
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 ### 🔍 认知诊断：为什么考生在 Part 3 总是“习惯性掉坑”？

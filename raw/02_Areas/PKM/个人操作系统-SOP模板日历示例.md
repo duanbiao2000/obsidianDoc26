@@ -1,6 +1,10 @@
 ---
 tags: []
 created: 2026-03-07
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 [Personal OS — Research-Grade Operating System](https://duanbiao2000.github.io/personal-os/)

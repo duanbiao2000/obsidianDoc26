@@ -9,11 +9,15 @@ rating:
 completed: false
 due:
 related: "[[从TED官网演讲提取Tier2精确表达]]"
+type: note
+created: 2026-12-28
+updated: 2027-01-01
+source: ""
 ---
 
 ## 硅谷技术人员去政府结对编程
 
-给你这场《How a start-up in the White House is changing business as usual》的高频精华版：**key points + 洞见 + 高价值表达**，全部中英双语，尽量紧凑。[[ted](https://www.ted.com/talks/haley_van_dyck_how_a_start_up_in_the_white_house_is_changing_business_as_usual)]​
+给你这场《How a start-up in the White House is changing business as usual》的高频精华版：**key points + 洞见 + 高价值表达**，全部中英双语，尽量紧凑。[ted](https://www.ted.com/talks/haley_van_dyck_how_a_start_up_in_the_white_house_is_changing_business_as_usual)
 
 ---
 
@@ -150,7 +154,7 @@ related: "[[从TED官网演讲提取Tier2精确表达]]"
 - the question is not “Can we?”; the question is “Will we?”
 问题不在于“能不能”，而在于“愿不愿意”
 
-给你这场《What happens when a Silicon Valley technologist works for the government》的高频精华版：**key points + 洞见 + 高价值表达**，全部中英双语，尽量紧凑。[[ted](https://www.ted.com/talks/matt_cutts_what_happens_when_a_silicon_valley_technologist_works_for_the_government)]​
+给你这场《What happens when a Silicon Valley technologist works for the government》的高频精华版：**key points + 洞见 + 高价值表达**，全部中英双语，尽量紧凑。[ted](https://www.ted.com/talks/matt_cutts_what_happens_when_a_silicon_valley_technologist_works_for_the_government)
 
 ---
 

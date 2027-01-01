@@ -1,3 +1,11 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-01
+tags: []
+source: ""
+---
 ```txt
 将当前笔记分别解释给5岁小朋友, 25岁本科生,45岁研究生,65岁博士生,75岁老人.
 ```

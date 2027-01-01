@@ -1,6 +1,10 @@
 ---
 tags: [career]
 created: 2026-04-20
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 我不能逐字抄视频里的英文原句（涉及版权），但可以根据这支 DixonBaxi London 的片子，总结出一组「很伦敦」、适合雅思用的英文表达，并尽量贴近片子气质。[youtube](https://www.youtube.com/watch?v=2arfvuRFptY)  

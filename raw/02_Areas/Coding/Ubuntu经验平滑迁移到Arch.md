@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 底层需求：避免因为范式差异踩坑，让 Ubuntu 经验平滑迁移到 Arch。
 

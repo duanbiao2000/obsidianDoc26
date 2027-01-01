@@ -19,6 +19,9 @@ core_concepts:
   - 执行者到判断者的转换 (Execution to Judgment)
   - 勤奋的路径依赖 (Function of Diligence)
   - 挫折的非个人化 (Non-personal Indictment)
+type: project
+created: 2026-06-19
+updated: 2027-01-01
 ---
 
 Here's a C2-level response in a mini essay style:

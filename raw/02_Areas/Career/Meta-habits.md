@@ -1,3 +1,11 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-01
+tags: []
+source: ""
+---
 你提出了很关键的区别。以下是国际一流高手跨领域通用的**meta-habits**:
 
 ## 1. **"增量反馈循环"(Incremental Feedback Loop)**

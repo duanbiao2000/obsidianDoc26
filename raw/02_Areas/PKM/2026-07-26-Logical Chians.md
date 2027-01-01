@@ -10,6 +10,9 @@ due:
 source:
 domain:
 core_concepts:
+type: note
+created: 2026-07-26
+updated: 2027-01-01
 ---
 # Logical Chains: How to Depth-Develop IELTS Body Paragraphs
 

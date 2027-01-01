@@ -1,6 +1,10 @@
 ---
 tags: []
 created: 2026-04-04
+type: archive
+status: archived
+updated: 2027-01-01
+source: ""
 ---
 
 Here is the English version of the note, translated with the principles of faithfulness (Xin), expressiveness (Da), and elegance (Ya).

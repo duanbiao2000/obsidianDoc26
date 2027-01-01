@@ -5,6 +5,7 @@ source: 杰夫·贝佐斯 (Jeff Bezos)
 tags: [decision, paradigm]
 created: 2026-08-03
 status: active
+updated: 2027-01-01
 ---
 
 # 后悔最小化 (Regret Minimization)

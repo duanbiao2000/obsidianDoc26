@@ -14,6 +14,8 @@ duration: "1:19:07"
 status: TODO  
 aliases: ["Australia Jobs Guide", "Australian Work Life 2025"]
 
+created: 2026-12-30
+updated: 2027-01-01
 ---
 
 ## SOURCE INFORMATION

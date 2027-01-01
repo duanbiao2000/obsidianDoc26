@@ -5,6 +5,7 @@ source: Ray Dalio《原则》(Principles)
 tags: [decision, paradigm]
 created: 2026-08-03
 status: active
+updated: 2027-01-01
 ---
 # 可信度加权 (Believability Weighting)
 

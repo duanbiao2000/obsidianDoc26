@@ -8,6 +8,10 @@ status: in-progress
 rating:
 completed: false
 due:
+type: note
+created: 2026-02-23
+updated: 2027-01-01
+source: ""
 ---
 基于笔记中提到的 **"CRITICAL: Extract substantive keywords only, avoiding generic verbs strategically"** 这一指令，对于 ESL（英语作为第二语言）学习者来说，最容易忽略且严重影响表达准确性与清晰度的 "Generic Verbs"（泛泛动词）主要集中在 **高频但低信息量** 的动词上。
 

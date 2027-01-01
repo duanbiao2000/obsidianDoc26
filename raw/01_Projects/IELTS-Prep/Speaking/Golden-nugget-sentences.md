@@ -11,6 +11,9 @@ rating:
 completed: false
 due:
 source:
+type: project
+created: 2026-12-28
+updated: 2027-01-01
 ---
 
 下面这些是我从整段访谈里筛出来、适合你高频复用的 “golden‑nugget sentences”（已略做语法与节奏微调，保持原意但更利于你记忆和输出）：

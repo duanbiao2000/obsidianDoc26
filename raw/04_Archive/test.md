@@ -5,6 +5,12 @@ copilot-command-context-menu-order: 9007199254740991
 copilot-command-model-key: ""
 copilot-command-last-used: 0
 cards-deck: Obsidian_Flashcards_test
+type: archive
+status: archived
+created: 2026-12-28
+updated: 2027-01-01
+tags: []
+source: ""
 ---
 "systemic intervention" 的口语自然替换::government action ^1780635648918
 

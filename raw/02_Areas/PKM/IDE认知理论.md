@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 # IDE 认知理论
 
@@ -21,7 +24,7 @@ Here’s what would actually change in your setup if you took that claim serious
 ## 1. Navigation: remove every “where was I?” moment
 
 - Introduce a _single keystroke_ to jump between “editing focus file” and “last place I was reading/debugging,” and ruthlessly practice using it.
-- Ensure symbol and file search are instant and fuzzy enough that you never manually browse folders; if a search step feels slow or clunky, fix that before adding new plugins.[[youtube1](https://www.youtube.com/watch?v=Kourq_Lz03U)]​
+- Ensure symbol and file search are instant and fuzzy enough that you never manually browse folders; if a search step feels slow or clunky, fix that before adding new plugins.[youtube1](https://www.youtube.com/watch?v=Kourq_Lz03U)
 
 ### 🎓 MIT 博士级教练评注：调用栈隐喻与视觉搜索
 
@@ -31,7 +34,7 @@ Here’s what would actually change in your setup if you took that claim serious
 ## 2. Reading workflows: treat “understand this code” as a first‑class mode
 
 - Tune your editor so that “go to definition,” “find usages,” and “peek implementation” are ergonomically easier than scrolling (short, easy key chords).
-- Add always‑available inline info (type hints, doc peek, git blame on demand) so you don’t alt‑tab to browser or git UI just to answer basic questions.​
+- Add always‑available inline info (type hints, doc peek, git blame on demand) so you don’t alt‑tab to browser or git UI just to answer basic questions.
 
 ### 🎓 MIT 博士级教练评注：语义导航与上下文切换
 
@@ -41,7 +44,7 @@ Here’s what would actually change in your setup if you took that claim serious
 ## 3. Editing and refactoring: prefer safe transformations over manual surgery
 
 - For common structural edits (rename, extract function, move file, change signature), bind explicit refactor commands and _stop_ doing them via raw text edits.
-- If your current toolchain has weak structural refactors for a language you use heavily, consider supplementing with a language server or even a JetBrains IDE just for those operations.​
+- If your current toolchain has weak structural refactors for a language you use heavily, consider supplementing with a language server or even a JetBrains IDE just for those operations.
 
 ### 🎓 MIT 博士级教练评注：AST 操作与信息论
 
@@ -51,7 +54,7 @@ Here’s what would actually change in your setup if you took that claim serious
 ## 4. Error feedback: keep fixes in the same mental lane
 
 - Configure diagnostics so that you can fix most errors inline (quick‑fix actions, code actions menu) without leaving the file or switching modes.
-- Aggressively turn off noisy, low‑value warnings that pull attention away from what you’re doing but don’t change behavior; keep only signals that influence your next move.​
+- Aggressively turn off noisy, low‑value warnings that pull attention away from what you’re doing but don’t change behavior; keep only signals that influence your next move.
 
 ### 🎓 MIT 博士级教练评注：信号处理与闭环控制
 
@@ -61,7 +64,7 @@ Here’s what would actually change in your setup if you took that claim serious
 ## 5. Layout and modes: one stable “work cockpit”
 
 - Standardize on one main editing layout (panes, tabs, sidebars) that you almost never rearrange, so there’s zero layout decision‑making during work.
-- Avoid proliferation of “half‑IDE” side tools that require context switching; if a tool is essential (tests, git, debugging), integrate it into your editor with consistent keybindings.​
+- Avoid proliferation of “half‑IDE” side tools that require context switching; if a tool is essential (tests, git, debugging), integrate it into your editor with consistent keybindings.
 
 ### 🎓 MIT 博士级教练评注：空间记忆与模式识别
 
@@ -71,7 +74,7 @@ Here’s what would actually change in your setup if you took that claim serious
 ## 6. Startup and project switching: front‑load just enough, then get out of the way
 
 - Accept some indexing or project‑scan cost if it buys rich navigation and refactoring, but make sure you can meaningfully start reading/editing before that work fully completes.
-- Kill or lazy‑load any plugin that slows startup or first keystroke without clearly paying back in fewer context switches during a typical session.​
+- Kill or lazy‑load any plugin that slows startup or first keystroke without clearly paying back in fewer context switches during a typical session.
 
 ### 🎓 MIT 博士级教练评注：延迟初始化与并发策略
 
@@ -81,7 +84,7 @@ Here’s what would actually change in your setup if you took that claim serious
 ## 7. Git and history: keep code, blame, and diffs in‑flow
 
 - Bring git status, diff, and blame into your editor so that answering “why is this like this?” never requires leaving your main environment.
-- Make “see the last change that touched this line” a trivial, one‑keystroke operation that you rely on heavily when understanding code.​
+- Make “see the last change that touched this line” a trivial, one‑keystroke operation that you rely on heavily when understanding code.
 
 ### 🎓 MIT 博士级教练评注：因果链追溯与时间旅行调试
 
@@ -91,7 +94,7 @@ Here’s what would actually change in your setup if you took that claim serious
 ## 8. AI integration: prioritize explanation and editing over raw generation
 
 - Use AI to summarize, explain, or suggest refactors for code already in your buffer rather than to spray out large new files you don’t fully read.
-- Always pair generation with a “show me the diff and [[rationale]]” step inside your editor, so you stay in control of what actually changes.​
+- Always pair generation with a “show me the diff and [[rationale]]” step inside your editor, so you stay in control of what actually changes.
 
 ### 🎓 MIT 博士级教练评注：人在回路与熵减
 
@@ -101,7 +104,7 @@ Here’s what would actually change in your setup if you took that claim serious
 ## 9. Telemetry and reflection: measure flow‑breakers, not just speed
 
 - For one or two weeks, note down every time you lose your train of thought: searching for a file, waiting on a build, tabbing to docs, fighting keymaps.
-- Use that list as your improvement backlog; do not add new features or plugins until the top few recurring flow‑breakers are addressed.​
+- Use that list as your improvement backlog; do not add new features or plugins until the top few recurring flow‑breakers are addressed.
 
 ### 🎓 MIT 博士级教练评注：性能剖析与瓶颈分析
 
@@ -111,7 +114,7 @@ Here’s what would actually change in your setup if you took that claim serious
 ## 10. Dogfooding mindset: treat your setup as a product
 
 - Any time you tweak your Neovim/LazyVim config, ask: “Would this change make sense if I were shipping this as a product to thousands of programmers who think like me?”
-- Regularly do real work (not just tinkering) and then immediately adjust config based on where you felt friction, copying the IntelliJ team’s “we build what we ourselves use all day” loop.​
+- Regularly do real work (not just tinkering) and then immediately adjust config based on where you felt friction, copying the IntelliJ team’s “we build what we ourselves use all day” loop.
 
 ### 🎓 MIT 博士级教练评注：产品思维与迭代闭环
 

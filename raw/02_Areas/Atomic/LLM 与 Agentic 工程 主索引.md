@@ -3,6 +3,8 @@ type: MOC
 created: 2026-08-26
 updated: 2027-01-01
 tags: [MOC, domain/LLM]
+status: active
+source: ""
 ---
 
 # 主索引 · LLM 与 Agentic 工程 ｜ 笔记②

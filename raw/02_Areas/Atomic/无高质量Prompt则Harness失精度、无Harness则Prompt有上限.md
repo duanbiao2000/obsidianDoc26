@@ -3,6 +3,8 @@ type: atomic
 created: 2026-08-26
 updated: 2026-08-26
 tags: [原子, domain/LLM, type/关系]
+status: active
+source: ""
 ---
 
 # 无高质量Prompt则Harness失精度、无Harness则Prompt有上限

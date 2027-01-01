@@ -8,6 +8,9 @@ created: 2026-04-28
 description: "Constant stimuli, digital distractions - how can we stay focused these days? Does talent, training, or technology help? Neuroscientists and mental coaches show how concentration works in the brain.I"
 tags:
   - "clippings"
+type: project
+status: active
+updated: 2027-01-01
 ---
 ![](https://www.youtube.com/watch?v=I6pO75MGhOw)
 

@@ -2,6 +2,11 @@
 excalidraw-plugin: parsed
 tags:
   - excalidraw
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-01
+source: ""
 ---
 # 🎯 IELTS Speaking Breakthrough: 10 Common Mistakes & Counter-Intuitive Solutions
 

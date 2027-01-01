@@ -10,6 +10,9 @@ due:
 source:
 domain:
 core_concepts:
+type: note
+created: 2026-08-21
+updated: 2027-01-01
 ---
 除了你正在看的 **SimpleEnglish / ASD-STE100**（“无歧义的维修手册体”），最经典、最可复用的 output style 大致可归为下面几类。Claude Code 官方也内置了其中的 **Concise、Proactive、Explanatory、Learning**；output style 本质上是在系统提示末尾加入对角色、语气和格式的约束，而不是改变模型本身的知识或能力。 [code.claude](https://code.claude.com/docs/en/output-styles)
 

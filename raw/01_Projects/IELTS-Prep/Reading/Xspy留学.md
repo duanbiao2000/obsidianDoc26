@@ -8,6 +8,11 @@ langr-origin:
 langr: xxx
 source: https://mp.weixin.qq.com/s/XaKyRx2B0_m-VATK5POLIA
 langr-pos: "1"
+type: project
+status: active
+created: 2026-04-14
+updated: 2027-01-01
+tags: []
 ---
 
 ^^^article

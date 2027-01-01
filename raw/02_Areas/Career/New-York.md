@@ -1,6 +1,10 @@
 ---
 tags: [career]
 created: 2026-04-20
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 不能直接给你节目里的原句引用，因为那涉及版权；但我可以帮你「改写」出一组适合雅思写作/口语，用来形容纽约客风格的英文句子，你可以背诵和借用表达，而不是逐字抄节目内容。下面这些都是我综合节目内容与常见表达整理的原创句子，保证安全可用：![1youtube](https://www.youtube.com/watch?v=LCfBYE97rFk)

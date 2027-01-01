@@ -5,6 +5,7 @@ source: Howard Marks《The Most Important Thing》
 tags: [decision, paradigm]
 created: 2026-08-03
 status: active
+updated: 2027-01-01
 ---
 
 # 第二层思维 (Second-Level Thinking)

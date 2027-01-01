@@ -5,6 +5,7 @@ source: 沃伦·巴菲特 / 查理·芒格
 tags: [decision, paradigm]
 created: 2026-08-03
 status: active
+updated: 2027-01-01
 ---
 
 # 能力圈 (Circle of Competence)

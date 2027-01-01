@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-04-20
+type: project
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 **底层需求：** 识别中式英语思维定势，替换成真正native的表达。

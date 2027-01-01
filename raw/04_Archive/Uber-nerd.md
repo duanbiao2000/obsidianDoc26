@@ -5,6 +5,11 @@ tags:
 aliases:
   - Hyper-specialist
   - Deep-domain generalist
+type: archive
+status: archived
+created: 2026-12-28
+updated: 2027-01-01
+source: ""
 ---
 
 # Uber-nerd: The Cognitive Archetype of Deep Leverage

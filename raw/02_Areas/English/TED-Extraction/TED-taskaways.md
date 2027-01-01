@@ -22,6 +22,9 @@ core_concepts:
   - AI答案后的深度提问 (Deeper Questions After AI Answers)
   - 情感与文化智能 (Emotional & Cultural Intelligence)
   - 协作式成长机会 (Collaborative Growth Opportunities)
+type: note
+created: 2026-06-19
+updated: 2027-01-01
 ---
 
 **1. Machines excel at spotting trends, but people uncover the reasons behind them.**

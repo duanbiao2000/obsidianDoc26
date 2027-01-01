@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 
 **情绪模式（emotional patterns）** — 一个人习惯性的情绪反应方式，比如遇到冲突就退缩、被批评就崩溃、压力下就麻木等。

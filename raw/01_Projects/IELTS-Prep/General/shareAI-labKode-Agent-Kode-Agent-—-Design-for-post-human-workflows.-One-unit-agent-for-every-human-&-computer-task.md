@@ -8,6 +8,9 @@ created: 2026-03-20
 description: "Kode Agent — Design for post-human workflows. One unit agent for every human & computer task. - shareAI-lab/Kode-Agent"
 tags:
   - "clippings"
+type: project
+status: active
+updated: 2027-01-01
 ---
 ## Kode - 终端 AI 助手
 

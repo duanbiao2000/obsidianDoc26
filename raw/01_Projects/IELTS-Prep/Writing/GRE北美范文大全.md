@@ -8,6 +8,10 @@ status: in-progress
 rating:
 completed: false
 due:
+type: project
+created: 2026-12-28
+updated: 2027-01-01
+source: ""
 ---
 Organization
 Your ability to present your ideas in an organized and cohesive
@@ -58,13 +62,13 @@ including grammar, syntax (sentence structure), and word usage
 
 - **文化认同与社会凝聚力**: 传统习俗(customs)是民族身份(cultural identity)的核心,节日、仪式能增强归属感(sense of belonging),维持代际联系(intergenerational bonds)。blog.babycode+1
 
-- **社会稳定**: 共同价值观(shared values)减少冲突,提供行为规范(behavioral norms),让社会运作更可预测。[[blog.babycode](https://blog.babycode.org/2025-01-19-ielts-writing-task-2-agree-disagree-culture-idea-bank-examples-collocations/)]​
+- **社会稳定**: 共同价值观(shared values)减少冲突,提供行为规范(behavioral norms),让社会运作更可预测。[blog.babycode](https://blog.babycode.org/2025-01-19-ielts-writing-task-2-agree-disagree-culture-idea-bank-examples-collocations/)
 
-- **道德传承**: 传统蕴含祖先智慧(ancestral wisdom),能传递道德标准(ethical standards)和生活技能(practical skills)。[[blog.babycode](https://blog.babycode.org/2025-08-20-ielts-writing-task-2-opinion-culture-topic-specific-vocabulary-and-collocations/)]​
+- **道德传承**: 传统蕴含祖先智慧(ancestral wisdom),能传递道德标准(ethical standards)和生活技能(practical skills)。[blog.babycode](https://blog.babycode.org/2025-08-20-ielts-writing-task-2-opinion-culture-topic-specific-vocabulary-and-collocations/)
 
 ## 支持个性/创新(Pro-individuality)
 
-- **社会进步**: 盲目遵从阻碍创新(stifle innovation),只有质疑传统(question traditions)才能改革过时做法(outdated practices)。[[blog.babycode](https://blog.babycode.org/2025-01-19-ielts-writing-task-2-agree-disagree-culture-idea-bank-examples-collocations/)]​
+- **社会进步**: 盲目遵从阻碍创新(stifle innovation),只有质疑传统(question traditions)才能改革过时做法(outdated practices)。[blog.babycode](https://blog.babycode.org/2025-01-19-ielts-writing-task-2-agree-disagree-culture-idea-bank-examples-collocations/)
 
 - **个人自由与幸福**: 强制从众限制自我表达(self-expression),压抑个性(suppress individuality),导致心理压力。
 
@@ -102,9 +106,9 @@ including grammar, syntax (sentence structure), and word usage
 
 - **strike a balance between** tradition and modernity
 
-- **navigate competing pressures** of conformity and individuality[[blog.babycode](https://blog.babycode.org/2025-08-20-ielts-writing-task-2-opinion-culture-topic-specific-vocabulary-and-collocations/)]​
+- **navigate competing pressures** of conformity and individuality[blog.babycode](https://blog.babycode.org/2025-08-20-ielts-writing-task-2-opinion-culture-topic-specific-vocabulary-and-collocations/)
 
-- **respect traditional knowledge while enabling participation** in global communities[[blog.babycode](https://blog.babycode.org/2025-08-20-ielts-writing-task-2-opinion-culture-topic-specific-vocabulary-and-collocations/)]​
+- **respect traditional knowledge while enabling participation** in global communities[blog.babycode](https://blog.babycode.org/2025-08-20-ielts-writing-task-2-opinion-culture-topic-specific-vocabulary-and-collocations/)
 
 - **cultural adaptation** without losing core identity
 
@@ -126,7 +130,7 @@ including grammar, syntax (sentence structure), and word usage
 
 ## 支持实用性(Pro-practicality)
 
-- **就业竞争力**: 学习职业技能(vocational skills)如编程、会计,能直接提高就业率(employability),满足劳动力市场需求(labor market demands)。[[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)]​
+- **就业竞争力**: 学习职业技能(vocational skills)如编程、会计,能直接提高就业率(employability),满足劳动力市场需求(labor market demands)。[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)
 
 - **经济回报**: 实用教育投资回报率高(high ROI),毕业生能快速经济独立(financial independence)。
 
@@ -138,7 +142,7 @@ including grammar, syntax (sentence structure), and word usage
 
 - **心理健康**: 追求兴趣(pursue interests)能提升幸福感(well-being)和工作满意度(job satisfaction),降低职业倦怠(burnout)。
 
-- **长期创新**: 艺术、人文培养创造力(creativity)和跨学科思维(interdisciplinary thinking),这是未来经济的核心(knowledge economy)。[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​
+- **长期创新**: 艺术、人文培养创造力(creativity)和跨学科思维(interdisciplinary thinking),这是未来经济的核心(knowledge economy)。[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)
 
 ## 英文高分词组
 
@@ -194,7 +198,7 @@ including grammar, syntax (sentence structure), and word usage
 
 ## 支持保护文化认同(Pro-preservation)
 
-- **身份归属**: 文化习俗(cultural customs)提供归属感(sense of belonging),尤其对移民、少数民族重要,避免身份混乱(identity confusion)。[[blog.babycode](https://blog.babycode.org/2025-01-19-ielts-writing-task-2-agree-disagree-culture-idea-bank-examples-collocations/)]​
+- **身份归属**: 文化习俗(cultural customs)提供归属感(sense of belonging),尤其对移民、少数民族重要,避免身份混乱(identity confusion)。[blog.babycode](https://blog.babycode.org/2025-01-19-ielts-writing-task-2-agree-disagree-culture-idea-bank-examples-collocations/)
 
 - **多样性价值**: 全球化导致文化同质化(cultural homogenization),保护本土文化能维持人类多样性(cultural diversity),如语言、传统艺术。blog.babycode+1
 
@@ -202,7 +206,7 @@ including grammar, syntax (sentence structure), and word usage
 
 ## 质疑过度强调文化认同(Critique)
 
-- **阻碍融合**: 过度强调本族文化可能形成文化孤岛(cultural enclaves),阻碍移民融入主流社会(mainstream society integration)。[[blog.babycode](https://blog.babycode.org/2025-01-19-ielts-writing-task-2-agree-disagree-culture-idea-bank-examples-collocations/)]​
+- **阻碍融合**: 过度强调本族文化可能形成文化孤岛(cultural enclaves),阻碍移民融入主流社会(mainstream society integration)。[blog.babycode](https://blog.babycode.org/2025-01-19-ielts-writing-task-2-agree-disagree-culture-idea-bank-examples-collocations/)
 
 - **限制个人自由**: 强制遵守文化规范(cultural norms)可能压制个体选择,如强迫婚姻(arranged marriages)等传统。
 
@@ -219,10 +223,10 @@ including grammar, syntax (sentence structure), and word usage
 |**cultural heritage**|文化遗产|preserve tangible and intangible ~|
 |**indigenous culture**|土著/本土文化|protect ~ from erosion|
 |**ethnic diversity**|族群多样性|celebrate ~|
-|**cultural authenticity**|文化真实性|balance ~ with modern adaptation[[blog.babycode](https://blog.babycode.org/2025-08-20-ielts-writing-task-2-opinion-culture-topic-specific-vocabulary-and-collocations/)]​|
+|**cultural authenticity**|文化真实性|balance ~ with modern adaptation[blog.babycode](https://blog.babycode.org/2025-08-20-ielts-writing-task-2-opinion-culture-topic-specific-vocabulary-and-collocations/)|
 |**intercultural competence**|跨文化能力|develop ~|
 |**cultural revitalization**|文化复兴|support ~ efforts|
-|**cultural continuity**|文化连续性|ensure ~ across generations[[blog.babycode](https://blog.babycode.org/2025-08-20-ielts-writing-task-2-opinion-culture-band-9-sample-analysis/)]​|
+|**cultural continuity**|文化连续性|ensure ~ across generations[blog.babycode](https://blog.babycode.org/2025-08-20-ielts-writing-task-2-opinion-culture-band-9-sample-analysis/)|
 
 ## 全球化冲击相关
 
@@ -232,7 +236,7 @@ including grammar, syntax (sentence structure), and word usage
 |**globalization effects**|全球化影响|navigate ~|
 |**cultural erosion**|文化侵蚀|prevent ~ of local traditions|
 |**Westernization**|西方化|concerns about cultural ~|
-|**cosmopolitan identity**|世界主义身份|balance local and ~ identities[[blog.babycode](https://blog.babycode.org/2025-08-20-ielts-writing-task-2-opinion-culture-topic-specific-vocabulary-and-collocations/)]​|
+|**cosmopolitan identity**|世界主义身份|balance local and ~ identities[blog.babycode](https://blog.babycode.org/2025-08-20-ielts-writing-task-2-opinion-culture-topic-specific-vocabulary-and-collocations/)|
 
 ## 融合相关
 
@@ -247,7 +251,7 @@ including grammar, syntax (sentence structure), and word usage
 
 **支持保护**: 新西兰毛利人(Māori people)通过学校教授毛利语(Māori language)和传统舞蹈 haka,成功复兴了濒危文化,现在毛利文化成为新西兰国家身份的一部分。
 
-**质疑过度强调**: 法国某些穆斯林社区(Muslim communities)因过度强调宗教文化认同,形成与主流社会隔离的飞地(enclaves),导致二代移民就业和社会融入困难。[[blog.babycode](https://blog.babycode.org/2025-01-19-ielts-writing-task-2-agree-disagree-culture-idea-bank-examples-collocations/)]​
+**质疑过度强调**: 法国某些穆斯林社区(Muslim communities)因过度强调宗教文化认同,形成与主流社会隔离的飞地(enclaves),导致二代移民就业和社会融入困难。[blog.babycode](https://blog.babycode.org/2025-01-19-ielts-writing-task-2-agree-disagree-culture-idea-bank-examples-collocations/)
 
 **平衡**: 加拿大多元文化政策(Canadian multiculturalism)既鼓励各族群保留文化传统(preserve cultural traditions),也推动所有公民学习英法双语和共同价值观(shared civic values),实现了"马赛克"式共存(mosaic coexistence)。
 
@@ -298,7 +302,7 @@ including grammar, syntax (sentence structure), and word usage
 |---|---|---|
 |**socioeconomic background**|社会经济背景|influence of ~ on opportunities|
 |**parental education level**|父母教育水平|correlation with child achievement|
-|**equal opportunities**|平等机会|lack of ~ in education[[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)]​|
+|**equal opportunities**|平等机会|lack of ~ in education[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)|
 |**social capital**|社会资本|access to networks and ~|
 |**structural inequality**|结构性不平等|address systemic ~|
 |**meritocracy**|精英制度|myth vs reality of ~|
@@ -416,7 +420,7 @@ including grammar, syntax (sentence structure), and word usage
 
 ## 现代知识获取(Modern methods)
 
-- **互联网**: 在线课程(online courses)、维基百科(Wikipedia)、YouTube 教程让知识民主化(democratize knowledge),任何人可学习。[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​
+- **互联网**: 在线课程(online courses)、维基百科(Wikipedia)、YouTube 教程让知识民主化(democratize knowledge),任何人可学习。[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)
 
 - **人工智能**: AI 可以快速筛选海量信息(vast information),辅助研究和学习。
 
@@ -441,7 +445,7 @@ including grammar, syntax (sentence structure), and word usage
 |**peer-reviewed research**|同行评审研究|rely on ~ for credibility|
 |**experiential learning**|体验式学习|gain understanding through ~|
 |**online resources**|在线资源|access ~ for instant information|
-|**knowledge democratization**|知识民主化|internet enables ~[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​|
+|**knowledge democratization**|知识民主化|internet enables ~[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)|
 |**collaborative learning**|协作学习|benefit from ~ environments|
 
 ## 知识性质
@@ -471,7 +475,7 @@ including grammar, syntax (sentence structure), and word usage
 |短语|中文|例句框架|
 |---|---|---|
 |**information overload**|信息过载|struggle with ~|
-|**digital literacy**|数字素养|develop ~ to evaluate sources[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​|
+|**digital literacy**|数字素养|develop ~ to evaluate sources[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)|
 |**misinformation**|错误信息|combat spread of ~|
 |**echo chamber**|回音室效应|social media creates ~, limiting exposure to diverse views|
 
@@ -479,7 +483,7 @@ including grammar, syntax (sentence structure), and word usage
 
 **传统方式**: 爱因斯坦(Einstein)相对论是在大学物理训练基础上,通过阅读前人文献(reading prior literature)和独立思考(independent reasoning)实现的理论突破,体现了正规教育与个人钻研结合。
 
-**现代方式**: 可汗学院(Khan Academy)免费在线视频让全球数百万人自学数学、科学,一位蒙古牧民孩子可以接受与美国学生同等质量的教育,证明互联网消除了知识获取的地理障碍(geographical barriers)。[[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)]​
+**现代方式**: 可汗学院(Khan Academy)免费在线视频让全球数百万人自学数学、科学,一位蒙古牧民孩子可以接受与美国学生同等质量的教育,证明互联网消除了知识获取的地理障碍(geographical barriers)。[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)
 
 **知识性质**: 新冠疫苗开发(COVID-19 vaccine development)依赖 mRNA 技术的累积科学知识(cumulative scientific knowledge),同时需要临床试验(clinical trials)的实证验证(empirical validation),展示了现代知识进步的协作性(collaborative nature)。
 
@@ -503,7 +507,7 @@ including grammar, syntax (sentence structure), and word usage
 
 ## 教学方法争论(Teaching methods)
 
-- **传统课堂 vs 在线学习**: 面授有师生互动(teacher-student interaction),在线学习灵活但缺乏监督(lack of supervision)。[[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)]​
+- **传统课堂 vs 在线学习**: 面授有师生互动(teacher-student interaction),在线学习灵活但缺乏监督(lack of supervision)。[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)
 
 - **标准化考试 vs 个性化评估**: 统一考试公平但可能扼杀创造力;个性化评估(personalized assessment)更全面但难以标准化。
 
@@ -516,7 +520,7 @@ including grammar, syntax (sentence structure), and word usage
 |短语|中文|例句框架|
 |---|---|---|
 |**holistic development**|全面发展|prioritize ~ over exam results|
-|**employability skills**|就业技能|equip students with ~[[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)]​|
+|**employability skills**|就业技能|equip students with ~[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)|
 |**critical thinking**|批判性思维|foster ~ through inquiry|
 |**civic education**|公民教育|integrate ~ into curriculum|
 |**social mobility**|社会流动|education as vehicle for ~|
@@ -540,11 +544,11 @@ including grammar, syntax (sentence structure), and word usage
 
 |短语|中文|例句框架|
 |---|---|---|
-|**equal access**|平等机会|ensure ~ to quality education[[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)]​|
+|**equal access**|平等机会|ensure ~ to quality education[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)|
 |**educational equity**|教育公平|address ~ gaps|
 |**inclusive education**|包容性教育|promote ~ for all learners|
-|**bridging the knowledge gap**|弥合知识差距|policies aimed at ~[[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)]​|
-|**digital divide**|数字鸿沟|overcome ~ in online learning[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​|
+|**bridging the knowledge gap**|弥合知识差距|policies aimed at ~[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)|
+|**digital divide**|数字鸿沟|overcome ~ in online learning[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)|
 
 ## 万能例子
 
@@ -552,7 +556,7 @@ including grammar, syntax (sentence structure), and word usage
 
 **全面发展**: 芬兰(Finland)取消标准化考试和排名,强调玩中学(learning through play)、减少作业,却在 PISA 测试中表现优异,证明全面发展与学术成就不矛盾。
 
-**在线学习**: 疫情期间(COVID-19 pandemic)全球学校被迫转向在线教育(shift to online education),富裕学生有设备和家长辅导,贫困学生掉队(fall behind),凸显数字鸿沟(digital divide)对教育公平的威胁。[[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)]​
+**在线学习**: 疫情期间(COVID-19 pandemic)全球学校被迫转向在线教育(shift to online education),富裕学生有设备和家长辅导,贫困学生掉队(fall behind),凸显数字鸿沟(digital divide)对教育公平的威胁。[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)
 
 ---
 
@@ -633,7 +637,7 @@ including grammar, syntax (sentence structure), and word usage
 
 ## 正面影响(Positive impacts)
 
-- **效率提升**: 自动化(automation)、AI 提高生产力(productivity),释放人类从事创造性工作。[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​
+- **效率提升**: 自动化(automation)、AI 提高生产力(productivity),释放人类从事创造性工作。[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)
 
 - **信息获取**: 互联网让知识民主化(democratize knowledge),任何人可学习、创业。
 
@@ -643,13 +647,13 @@ including grammar, syntax (sentence structure), and word usage
 
 ## 负面影响(Negative impacts)
 
-- **失业风险**: 自动化取代蓝领工作(blue-collar jobs),AI 甚至威胁白领(white-collar jobs),加剧不平等(inequality)。[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​
+- **失业风险**: 自动化取代蓝领工作(blue-collar jobs),AI 甚至威胁白领(white-collar jobs),加剧不平等(inequality)。[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)
 
 - **隐私侵犯**: 数据收集(data collection)、监控(surveillance)威胁个人隐私(personal privacy)。
 
 - **社会孤立**: 过度依赖虚拟交流(virtual communication)削弱面对面互动(face-to-face interaction),导致孤独(loneliness)。
 
-- **信息茧房**: 算法推荐(algorithm-driven recommendations)强化偏见(reinforce biases),制造回音室(echo chambers)。[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​
+- **信息茧房**: 算法推荐(algorithm-driven recommendations)强化偏见(reinforce biases),制造回音室(echo chambers)。[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)
 
 - **心理健康**: 社交媒体上瘾(social media addiction)、网络欺凌(cyberbullying)损害青少年心理。
 
@@ -659,37 +663,37 @@ including grammar, syntax (sentence structure), and word usage
 
 |短语|中文|例句框架|
 |---|---|---|
-|**productivity gains**|生产力提升|achieve ~ through automation[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​|
+|**productivity gains**|生产力提升|achieve ~ through automation[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)|
 |**information access**|信息获取|democratize ~ via internet|
 |**digital connectivity**|数字连接|enhance ~ across distances|
 |**telemedicine**|远程医疗|expand healthcare through ~|
 |**innovation acceleration**|创新加速|technology drives ~|
 |**efficiency improvements**|效率改进|realize ~ in logistics|
-|**knowledge democratization**|知识民主化|internet enables ~[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​|
+|**knowledge democratization**|知识民主化|internet enables ~[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)|
 
 ## 负面影响
 
 |短语|中文|例句框架|
 |---|---|---|
-|**job displacement**|工作替代|automation causes ~[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​|
+|**job displacement**|工作替代|automation causes ~[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)|
 |**privacy erosion**|隐私侵蚀|concern over ~ from data collection|
 |**social isolation**|社会孤立|digital devices contribute to ~|
 |**screen addiction**|屏幕成瘾|rising rates of ~ among youth|
 |**cyberbullying**|网络欺凌|combat ~ on social platforms|
-|**echo chamber effect**|回音室效应|algorithms create ~[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​|
+|**echo chamber effect**|回音室效应|algorithms create ~[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)|
 |**misinformation spread**|错误信息传播|rapid ~ on social media|
-|**digital divide**|数字鸿沟|address ~ for equitable access[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​|
+|**digital divide**|数字鸿沟|address ~ for equitable access[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)|
 |**mental health impacts**|心理健康影响|examine ~ of excessive use|
 
 ## 平衡管理
 
 |短语|中文|例句框架|
 |---|---|---|
-|**technology governance**|技术治理|establish frameworks for ~[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​|
+|**technology governance**|技术治理|establish frameworks for ~[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)|
 |**ethical AI**|伦理 AI|develop ~ principles|
-|**digital literacy**|数字素养|promote ~ education[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​|
+|**digital literacy**|数字素养|promote ~ education[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)|
 |**responsible innovation**|负责任的创新|pursue ~|
-|**workforce adaptation**|劳动力适应|support ~ programs[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​|
+|**workforce adaptation**|劳动力适应|support ~ programs[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)|
 
 ## 万能例子
 
@@ -697,7 +701,7 @@ including grammar, syntax (sentence structure), and word usage
 
 **负面**: 剑桥分析丑闻(Cambridge Analytica scandal)暴露社交媒体如何收集用户数据用于政治操纵(political manipulation),干扰选举(interfere with elections),引发全球对数据隐私(data privacy)的担忧。
 
-**平衡**: 欧盟《通用数据保护条例》(GDPR, General Data Protection Regulation)要求企业保护用户隐私,赋予用户数据控制权(data control rights),展示了通过技术治理(technology governance)平衡创新与保护的可能。[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​
+**平衡**: 欧盟《通用数据保护条例》(GDPR, General Data Protection Regulation)要求企业保护用户隐私,赋予用户数据控制权(data control rights),展示了通过技术治理(technology governance)平衡创新与保护的可能。[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)
 
 ---
 
@@ -868,7 +872,7 @@ including grammar, syntax (sentence structure), and word usage
 
 ## 政府责任(Government role)
 
-- **公共服务**: 提供教育、医疗、基础设施等公共产品(public goods),市场无法有效提供。[[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)]​
+- **公共服务**: 提供教育、医疗、基础设施等公共产品(public goods),市场无法有效提供。[trueielts](https://trueielts.vn/real-ielts-writing-task-2-topic-government-and-technology-education-sample-band-85)
 
 - **监管**: 制定法规保护消费者(consumer protection)、环境(environment)、劳工权益(labor rights),防止企业滥用(corporate abuse)。
 
@@ -945,7 +949,7 @@ including grammar, syntax (sentence structure), and word usage
 |短语|中文|例句框架|
 |---|---|---|
 |**shared responsibility**|共同责任|well-being requires ~|
-|**public-private partnership**|公私合作|develop ~ for infrastructure[[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)]​|
+|**public-private partnership**|公私合作|develop ~ for infrastructure[blog.babycode](https://blog.babycode.org/2025-08-21-ielts-writing-task-2-technology-band-8-sample-answer-analysis/)|
 |**multi-stakeholder approach**|多方利益相关者方法|adopt ~|
 |**government intervention**|政府干预|debate over extent of ~|
 |**market failures**|市场失灵|government addresses ~|

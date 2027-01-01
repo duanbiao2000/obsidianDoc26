@@ -19,6 +19,9 @@ core_concepts:
   - "Prioritization"
   - "Fluency over Accuracy (initial stage)"
   - "Strategic Simplification"
+type: note
+created: 2026-07-01
+updated: 2027-01-01
 ---
 
 # 英语口语MVP5大核心要素

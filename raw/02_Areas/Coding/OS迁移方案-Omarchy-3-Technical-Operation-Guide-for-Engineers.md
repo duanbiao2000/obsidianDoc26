@@ -1,6 +1,10 @@
 ---
 tags: [coding]
 created: 2026-04-20
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 

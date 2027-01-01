@@ -11,6 +11,9 @@ due:
 source:
 domain:
 core_concepts:
+type: journal
+created: 2026-06-17
+updated: 2027-01-01
 ---
 
 PARA 结构：按“对你意味着什么”来归档

@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: project
+created: 2026-12-28
+updated: 2027-01-01
 ---
 World’s top universities recognize distinct essay styles—**academic essays** (for coursework/research) and **personal statements/college essays** (for admissions)—each with clear “schools” or genres. Below is a breakdown of the major styles, their traits, and which institutions favor them.
 

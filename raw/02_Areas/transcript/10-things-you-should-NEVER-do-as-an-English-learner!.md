@@ -2,6 +2,11 @@
 excalidraw-plugin: parsed
 tags:
   - excalidraw
+type: note
+status: active
+created: 2026-12-30
+updated: 2027-01-01
+source: ""
 ---
 
 # 🎯 10 Things You Should NEVER Do as an English Learner

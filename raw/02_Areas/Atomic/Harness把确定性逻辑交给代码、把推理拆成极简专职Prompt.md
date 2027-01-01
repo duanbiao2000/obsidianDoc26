@@ -3,6 +3,8 @@ type: atomic
 created: 2026-08-26
 updated: 2026-08-26
 tags: [原子, domain/LLM, type/原则]
+status: active
+source: ""
 ---
 
 # Harness把确定性逻辑交给代码、把推理拆成极简专职Prompt

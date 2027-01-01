@@ -1,6 +1,10 @@
 ---
 tags: [moc, journal]
 created: 2026-06-26
+type: journal
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 # 📓 日志与反思 MOC

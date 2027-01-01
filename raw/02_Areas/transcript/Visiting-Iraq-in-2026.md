@@ -2,6 +2,11 @@
 excalidraw-plugin: parsed
 tags:
   - excalidraw
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-01
+source: ""
 ---
 # Visiting Iraq in 2026 - Exploring Baghdad with a Local 🇮🇶
 

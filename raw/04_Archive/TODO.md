@@ -1,6 +1,10 @@
 ---
 tags: []
 created: 2026-03-17
+type: archive
+status: archived
+updated: 2027-01-01
+source: ""
 ---
 
 - [ ] OFJE-614

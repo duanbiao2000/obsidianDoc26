@@ -26,6 +26,9 @@ core_concepts:
   - 循环系统 (Rotation System)
   - 失败保护 (Fail-safe)
   - 每日Dashboard与每周Review
+type: note
+created: 2026-07-21
+updated: 2027-01-01
 ---
 
 

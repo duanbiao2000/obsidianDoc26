@@ -3,6 +3,8 @@ type: atomic
 created: 2026-08-26
 updated: 2026-08-26
 tags: [原子, domain/LLM, type/机制]
+status: active
+source: ""
 ---
 
 # 学Harness须吃透四机制：控制循环、状态持久化、工具沙箱、错误自愈

@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-04-20
+type: archive
+status: archived
+updated: 2027-01-01
+source: ""
 ---
 
 **底层需求：** 理解 collocation 的系统分类，便于有针对性地学习和使用。

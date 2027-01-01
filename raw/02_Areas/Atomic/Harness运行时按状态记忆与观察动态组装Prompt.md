@@ -3,6 +3,8 @@ type: atomic
 created: 2026-08-26
 updated: 2026-08-26
 tags: [原子, domain/LLM, type/机制]
+status: active
+source: ""
 ---
 
 # Harness运行时按状态记忆与观察动态组装Prompt

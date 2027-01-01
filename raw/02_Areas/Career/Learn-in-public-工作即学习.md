@@ -8,6 +8,10 @@ status: in-progress
 rating:
 completed: false
 due:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
+source: ""
 ---
 
 ### 1. (01:16–02:22) 设计的长期价值来自“接近本质”

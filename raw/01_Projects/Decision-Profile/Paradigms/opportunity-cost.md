@@ -5,6 +5,7 @@ source: 经济学基本概念
 tags: [decision, paradigm]
 created: 2026-08-03
 status: active
+updated: 2027-01-01
 ---
 
 # 机会成本 (Opportunity Cost)

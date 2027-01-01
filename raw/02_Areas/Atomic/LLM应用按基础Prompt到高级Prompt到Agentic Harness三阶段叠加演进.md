@@ -3,6 +3,8 @@ type: atomic
 created: 2026-08-26
 updated: 2026-08-26
 tags: [原子, domain/LLM, type/阶段模型]
+status: active
+source: ""
 ---
 
 # LLM应用按基础Prompt到高级Prompt到Agentic Harness三阶段叠加演进

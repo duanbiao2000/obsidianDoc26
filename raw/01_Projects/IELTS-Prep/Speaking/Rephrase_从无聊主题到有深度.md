@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-04-22
+type: project
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 # 把"耳机"话题从无聊讲到有深度

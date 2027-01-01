@@ -3,6 +3,8 @@ type: atomic
 created: 2026-08-26
 updated: 2026-08-26
 tags: [原子, domain/LLM, type/框架]
+status: active
+source: ""
 ---
 
 # Prompt工程是微观指令设计、Agentic Harness是宏观控制外骨骼

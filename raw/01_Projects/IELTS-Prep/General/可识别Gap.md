@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-04-29
+type: project
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 先定性：这份答案整体水平在**7.0–7.5**，流畅度和词汇密度都不错，但离8.0还有几个可识别的gap。

@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 根据 Bernard Marr 的著作《Future Skills: The 20 Skills and Competencies Everyone Needs to Succeed in a Digital World》，以下是完整的 20 项技能清单 ： 
 

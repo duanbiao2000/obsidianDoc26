@@ -1,6 +1,10 @@
 ---
 tags: []
 created: 2026-02-23
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 一种**刻意设计的、适度的“认知摩擦力”**。

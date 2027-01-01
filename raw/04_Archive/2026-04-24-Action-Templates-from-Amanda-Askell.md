@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: archive
+created: 2026-04-24
+updated: 2027-01-01
 ---
 ## **TEMPLATE 1 — The "Explicit Values" Framework**
 

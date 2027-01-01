@@ -1,3 +1,11 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-01
+tags: []
+source: ""
+---
 *中高级口语最容易掉进的坑。*
 
 - **中级陷阱：** 疯狂收集地道的俚语、连读技巧、生僻的短语动词（Phrasal Verbs），觉得不用这些就不算“纯正”。

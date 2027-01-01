@@ -22,6 +22,9 @@ core_concepts:
   - 饮食作为社会基建 (Food as Social Infrastructure)
   - 反生产力哲学 (Anti-Productivity Ethos)
   - “被允许存在”的自由 (Permission to Simply Be)
+type: project
+created: 2026-06-19
+updated: 2027-01-01
 ---
 Here's a C2-level response in a mini essay style:
 

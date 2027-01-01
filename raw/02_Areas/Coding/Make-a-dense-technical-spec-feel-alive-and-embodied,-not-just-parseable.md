@@ -7,6 +7,12 @@ langr-audio:
 langr-origin:
 langr: xxx
 langr-pos: "13"
+type: note
+status: active
+created: 2026-03-20
+updated: 2027-01-01
+tags: []
+source: ""
 ---
 
 ^^^article

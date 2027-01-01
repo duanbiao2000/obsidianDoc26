@@ -17,6 +17,9 @@ due: 2026-06-06
 source:
   - https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221sIge56PyNY4nOw09CKXJqoxk8YANhagr%22%5D,%22action%22:%22open%22,%22userId%22:%22116536079807682893432%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing
 custom-width: 100
+type: note
+created: 2026-05-29
+updated: 2027-01-01
 ---
 
 在雅思口语高分标准中，**80% 的表达应该是非常自然、流利的日常口语和地道短语（Phrasal Verbs）**，而 **20% 则是精准、地道的加分词汇与概念（Less Common Lexical Items & Collocations）**。这样的文章不仅读起来极其顺畅，也非常适合用作口语积累和跟读练习。

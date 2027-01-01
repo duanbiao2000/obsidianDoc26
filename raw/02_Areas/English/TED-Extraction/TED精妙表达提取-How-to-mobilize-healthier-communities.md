@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source: https://www.ted.com/playlists/575/how_to_mobilize_healthier_communities
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 给你这场《Why social health is key to happiness and longevity》的高频精华版：key points + 洞见 + 高价值表达，全部简洁双语。
 

@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-03-27
+type: project
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 可以用这样的英文提示词，让 AI 专门**抓出**“引出下文的起始句式”（lead‑in / transition openings）：

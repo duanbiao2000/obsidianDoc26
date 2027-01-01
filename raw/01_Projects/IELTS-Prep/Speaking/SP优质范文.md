@@ -1,3 +1,11 @@
+---
+type: project
+status: active
+created: 2026-12-29
+updated: 2027-01-01
+tags: []
+source: ""
+---
 
 ## Part 2 优质范文（可迁移复用）
 

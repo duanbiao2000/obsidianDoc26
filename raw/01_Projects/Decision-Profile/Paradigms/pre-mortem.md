@@ -5,6 +5,7 @@ source: Gary Klein（1999，Harvard Business Review《Performing a Project Premo
 tags: [decision, paradigm]
 created: 2026-08-03
 status: active
+updated: 2027-01-01
 ---
 
 # 前置验尸 (Pre-mortem)

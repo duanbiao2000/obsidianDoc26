@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: note
+created: 2026-12-30
+updated: 2027-01-01
 ---
 [[听力中容易出错的词]]
 

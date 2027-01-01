@@ -8,6 +8,10 @@ status: in-progress
 rating:
 completed: false
 due:
+type: note
+created: 2026-02-04
+updated: 2027-01-01
+source: ""
 ---
 # 全栈开发feature四个阶段
 

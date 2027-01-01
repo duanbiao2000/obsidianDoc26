@@ -8,6 +8,10 @@ status: in-progress
 rating:
 completed: false
 due:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
+source: ""
 ---
 Obsidian CLI 是用于控制 Obsidian 笔记应用的命令行工具，主要有官方内置 CLI（Obsidian 1.12+ 版本）和第三方工具（如 Yakitrak/obsidian-cli）两种。sspai+1
 

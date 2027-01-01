@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source: https://roadmap.sh/linux
+type: note
+created: 2026-03-03
+updated: 2027-01-01
 ---
 - `/`: Root directory, the top level of the file system.
 - `/home`: User home directories.
@@ -25,8 +28,8 @@ source: https://roadmap.sh/linux
 
 |目录|主要用途|
 |---|---|
-|`/bin`|最基础、单用户模式下也必须可用的**核心命令**（如 `ls`、`cp`、`mv`、`bash` 等）。[[roadmap](https://roadmap.sh/linux)]​|
-|`/usr/bin`|普通用户空间的大部分应用程序，可选的、体量更多的用户程序。整体是“用户程序和数据”的一部分。[[roadmap](https://roadmap.sh/linux)]​|
+|`/bin`|最基础、单用户模式下也必须可用的**核心命令**（如 `ls`、`cp`、`mv`、`bash` 等）。[roadmap](https://roadmap.sh/linux)|
+|`/usr/bin`|普通用户空间的大部分应用程序，可选的、体量更多的用户程序。整体是“用户程序和数据”的一部分。[roadmap](https://roadmap.sh/linux)|
 
 简单理解：
 
@@ -41,7 +44,7 @@ source: https://roadmap.sh/linux
     - 比较传统的做法，早期很多发行版会在检测到 `~/bin` 存在时自动加入 PATH。
     - 常见用法：自己写的小脚本、个人工具。
 - `~/.local/bin`：
-    - 符合 XDG Base Directory 规范的“本地用户可执行文件”目录，对应数据目录 `~/.local/share` 等。[[roadmap](https://roadmap.sh/linux)]​
+    - 符合 XDG Base Directory 规范的“本地用户可执行文件”目录，对应数据目录 `~/.local/share` 等。[roadmap](https://roadmap.sh/linux)
     - 很多现代发行版默认把 `~/.local/bin` 加入 PATH，用来放用户级安装的程序（比如 `pip install --user`、某些工具的本地安装）。
 
 对你来说可以这么用：

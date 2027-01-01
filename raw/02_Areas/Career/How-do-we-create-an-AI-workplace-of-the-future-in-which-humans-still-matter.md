@@ -1,6 +1,10 @@
 ---
 tags: [career]
 created: 2026-04-25
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 How do we create an AI workplace of the future in which humans still matter?

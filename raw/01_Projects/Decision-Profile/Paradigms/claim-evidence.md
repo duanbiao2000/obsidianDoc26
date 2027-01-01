@@ -5,6 +5,7 @@ source: 库内 [[批判性思维]] · [[Critical thinking]]
 tags: [decision, paradigm]
 created: 2026-08-03
 status: active
+updated: 2027-01-01
 ---
 
 # 批判性检验 (Claim vs Evidence)

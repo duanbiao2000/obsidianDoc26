@@ -23,6 +23,9 @@ core_concepts:
   - 批判性思维展示 (Critical Thinking)
   - 自然互动策略 (Natural Interaction)
   - 思维过程可视化 (Process over Outcome)
+type: project
+created: 2026-06-19
+updated: 2027-01-01
 ---
 
  雅思口语Part 3实用表达库

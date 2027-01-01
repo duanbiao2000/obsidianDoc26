@@ -7,6 +7,9 @@ created: 2026-03-20
 description: "Build a nano Claude Code-like agent from 0 to 1, one mechanism at a time"
 tags:
   - "clippings"
+type: project
+status: active
+updated: 2027-01-01
 ---
 Build a nano Claude Code-like agent from 0 to 1, one mechanism at a time
 

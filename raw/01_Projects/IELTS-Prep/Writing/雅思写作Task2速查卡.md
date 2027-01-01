@@ -14,6 +14,9 @@ rating: 6.0-8.0+
 completed: true
 due:
 source: 基于《雅思写作Task2高级句型库.md》精简版
+type: project
+created: 2026-03-07
+updated: 2027-01-01
 ---
 
 # 雅思写作Task2速查卡

@@ -1,6 +1,10 @@
 ---
 tags: []
 created: 2026-03-22
+type: archive
+status: archived
+updated: 2027-01-01
+source: ""
 ---
 
 - [ ] 测试笔记：这是一个测试 — 2026-03-22 18:25

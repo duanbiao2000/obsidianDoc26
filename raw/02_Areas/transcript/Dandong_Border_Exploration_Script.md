@@ -1,6 +1,10 @@
 ---
 tags: []
 created: 2026-03-07
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 # China-North Korea Border: A Gaze Across the Yalu River

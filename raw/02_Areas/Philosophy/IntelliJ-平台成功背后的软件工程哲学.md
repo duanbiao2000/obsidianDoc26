@@ -9,9 +9,12 @@ rating:
 completed: false
 due:
 source:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 
-![[youtube1](https://www.youtube.com/watch?v=Kourq_Lz03U)]​
+![youtube1](https://www.youtube.com/watch?v=Kourq_Lz03U)
 # IntelliJ 平台成功背后的软件工程哲学
 
 > **说明**：以下内容完整保留了原文的“负载事实”、“负载类比”与“负载行动步骤”。在此基础上，我增加了结构化标题，并针对每一部分添加了 MIT 博士级别的深度技术与管理学评注，旨在揭示这些实践背后的第一性原理。

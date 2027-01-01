@@ -8,6 +8,8 @@ stakes: {{high|medium|low}}
 confidence: {{0-5}}
 paradigms_used:
   - {{范式名}}
+tags: []
+source: ""
 ---
 
 # {{YYYY-MM-DD}} 决策：{{主题}}

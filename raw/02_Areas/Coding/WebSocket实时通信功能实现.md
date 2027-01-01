@@ -21,6 +21,8 @@ stakeholders:
   - qa-team
 estimated_hours: 40
 actual_hours: 52
+updated: 2027-01-01
+source: ""
 ---
 
 # WebSocket 实时通信功能实现

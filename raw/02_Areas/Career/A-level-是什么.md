@@ -22,6 +22,9 @@ core_concepts:
   - 考试局 (Exam Boards)
   - 真题导向学习
 excalidraw-plugin: parsed
+type: note
+created: 2026-06-19
+updated: 2027-01-01
 ---
 
 

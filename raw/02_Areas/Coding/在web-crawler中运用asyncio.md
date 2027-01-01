@@ -1,6 +1,10 @@
 ---
 tags: []
 created: 2026-02-19
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 在 web crawler 里用 `asyncio` 的核心思路就是：**把大量 I/O 请求（HTTP 请求、解析队列等）变成协程并发执行**，典型组合是 `asyncio + aiohttp`。 [scrapingbee](https://www.scrapingbee.com/blog/async-scraping-in-python/)

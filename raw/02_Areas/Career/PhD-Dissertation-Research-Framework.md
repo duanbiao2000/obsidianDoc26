@@ -1,6 +1,10 @@
 ---
 tags: []
 created: 2026-03-09
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 # PhD Dissertation Research Framework

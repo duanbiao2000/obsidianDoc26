@@ -1,3 +1,11 @@
+---
+type: note
+status: active
+created: 2026-12-31
+updated: 2027-01-01
+tags: []
+source: ""
+---
 # Agentic Architecture：智能体 Harness 的状态机设计与控制循环模式
 
 ---

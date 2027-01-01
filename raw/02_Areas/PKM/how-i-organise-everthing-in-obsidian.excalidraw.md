@@ -8,6 +8,11 @@ related:
   - "[[生产力系统构建.excalidraw]]"
   - "[[raw/02_Areas/PKM/物理笔记本-+-Markdown-笔记-+-极简数字工具]]"
   - "[[当下该做的事_控制杂念是修行]]"
+type: note
+status: active
+created: 2026-12-31
+updated: 2027-01-01
+source: ""
 ---
 ==⚠  Switch to EXCALIDRAW VIEW in the MORE OPTIONS menu of this document. ⚠== You can decompress Drawing data with the command palette: 'Decompress current Excalidraw file'. For more info check in plugin settings under 'Saving'
 

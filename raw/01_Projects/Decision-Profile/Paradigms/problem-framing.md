@@ -5,6 +5,7 @@ source: 库内 [[问题定义能力]] · [[提出好问题]]
 tags: [decision, paradigm]
 created: 2026-08-03
 status: active
+updated: 2027-01-01
 ---
 
 # 问题定义 (Problem Framing)

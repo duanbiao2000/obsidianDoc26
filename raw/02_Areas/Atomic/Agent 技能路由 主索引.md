@@ -3,6 +3,8 @@ type: MOC
 created: 2026-08-26
 updated: 2026-08-26
 tags: [MOC, domain/Agent技能路由]
+status: active
+source: ""
 ---
 
 # 主索引 · Agent 技能路由 ｜ 笔记④

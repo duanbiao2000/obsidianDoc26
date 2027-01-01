@@ -3,6 +3,8 @@ type: paradigm-backlog
 tags: [decision, paradigm, backlog]
 created: 2026-08-03
 updated: 2026-08-03
+status: active
+source: ""
 ---
 
 # 外部高手范式库 · 扩容候选清单

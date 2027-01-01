@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-04-28
+type: project
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 Okay, here is an IELTS Speaking Part 2 response aiming for a Band 7.5+ standard, based on the prompt "Describe a problem in your community that you would like to solve," incorporating the idea of dealing with setbacks, trade-offs, and compromise.

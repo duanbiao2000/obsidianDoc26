@@ -11,6 +11,10 @@ due:
 excalidraw-plugin: parsed
 related:
   - "[[Youtube提取提示词持续增强]]"
+type: note
+created: 2026-12-30
+updated: 2027-01-01
+source: ""
 ---
 
 指两层：你得 **知道自己在干嘛**，也得 **知道怎么跟模型说清楚**。这两块任何一边弱了，AI 写出来的代码都很容易埋雷。

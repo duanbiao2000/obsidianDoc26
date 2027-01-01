@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-04-29
+type: project
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 底层需求：通过对比示例，直观感受雅思口语评分维度的实质差异，而非背规则。

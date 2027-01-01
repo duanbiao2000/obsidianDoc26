@@ -8,6 +8,10 @@ status: in-progress
 rating:
 completed: false
 due:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
+source: ""
 ---
 你的底层需求是：**了解 Odin 作为编程语言的定位、特点和实际应用价值**。
 

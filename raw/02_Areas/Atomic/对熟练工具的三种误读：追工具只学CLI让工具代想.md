@@ -3,6 +3,8 @@ type: atomic
 created: 2026-08-26
 updated: 2026-08-26
 tags: [原子, domain/基础工具, type/原则]
+status: active
+source: ""
 ---
 
 # 对熟练工具的三种误读：追工具只学CLI让工具代想

@@ -1,6 +1,10 @@
 ---
 tags: [pkm]
 created: 2026-04-20
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 这是MBTI/荣格心理学里的**认知功能（Cognitive Functions）**，本质是描述大脑处理信息的方式。

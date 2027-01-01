@@ -10,6 +10,9 @@ due:
 source:
 domain:
 core_concepts:
+type: note
+created: 2026-07-30
+updated: 2027-01-01
 ---
 建议你在 **WSL2 的项目目录**中先用 **Claude Code 插件方式**安装 ECC；它最简单，也最适合先试用。**不要同时执行插件安装和全量脚本安装**，否则 skills、hooks、commands 可能重复加载。 [github](https://github.com/affaan-m/ECC/discussions/2015)
 

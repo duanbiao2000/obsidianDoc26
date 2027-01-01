@@ -1,6 +1,10 @@
 ---
 tags: []
 created: 2026-04-20
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 **底层需求：** 理解两种精英英语的底层文化逻辑，知道在什么场景用哪套。

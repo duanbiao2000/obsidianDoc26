@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 
 芬兰的**官方框架**里，更常见的不是“20个技能模块”这个固定说法，而是“生涯管理技能（Career Management Skills, CMS）”和“终身生涯指导（Lifelong Guidance）”体系下的一组能力领域。芬兰国家层面的框架明确指出，它的作用是帮助人们在不断变化的学习与工作环境中，做出对教育和职业的知情决策 。peda+1
@@ -29,7 +32,7 @@ source:
 - 规划能力：制定短期和长期计划，持续调整目标 。valtioneuvosto+1
 - 变化适应能力：应对转学、转岗、失业或重新学习等转衔情境 。journals.sagepub+1
 - 行动与执行能力：把计划变成行动，申请、沟通、面试、完成任务 。peda+1
-- 关系与协作能力：在学习、指导和工作环境中与他人合作 。[[journals.sagepub](https://journals.sagepub.com/doi/10.1177/2158244020968778)]​
+- 关系与协作能力：在学习、指导和工作环境中与他人合作 。[journals.sagepub](https://journals.sagepub.com/doi/10.1177/2158244020968778)
 - 终身学习意识：把职业发展视为持续过程，而不是一次性选择 。cedefop.europa+1
 
 ## 你提到的“20个模块”如何对应

@@ -1,6 +1,10 @@
 ---
 tags: [english]
 created: 2026-03-13
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 # 实用英文语块（原文例句+音标+同义词/替换用法）

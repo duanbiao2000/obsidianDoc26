@@ -3,6 +3,8 @@ type: atomic
 created: 2026-08-26
 updated: 2026-08-26
 tags: [原子, domain/Agent技能路由, type/原则]
+status: active
+source: ""
 ---
 
 # Agent 应按触发条件动态路由到最匹配的技能画像

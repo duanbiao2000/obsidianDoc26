@@ -14,6 +14,9 @@ rating: 6.5+
 completed: true
 due:
 source: 基于《雅思口语Part3实用表达库.md》精简版
+type: project
+created: 2026-03-07
+updated: 2027-01-01
 ---
 
 # 雅思口语Part3速查卡

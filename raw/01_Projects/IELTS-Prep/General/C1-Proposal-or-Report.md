@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-04-07
+type: project
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 下面是这段视频里真正“承重”的结论、比喻和可操作步骤，只保留对你写 C1 Proposal/Report 最关键的内容。

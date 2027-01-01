@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-04-18
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 **本质：ESL学习者用语法正确的句子，但缺少英语的"缓冲层"，听起来像在下命令或质问。**

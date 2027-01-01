@@ -10,6 +10,9 @@ rating:
 completed: false
 due:
 source:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 "Steel-manned" 是一个固定搭配，意为“以最强、最合理的版本来陈述对方观点”，即对对方的论点进行最有力、最严谨的重构，而非简单地反驳其薄弱之处。
 在这个句子中，“Steel-manned core thesis”指的是一种经过强化后的核心论点，即不是攻击原论点中最容易被驳倒的部分，而是将其提升到最具说服力和逻辑严密性的状态。

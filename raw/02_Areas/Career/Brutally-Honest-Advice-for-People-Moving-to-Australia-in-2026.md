@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 
 ![- YouTube](https://www.youtube.com/watch?v=eNg97yY2TJA)

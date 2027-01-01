@@ -1,6 +1,10 @@
 ---
 tags: []
 created: 2026-03-07
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 <https://claude.ai/share/91563095-933d-47cb-a348-4ecd743bde35>

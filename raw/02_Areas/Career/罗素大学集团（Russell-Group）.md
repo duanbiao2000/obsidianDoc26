@@ -1,6 +1,10 @@
 ---
 tags: [career]
 created: 2026-05-28
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 ### 🏰 罗素集团（Russell Group）“学术城堡”超级记忆系统

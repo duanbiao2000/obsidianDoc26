@@ -1,6 +1,10 @@
 ---
 tags: []
 created: 2026-03-07
+type: archive
+status: archived
+updated: 2027-01-01
+source: ""
 ---
 
 “rationale”在句中意为“理由”或“依据”，指行为或决策背后的逻辑基础。

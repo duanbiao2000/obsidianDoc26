@@ -20,6 +20,9 @@ core_concepts:
   - 公开场合练习 (Public Practice)
   - 克服语言焦虑 (Overcoming Language Anxiety)
   - 反馈驱动学习 (Feedback-driven Learning)
+type: note
+created: 2026-06-19
+updated: 2027-01-01
 ---
 公开场合练习	Practice in public places	"he'll go to some public place and just see if he can find some foreigners and practice the language with them."
 

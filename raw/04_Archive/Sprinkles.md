@@ -1,6 +1,10 @@
 ---
 tags: []
 created: 2026-04-29
+type: archive
+status: archived
+updated: 2027-01-01
+source: ""
 ---
 
 Pasted image 20260429141555.png

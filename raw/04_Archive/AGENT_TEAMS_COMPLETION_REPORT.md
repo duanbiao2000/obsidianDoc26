@@ -1,6 +1,10 @@
 ---
 tags: []
 created: 2026-03-07
+type: archive
+status: archived
+updated: 2027-01-01
+source: ""
 ---
 
 # Agent Teams 技能 - 完成报告

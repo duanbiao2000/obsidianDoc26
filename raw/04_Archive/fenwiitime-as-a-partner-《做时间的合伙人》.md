@@ -8,6 +8,9 @@ created: 2026-03-23
 description: "《做时间的合伙人》. Contribute to fenwii/time-as-a-partner development by creating an account on GitHub."
 tags:
   - "clippings"
+type: archive
+status: archived
+updated: 2027-01-01
 ---
 ## 《做时间的合伙人》卷六
 

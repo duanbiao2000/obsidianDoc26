@@ -3,6 +3,11 @@ type: style-analysis
 work: Halt and Catch Fire
 topic: dialogue / subtext / tone
 use: taste | writing-reference | close-watching
+status: archived
+created: 2026-12-31
+updated: 2027-01-01
+tags: []
+source: ""
 ---
 
 ### Halt and Catch Fire 对白美学：潜台词机制、语言指纹与戏剧工程

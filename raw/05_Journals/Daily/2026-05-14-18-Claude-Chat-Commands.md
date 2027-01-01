@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: journal
+created: 2026-05-14
+updated: 2027-01-01
 ---
 18 Claude Chat Commands
 

@@ -8,6 +8,10 @@ status: in-progress
 rating:
 completed: false
 due:
+type: archive
+created: 2026-12-28
+updated: 2027-01-01
+source: ""
 ---
 <http://github.com/openai/openai-cookbook/blob/main/images/2.2_model_evolution.png>
 

@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 ![](https://www.youtube.com/watch?v=UhRGHr7pgnU)
 # 作者高级表达（附**原句+释义**）

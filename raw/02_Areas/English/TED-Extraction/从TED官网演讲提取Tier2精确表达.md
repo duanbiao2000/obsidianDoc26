@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source: https://www.ted.com/talks
+type: note
+created: 2026-12-30
+updated: 2027-01-01
 ---
 
 ## 重新定义三级体系
@@ -116,11 +119,11 @@ If NO to both → likely Tier 3, exclude or flag ⚠️
 
 要我用之前那五条深化后的观点，跑一遍这套提示词，演示实际的 Tier 2 提取结果吗？
 
-先按你当前时间点附近这一段（大约 06:4x–10:0x）提取 **substantial / tier 2** 级表达，可直接当雅思高分词组用。​
+先按你当前时间点附近这一段（大约 06:4x–10:0x）提取 **substantial / tier 2** 级表达，可直接当雅思高分词组用。
 
 ## 一、含 substantial 意味（“内容扎实 / 影响可观 / 变化巨大”）
 
-这一段没出现单词 substantial，但有不少语义上等价、可以在作文中替换 substantial 的表达：​
+这一段没出现单词 substantial，但有不少语义上等价、可以在作文中替换 substantial 的表达：
 
 - powerful content 强有力的内容。
 - dynamic and vibrant content 动态、有活力的内容。
@@ -131,7 +134,7 @@ If NO to both → likely Tier 3, exclude or flag ⚠️
 
 ## 二、典型 tier 2 词汇与短语（当前时间段）
 
-从 06:44 开始往后几分钟里，比基础词更抽象、跨学科、适合雅思高分的 tier 2 表达有：​
+从 06:44 开始往后几分钟里，比基础词更抽象、跨学科、适合雅思高分的 tier 2 表达有：
 
 - abbreviated but powerful content 精简但有力量的内容。
 - dynamic and vibrant 生动而有活力的。
@@ -240,37 +243,37 @@ If NO to both → likely Tier 3, exclude or flag ⚠️
 
 ***
 
-从大约 10:07–14:15 这一段里，适合雅思高分的 tier 2 表达可以按你之前的格式列成：​​
+从大约 10:07–14:15 这一段里，适合雅思高分的 tier 2 表达可以按你之前的格式列成：
 
-- a feeling of exceptionalism 一种“自我例外”的感觉。​
-- we’re at a discontinuity 我们正处在一个（历史）不连续点上。​
-- a new world with no precedent 一个前所未有的新世界。​
-- a super assistant or an apex predator 超级助手还是顶级掠食者。​
-- all change and disruption brings with it a painful transition 一切变革与冲击都会带来痛苦的过渡期。​
-- tens of thousands of years of human history 几万年的人类历史。​
-- one undeniable trend 一个不可否认的趋势。​
-- a singularity, an intelligence explosion 奇点、智能爆炸。​
-- a curve of rapidly accelerating job creation 就业创造快速加速的曲线。​
-- a “job singularity” 就业奇点。​
-- a Cambrian explosion of new job families 新职业门类的“寒武纪大爆发”。​
-- across every imaginable field 蔓延到所有可以想象的领域。​
-- gives them a world‑class staff 赋予他们一个世界级的“员工团队”。​
-- a flurry of new entrepreneurial activity 大量涌现的新创业活动。​
-- micro‑corporations, solo institutions and single‑person unicorns 微型公司、个人机构和“一人独角兽”。​
-- not very far from (becoming reality) 距离成为现实已经不远。​
-- a defining feature 一个决定性特征。​
-- won’t look like real work 看起来不像“真正的工作”。​
-- would have looked like leisure (to our predecessors) 在我们的前人看来更像是休闲。​
-- the predictions around “technological unemployment” 关于“技术性失业”的各种预测。​
-- a potential job doom‑and‑gloom scenario 潜在的就业末日 / 极度悲观情景。​
-- being hyper vigilant about threats to our survival 对生存威胁高度警惕。​
-- a key part of our survival mechanism 我们生存机制中的关键一环。​
-- a key part of evolution, what makes us human 也是进化与“人之所以为人”的关键部分。​
-- future‑proofed jobs 抗未来冲击的工作 / 不易被淘汰的工作。​
-- take predictions about future job disruption seriously 严肃看待关于未来岗位动荡的预测。​
-- something you feel very passionately about 你真正充满热情的事情。​
+- a feeling of exceptionalism 一种“自我例外”的感觉。
+- we’re at a discontinuity 我们正处在一个（历史）不连续点上。
+- a new world with no precedent 一个前所未有的新世界。
+- a super assistant or an apex predator 超级助手还是顶级掠食者。
+- all change and disruption brings with it a painful transition 一切变革与冲击都会带来痛苦的过渡期。
+- tens of thousands of years of human history 几万年的人类历史。
+- one undeniable trend 一个不可否认的趋势。
+- a singularity, an intelligence explosion 奇点、智能爆炸。
+- a curve of rapidly accelerating job creation 就业创造快速加速的曲线。
+- a “job singularity” 就业奇点。
+- a Cambrian explosion of new job families 新职业门类的“寒武纪大爆发”。
+- across every imaginable field 蔓延到所有可以想象的领域。
+- gives them a world‑class staff 赋予他们一个世界级的“员工团队”。
+- a flurry of new entrepreneurial activity 大量涌现的新创业活动。
+- micro‑corporations, solo institutions and single‑person unicorns 微型公司、个人机构和“一人独角兽”。
+- not very far from (becoming reality) 距离成为现实已经不远。
+- a defining feature 一个决定性特征。
+- won’t look like real work 看起来不像“真正的工作”。
+- would have looked like leisure (to our predecessors) 在我们的前人看来更像是休闲。
+- the predictions around “technological unemployment” 关于“技术性失业”的各种预测。
+- a potential job doom‑and‑gloom scenario 潜在的就业末日 / 极度悲观情景。
+- being hyper vigilant about threats to our survival 对生存威胁高度警惕。
+- a key part of our survival mechanism 我们生存机制中的关键一环。
+- a key part of evolution, what makes us human 也是进化与“人之所以为人”的关键部分。
+- future‑proofed jobs 抗未来冲击的工作 / 不易被淘汰的工作。
+- take predictions about future job disruption seriously 严肃看待关于未来岗位动荡的预测。
+- something you feel very passionately about 你真正充满热情的事情。
 
-从这整场演讲里，适合雅思高分、比基础词更抽象和跨学科的 tier 2 表达可以整理成下面这些：​[[ted](https://www.ted.com/talks/akram_awad_will_ai_make_humans_useless)]​
+从这整场演讲里，适合雅思高分、比基础词更抽象和跨学科的 tier 2 表达可以整理成下面这些：[ted](https://www.ted.com/talks/akram_awad_will_ai_make_humans_useless)
 
 - an unfolding reality 正在展开的现实。
 - a purpose crisis 目的感危机。
@@ -328,7 +331,7 @@ If NO to both → likely Tier 3, exclude or flag ⚠️
 - testing our technology and testing our imagination 同时考验我们的技术与想象力。
 - rediscover purpose, redefine value, reclaim the very essence of what it means to be human 重新发现目的、重定义价值、重新夺回身为人类的本质。
 
-从这场演讲里整体看，适合雅思高分、比基础词更抽象和跨学科的 tier 2 表达可以先给你一批通用的（你如果需要我再按时间段细分）：[[ted](https://www.ted.com/talks/llion_jones_how_competition_is_stifling_ai_breakthroughs?subtitle=en)]​
+从这场演讲里整体看，适合雅思高分、比基础词更抽象和跨学科的 tier 2 表达可以先给你一批通用的（你如果需要我再按时间段细分）：[ted](https://www.ted.com/talks/llion_jones_how_competition_is_stifling_ai_breakthroughs?subtitle=en)
 
 - state‑of‑the‑art artificial intelligence 最先进的人工智能。
 - an organic, bottom‑up kind of project 自下而上的有机项目形态。
@@ -362,7 +365,7 @@ If NO to both → likely Tier 3, exclude or flag ⚠️
 - turn up the explore dial 调高“探索”的刻度。
 - openly share what we find 公开分享我们的发现。
 
-下面这批 Tier 2 表达都来自这场 TED 演讲 “3 possible futures for AI — which will we choose?”（Alvin W. Graylin & Manoush Zomorodi）。[[ted](https://www.ted.com/talks/alvin_w_graylin_manoush_zomorodi_3_possible_futures_for_ai_which_will_we_choose?subtitle=en)]​
+下面这批 Tier 2 表达都来自这场 TED 演讲 “3 possible futures for AI — which will we choose?”（Alvin W. Graylin & Manoush Zomorodi）。[ted](https://www.ted.com/talks/alvin_w_graylin_manoush_zomorodi_3_possible_futures_for_ai_which_will_we_choose?subtitle=en)
 
 ## 抽象/宏观类表达
 
@@ -542,7 +545,7 @@ If NO to both → likely Tier 3, exclude or flag ⚠️
 - the reality is, the more you use it, the more you understand how powerful they are
 事实是你用得越多，就越能体会到它的强大。
 
-下面是上一轮提取的 substantial verbs 型关键表达，每一项后面都加上对应中文翻译，方便你做双语卡片。[[ted](https://www.ted.com/talks/alvin_w_graylin_manoush_zomorodi_3_possible_futures_for_ai_which_will_we_choose?subtitle=en)]​
+下面是上一轮提取的 substantial verbs 型关键表达，每一项后面都加上对应中文翻译，方便你做双语卡片。[ted](https://www.ted.com/talks/alvin_w_graylin_manoush_zomorodi_3_possible_futures_for_ai_which_will_we_choose?subtitle=en)
 
 ---
 
@@ -765,7 +768,7 @@ If NO to both → likely Tier 3, exclude or flag ⚠️
 - fail to use it and fail to understand it
 不去使用它，也就无法真正理解它
 
-下面是刚才从《How to stop AI from killing your critical thinking》里提取的 substantial verbs / verb-phrases，每条都配上对应中文翻译，方便你做双语卡片或语义骨架标注。[[ted](https://www.ted.com/talks/advait_sarkar_how_to_stop_ai_from_killing_your_critical_thinking)]​
+下面是刚才从《How to stop AI from killing your critical thinking》里提取的 substantial verbs / verb-phrases，每条都配上对应中文翻译，方便你做双语卡片或语义骨架标注。[ted](https://www.ted.com/talks/advait_sarkar_how_to_stop_ai_from_killing_your_critical_thinking)
 
 ---
 
@@ -1178,7 +1181,7 @@ If NO to both → likely Tier 3, exclude or flag ⚠️
 
 如果你接下来想做雅思/托福写作用，我可以从这些里挑一批最“可迁移”的表达，按 Problem–Cause–Solution 或 Advantage–Disadvantage 结构帮你组句
 
-下面整理这场《How to stop AI from killing your critical thinking》的核心“洞见”，每条给出中英双语，方便你直接拿来做 argument skeleton 或课堂讲解。[[ted](https://www.ted.com/talks/advait_sarkar_how_to_stop_ai_from_killing_your_critical_thinking)]​
+下面整理这场《How to stop AI from killing your critical thinking》的核心“洞见”，每条给出中英双语，方便你直接拿来做 argument skeleton 或课堂讲解。[ted](https://www.ted.com/talks/advait_sarkar_how_to_stop_ai_from_killing_your_critical_thinking)
 
 ---
 
@@ -1257,7 +1260,7 @@ If NO to both → likely Tier 3, exclude or flag ⚠️
 - Insight: We are at a critical juncture where we must choose: do we build AI that thinks for us, or AI that makes us think better?
 - 洞见：我们正处在一个关键路口，必须做出选择：到底是打造一种替我们思考的 AI，还是打造一种让我们思考得更好的 AI？
 
-下面基于这场《Why AI is our ultimate test and greatest invitation》的英文 transcript，给你分三块：**Key points（论点）+ Insights（洞见）+ substantial / Tier 2 表达**，全部中英双语，方便你做 skeleton 和表达库。[[ted](https://www.ted.com/talks/tristan_harris_why_ai_is_our_ultimate_test_and_greatest_invitation)]​
+下面基于这场《Why AI is our ultimate test and greatest invitation》的英文 transcript，给你分三块：**Key points（论点）+ Insights（洞见）+ substantial / Tier 2 表达**，全部中英双语，方便你做 skeleton 和表达库。[ted](https://www.ted.com/talks/tristan_harris_why_ai_is_our_ultimate_test_and_greatest_invitation)
 
 ---
 
@@ -1477,7 +1480,7 @@ If NO to both → likely Tier 3, exclude or flag ⚠️
 - step into our technological maturity
     迈入技术成熟的阶段
 
-下面是这场《Can big tech and privacy coexist?》的“高频精华版”：先挑出最核心的论点/洞见，再给一批最值得记的表达。每条只保留最有信息量的一句话。[[ted](https://www.ted.com/talks/carole_cadwalladr_and_chris_anderson_can_big_tech_and_privacy_coexist)]​
+下面是这场《Can big tech and privacy coexist?》的“高频精华版”：先挑出最核心的论点/洞见，再给一批最值得记的表达。每条只保留最有信息量的一句话。[ted](https://www.ted.com/talks/carole_cadwalladr_and_chris_anderson_can_big_tech_and_privacy_coexist)
 
 ---
 

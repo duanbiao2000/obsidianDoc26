@@ -10,6 +10,9 @@ due:
 source:
 domain:
 core_concepts:
+type: project
+created: 2026-08-29
+updated: 2027-01-01
 ---
 AP English 和 IELTS 都考“用英语理解与表达”，但服务的目标完全不同：**AP English 是美国高中大学先修的英语学术课程考试**，**IELTS 是面向留学、移民或职业场景的英语能力证明考试**。对你而言，IELTS 更直接训练真实英文输出；AP English，尤其是 AP Lang，则更适合升级论证写作与修辞阅读能力。 [ielts](https://ielts.org/take-a-test/test-types/ielts-academic-test)
 

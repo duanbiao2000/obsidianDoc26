@@ -5,6 +5,7 @@ source: 库内 [[精力管理]] · [[2026-07-12-第四代时间管理]]
 tags: [decision, paradigm]
 created: 2026-08-03
 status: active
+updated: 2027-01-01
 ---
 
 # 精力状态检查 (Energy Check)

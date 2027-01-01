@@ -1,6 +1,10 @@
 ---
 tags: []
 created: 2026-02-11
+type: archive
+status: archived
+updated: 2027-01-01
+source: ""
 ---
 
 And secondly we found that we had to appoint a leader to stop us pulling in different directions and falling apart.

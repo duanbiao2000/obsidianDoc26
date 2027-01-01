@@ -11,6 +11,9 @@ due:
 source:
 domain:
 core_concepts:
+type: journal
+created: 2026-06-18
+updated: 2027-01-01
 ---
 
 一个 OKF bundle 本质上就是「一整个知识领域的 Markdown 概念文件目录」，每个概念一个文件，前面有 YAML frontmatter，后面是人能读的正文。 [suganthan](https://suganthan.com/okf/)

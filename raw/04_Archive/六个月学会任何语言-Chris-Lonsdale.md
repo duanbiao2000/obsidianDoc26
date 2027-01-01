@@ -10,6 +10,9 @@ completed: false
 due:
 source:
 excalidraw-plugin: parsed
+type: archive
+created: 2026-12-31
+updated: 2027-01-01
 ---
 
 ## **演讲主题**：6个月学会任何语言（Chris Lonsdale TEDx）

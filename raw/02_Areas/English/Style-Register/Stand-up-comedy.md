@@ -1,6 +1,10 @@
 ---
 tags: [english]
 created: 2026-04-13
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 **Stand-up comedy** — 最标准的表达

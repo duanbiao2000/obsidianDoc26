@@ -19,6 +19,9 @@ core_concepts:
   - 承重墙逻辑 (Load-bearing vs. Decorative)
   - 双端校验 (Understanding depth check)
   - 证伪思维 (Falsification)
+type: note
+created: 2026-06-19
+updated: 2027-01-01
 ---
 **开场句（定锚）**
 

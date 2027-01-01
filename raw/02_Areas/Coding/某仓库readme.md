@@ -8,6 +8,10 @@ status: in-progress
 rating:
 completed: false
 due:
+type: note
+created: 2026-02-03
+updated: 2027-01-01
+source: ""
 ---
 
 # AGENT.md

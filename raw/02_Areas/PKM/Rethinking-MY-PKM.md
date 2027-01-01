@@ -9,13 +9,16 @@ rating:
 completed: false
 due:
 source:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 #prompt-engineering 
 ## 精度压缩
 >Compress to one sentence a 5-year-old can understand, then one a PhD would respect.  
 
 #Example
-For a 5‑year‑old: This video shows a man making a huge notebook on his computer so he can always find his ideas, stories, and memories when he needs them.​  
+For a 5‑year‑old: This video shows a man making a huge notebook on his computer so he can always find his ideas, stories, and memories when he needs them.  
 For a PhD: This talk presents a visually oriented, ontology‑driven personal knowledge management system in Obsidian that integrates typed links, LATCH‑based multi‑axis indexing, and templated note structures to optimize long‑term findability, context‑rich retrieval, and incremental refactoring of heterogeneous legacy knowledge artifacts.
 
 

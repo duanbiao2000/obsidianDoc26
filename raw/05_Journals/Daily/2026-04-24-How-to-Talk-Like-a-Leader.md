@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: journal
+created: 2026-04-24
+updated: 2027-01-01
 ---
 
 ## **MAIN THESIS**

@@ -5,6 +5,7 @@ source: 扑克 / 风投传统；Annie Duke《Thinking in Bets》；库内 [[高�
 tags: [decision, paradigm]
 created: 2026-08-03
 status: active
+updated: 2027-01-01
 ---
 
 # 赔率思维 / 期望值 (Expected Value)

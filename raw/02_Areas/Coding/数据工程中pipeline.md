@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 1. **定义**：Pipeline 是一系列自动化的数据处理步骤，从原始数据源到最终数据仓库的完整流程。
 2. **核心示例**（电商订单数据管道）：

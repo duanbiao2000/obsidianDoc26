@@ -19,6 +19,9 @@ core_concepts:
   - 认知主权 (Cognitive Sovereignty)
   - 负担 vs. 能力 (Burden vs. Faculty)
   - 安静的威权主义 (Quiet Authoritarianism)
+type: project
+created: 2026-06-19
+updated: 2027-01-01
 ---
 To describe modern society's relationship with technology as one of "dependence" is to choose a word that sounds like a criticism while sidestepping the harder question: dependence on what, exactly, and at what cost? I consider this development unambiguously negative — not because technology has failed to deliver convenience, but because the specific form this dependence has taken involves a quiet, almost invisible **transfer of agency** from human beings to systems they neither understand nor control.
 

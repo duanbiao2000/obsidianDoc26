@@ -8,6 +8,10 @@ status: in-progress
 rating:
 completed: false
 due:
+type: archive
+created: 2026-12-28
+updated: 2027-01-01
+source: ""
 ---
 # grep.app 使用策略：代码搜索的艺术与实践
 

@@ -1,3 +1,11 @@
+---
+type: project
+status: active
+created: 2026-12-28
+updated: 2027-01-01
+tags: []
+source: ""
+---
 # Manim 功能讲解 PPT 完整方案
 ## 20页 · 零废页 · 每页一个核心主题 · 进阶内容20%
 

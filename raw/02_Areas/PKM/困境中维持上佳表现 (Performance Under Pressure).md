@@ -10,6 +10,9 @@ due:
 source:
 domain:
 core_concepts:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
 ---
 ![[Browse (1 of 42 cards selected)_25-05-08_13-16_0.png]]
 

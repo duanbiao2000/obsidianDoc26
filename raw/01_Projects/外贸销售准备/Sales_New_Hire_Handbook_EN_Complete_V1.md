@@ -6,6 +6,11 @@ export_date: 2026-11-12
 source_content_pages: 269
 reference_pdf_pages: 273
 status: "PDF-derived structured export; not original Markdown source"
+type: project
+created: 2026-12-29
+updated: 2027-01-01
+tags: []
+source: ""
 ---
 
 # Sales New-Hire Learning Handbook

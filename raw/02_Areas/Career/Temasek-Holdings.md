@@ -8,6 +8,10 @@ status: in-progress
 rating:
 completed: false
 due:
+type: note
+created: 2026-12-28
+updated: 2027-01-01
+source: ""
 ---
 **Temasek Holdings**是一家**新加坡政府全资拥有的全球投资公司**，成立于1974年6月25日，总部位于新加坡。以下核心信息：
 
@@ -57,5 +61,5 @@ text
 
 `Temasek（商业化投资公司） ├── 权益投资为主 ├── 积极股东（直接管理企业） └── S$484B GIC（传统主权基金） ├── 多元化资产配置 ├── 被动投资 └── US$744B`
 
-**定位**：Temasek不是传统被动主权基金，而是**主动价值投资者**，兼具商业运作与国家战略使命，"让每一代人都繁荣"。[[temasek.com](https://www.temasek.com.sg/en/about-us/temasek-at-a-glance)]​
+**定位**：Temasek不是传统被动主权基金，而是**主动价值投资者**，兼具商业运作与国家战略使命，"让每一代人都繁荣"。[temasek.com](https://www.temasek.com.sg/en/about-us/temasek-at-a-glance)
 

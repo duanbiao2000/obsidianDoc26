@@ -22,6 +22,9 @@ core_concepts:
   - 内部价值导向 (Intrinsic Value)
   - 认知与心理避难所 (Cognitive Sanctuary)
   - 非功利性活动 (Non-utilitarian Activities)
+type: project
+created: 2026-06-19
+updated: 2027-01-01
 ---
 Here's a C2-level response in a mini essay style:
 

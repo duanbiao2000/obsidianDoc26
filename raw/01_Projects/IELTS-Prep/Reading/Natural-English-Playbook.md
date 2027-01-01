@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-04-18
+type: project
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 **本质：ESL学习者缺的不是词汇量，是一套"听起来像真人说话"的操作标准。**

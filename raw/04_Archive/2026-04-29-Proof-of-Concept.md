@@ -9,6 +9,9 @@ rating:
 completed: false
 due:
 source:
+type: archive
+created: 2026-04-29
+updated: 2027-01-01
 ---
 # Proof of Concept（概念验证）：个人成长中最被低估的思维武器
 

@@ -11,6 +11,9 @@ due:
 source:
 related:
   - "[[raw/03_Resources/Tools/Bash-Is-All-You-Need]]"
+type: note
+created: 2026-12-30
+updated: 2027-01-01
 ---
 
 [GitHub - shareAI-lab/learn-claude-code: Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1 · GitHub](https://github.com/shareAI-lab/learn-claude-code)

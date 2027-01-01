@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-04-09
+type: project
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 Here's a C2-level response in a mini essay style:

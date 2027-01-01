@@ -4,6 +4,11 @@ tags:
   - Language/C2-Level
   - Cognition
 Created: 2026-04-09
+type: project
+status: active
+created: 2026-12-31
+updated: 2027-01-01
+source: ""
 ---
 
 # 🎓 What do you enjoy most about your studies?

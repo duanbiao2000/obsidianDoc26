@@ -20,6 +20,9 @@ core_concepts:
   - 元认知监控 (Metacognitive Monitoring)
   - 生成性思维 (Generative Thinking)
   - 认知冲突 (Cognitive Conflict)
+type: project
+created: 2026-06-19
+updated: 2027-01-01
 ---
 
 ![](https://www.youtube.com/watch?v=D6nvyilkTF0)

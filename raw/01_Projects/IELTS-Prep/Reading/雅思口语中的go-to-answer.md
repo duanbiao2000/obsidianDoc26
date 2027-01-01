@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-05-01
+type: project
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 在这个视频里，Jack 说的 “go to answer” 指的是：遇到某一类问题时，你**习惯性**、几乎“不假思索”就会用的那一套标准答案/标准思路。06:26  

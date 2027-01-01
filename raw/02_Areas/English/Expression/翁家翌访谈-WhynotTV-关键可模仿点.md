@@ -10,6 +10,9 @@ completed: false
 due:
 source: https://www.youtube.com/watch?v=I0DrcsDf3Os&t=91s
 excalidraw-plugin: parsed
+type: note
+created: 2026-12-30
+updated: 2027-01-01
 ---
 
 <https://www.youtube.com/watch?v=I0DrcsDf3Os&t=91s>
@@ -85,11 +88,11 @@ excalidraw-plugin: parsed
 
 1. **信息差是可以被个人系统性缩小的** ^9MY5KUlN
 
-- 在清华公开作业、整理资料、做 tuixue，这些都说明：即使还是学生，也可以通过开源把整一代人的“信息差痛苦”显著降低，而不必等“体制来改”。​ ^vqMF5Lak
+- 在清华公开作业、整理资料、做 tuixue，这些都说明：即使还是学生，也可以通过开源把整一代人的“信息差痛苦”显著降低，而不必等“体制来改”。 ^vqMF5Lak
 
 1. **不沉迷宏大叙事，专注当下可控的小步累积** ^tTXzn04R
 
-- 面对 AGI、宿命论、OpenAI 内部风波，他的态度是：宏大叙事你控制不了，唯一能做的是在自己半径内持续做正确的事，保持一致性，这比口头上的“改变世界”更重要。​ ^ZXeTt20j
+- 面对 AGI、宿命论、OpenAI 内部风波，他的态度是：宏大叙事你控制不了，唯一能做的是在自己半径内持续做正确的事，保持一致性，这比口头上的“改变世界”更重要。 ^ZXeTt20j
 
 1. 早期就有“投资未来”的自觉 ^iS9xEwji
 
@@ -215,14 +218,14 @@ excalidraw-plugin: parsed
    "updated": 1772734945383,
    "link": null,
    "locked": false,
-   "text": "- 在清华公开作业、整理资料、做 tuixue，这些都说明：即使还是学生，\n也可以通过开源把整一代人的“信息差痛苦”显著降低，而不必等“体制来改\n”。​",
-   "rawText": "- 在清华公开作业、整理资料、做 tuixue，这些都说明：即使还是学生，也可以通过开源把整一代人的“信息差痛苦”显著降低，而不必等“体制来改”。​",
+   "text": "- 在清华公开作业、整理资料、做 tuixue，这些都说明：即使还是学生，\n也可以通过开源把整一代人的“信息差痛苦”显著降低，而不必等“体制来改\n”。",
+   "rawText": "- 在清华公开作业、整理资料、做 tuixue，这些都说明：即使还是学生，也可以通过开源把整一代人的“信息差痛苦”显著降低，而不必等“体制来改”。",
    "fontSize": 20,
    "fontFamily": 5,
    "textAlign": "left",
    "verticalAlign": "top",
    "containerId": null,
-   "originalText": "- 在清华公开作业、整理资料、做 tuixue，这些都说明：即使还是学生，也可以通过开源把整一代人的“信息差痛苦”显著降低，而不必等“体制来改”。​",
+   "originalText": "- 在清华公开作业、整理资料、做 tuixue，这些都说明：即使还是学生，也可以通过开源把整一代人的“信息差痛苦”显著降低，而不必等“体制来改”。",
    "autoResize": false,
    "lineHeight": 1.25,
    "hasTextLink": false
@@ -297,14 +300,14 @@ excalidraw-plugin: parsed
    "updated": 1772734945383,
    "link": null,
    "locked": false,
-   "text": "- 面对 AGI、宿命论、OpenAI 内部风波，他的态度是：宏大叙事你控制\n不了，唯一能做的是在自己半径内持续做正确的事，保持一致性，这比口\n头上的“改变世界”更重要。​",
-   "rawText": "- 面对 AGI、宿命论、OpenAI 内部风波，他的态度是：宏大叙事你控制不了，唯一能做的是在自己半径内持续做正确的事，保持一致性，这比口头上的“改变世界”更重要。​",
+   "text": "- 面对 AGI、宿命论、OpenAI 内部风波，他的态度是：宏大叙事你控制\n不了，唯一能做的是在自己半径内持续做正确的事，保持一致性，这比口\n头上的“改变世界”更重要。",
+   "rawText": "- 面对 AGI、宿命论、OpenAI 内部风波，他的态度是：宏大叙事你控制不了，唯一能做的是在自己半径内持续做正确的事，保持一致性，这比口头上的“改变世界”更重要。",
    "fontSize": 20,
    "fontFamily": 5,
    "textAlign": "left",
    "verticalAlign": "top",
    "containerId": null,
-   "originalText": "- 面对 AGI、宿命论、OpenAI 内部风波，他的态度是：宏大叙事你控制不了，唯一能做的是在自己半径内持续做正确的事，保持一致性，这比口头上的“改变世界”更重要。​",
+   "originalText": "- 面对 AGI、宿命论、OpenAI 内部风波，他的态度是：宏大叙事你控制不了，唯一能做的是在自己半径内持续做正确的事，保持一致性，这比口头上的“改变世界”更重要。",
    "autoResize": false,
    "lineHeight": 1.25,
    "hasTextLink": false

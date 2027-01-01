@@ -1,3 +1,11 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-01
+tags: []
+source: ""
+---
 下面这份不是“多读书清单”，而是一套给刚从中国大学毕业、进入 MIT 读研的人用的**个人知识系统操作手册**。目标不是把资料收集得更多，而是在两年后能稳定做到三件事：快速进入陌生问题、形成可辩护的判断、把研究变成清楚的论文和表达。
 
 MIT 本身提供了可直接嵌入该系统的资源：图书馆支持数据管理计划、文件组织、备份、元数据、长期访问与数据共享；Zotero 可用于抓取文献、标注 PDF、导出笔记、在 Word 中插入引文；Writing and Communication Center 可支持学术写作、演讲、英语表达与从数据中推导新含义。 [libraries.mit](https://libraries.mit.edu/data-management/)

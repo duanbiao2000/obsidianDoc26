@@ -11,6 +11,9 @@ due:
 source:
 domain:
 core_concepts:
+type: journal
+created: 2026-06-06
+updated: 2027-01-01
 ---
 Why is this important?
 How can I use and apply this information?

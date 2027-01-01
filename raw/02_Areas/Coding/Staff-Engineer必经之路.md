@@ -1,6 +1,10 @@
 ---
 tags: [coding]
 created: 2026-05-28
+type: note
+status: active
+updated: 2027-01-01
+source: ""
 ---
 
 在今天这个阶段——尤其是：
