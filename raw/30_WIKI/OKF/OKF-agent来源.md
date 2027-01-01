@@ -3,7 +3,7 @@ tags: []
 created: 2026-06-18
 ---
 
-[[raw/03_Resources/Tools/Prompts技巧/OKF-agent提示词]]
+[[raw/20_Prompts/Prompts技巧/OKF-agent提示词]]
 
 ```cardlink
 url: https://arena.ai/agent/019ed923-a09e-749e-87ec-bf4a996ecbf1

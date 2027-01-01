@@ -2,27 +2,27 @@
 type: moc
 status: active
 created: 2026-06-26
-updated: 2026-12-31
+updated: 2027-01-01
 tags: [moc, tools]
 source:
 ---
 
 # MOC-Tools
 
-> 工具、工作流与提示词技巧索引（零插件纯 Markdown）。完整清单见 [[raw/03_Resources/Tools/_Index_of_Tools|_Index_of_Tools]]。
+> 工具与工作流索引（零插件纯 Markdown）。提示词技巧已于 2027-01-01 统一迁入 [[提示词中心]]（`raw/20_Prompts/Prompts技巧/`）。
 
 ## 提示词资源
 
 可复用提示词统一入口：[[提示词中心]]。
 
-- [[Prompts技巧/AI-Agent-Tips-Batch-02|AI Agent 每日技巧（第 2 批，20 条）]]
-- [[Prompts技巧/信息意群提示词设计|信息意群提示词设计]]
-- [[Prompts技巧/OKF-agent提示词|OKF Agent 提示词]]
-- [[Prompts技巧/雅思口语Part-2-动态串题系统提示词|雅思口语 Part 2 动态串题提示词]]
-- [[Prompts技巧/Agent Skills & Routing Registry|Agent Skills & Routing Registry]]
-- [[Prompts技巧/提示路径压缩|提示路径压缩]]
+- [[raw/20_Prompts/Prompts技巧/AI-Agent-Tips-Batch-02|AI Agent 每日技巧（第 2 批，20 条）]]
+- [[raw/20_Prompts/Prompts技巧/信息意群提示词设计|信息意群提示词设计]]
+- [[raw/20_Prompts/Prompts技巧/OKF-agent提示词|OKF Agent 提示词]]
+- [[raw/20_Prompts/Prompts技巧/雅思口语Part-2-动态串题系统提示词|雅思口语 Part 2 动态串题提示词]]
+- [[raw/20_Prompts/Prompts技巧/Agent Skills & Routing Registry|Agent Skills & Routing Registry]]
+- [[raw/20_Prompts/Prompts技巧/提示路径压缩|提示路径压缩]]
 
-项目专用提示词可以保留在对应项目目录，成熟且可复用的提示词归入 `raw/03_Resources/Tools/Prompts技巧/` 或统一中心 `raw/20_Prompts/`。
+项目专用提示词可以保留在对应项目目录，成熟且可复用的提示词统一归入 `raw/20_Prompts/Prompts技巧/` 或 `raw/20_Prompts/`。
 
 ## 开发与效率工具
 
