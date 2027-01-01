@@ -58,6 +58,7 @@ related:
 - [[page-type-decision.skill]]
 - [[multi-type-conversion.skill]]
 - [[wiki-conversion.skill]]
+- [[Agent技能与MCP清单-2027-01-01]]
 
 ### Wiki 管理与维护
 

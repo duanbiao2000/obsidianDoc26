@@ -45,6 +45,7 @@ source: ""
 - `raw/99_Meta/SCHEMA.md` — Main wiki maintainer instructions
 - `raw/99_Meta/guidelines/Karpathy-LLM-Wiki-Conversion-SOP.md` — High-level conversion SOP
 - `raw/99_Meta/guidelines/Series-Card-Series-Spec.md` — 90 概念系列卡规范
+- [[Agent技能与MCP清单-2027-01-01]] — 本地 agent 技能/MCP 盘点、去重与逐级披露优化清单
 
 ## 变更记录
 
