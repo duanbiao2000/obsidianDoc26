@@ -47,5 +47,5 @@ source:
 
 ## 关联入口
 
-- [[raw/01_Projects/道德经/MOC-道德经|MOC-道德经]]
+- [[raw/02_Areas/Philosophy/道德经/MOC-道德经|MOC-道德经]]
 - [[HOME]]

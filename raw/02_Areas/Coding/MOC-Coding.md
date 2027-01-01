@@ -60,5 +60,5 @@ source:
 ## 关联入口
 
 - [[raw/30_WIKI/QuickRef/Coding-命令速查|Coding 命令速查]]
-- [[raw/01_Projects/Software-Dev/MOC-Software-Dev|MOC-Software-Dev]]
+- [[raw/02_Areas/Coding/Software-Dev/MOC-Software-Dev|MOC-Software-Dev]]
 - [[HOME]]
