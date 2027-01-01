@@ -48,8 +48,8 @@ source: ""
 
 ## 变更记录
 
-- 2026-12-31：`conversion-agent.skill.md` 改为入口索引，去掉与三个模块重复的规则副本；修正本文两条失效路径；补充列出 3 个按需技能；删除 Kimi 平台专用且引用文件缺失的 `2026-08-07-Kimi Widget.md`（详见 `CHANGELOG.md`）。
+- 2026-12-31：`conversion-agent.skill.md` 改为入口索引，去掉与三个模块重复的规则副本；修正本文两条失效路径；补充列出 3 个按需技能；删除 Kimi 平台专用且引用文件缺失的 `2026-08-07-Kimi Widget.md`（详见 `skills-CHANGELOG.md`）。
 
 ---
 
-*Last updated: 2026-12-31*
+*Last updated: 2027-01-01*

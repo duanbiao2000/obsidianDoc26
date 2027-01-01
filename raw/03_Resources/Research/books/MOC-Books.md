@@ -2,7 +2,7 @@
 type: moc
 status: active
 created: 2026-06-26
-updated: 2026-12-30
+updated: 2027-01-01
 tags: [moc, books]
 source:
 ---
@@ -23,7 +23,7 @@ source:
 - [[raw/03_Resources/Research/books/The-Artists-way-the|The Artist's Way]]
 - [[raw/03_Resources/Research/books/For-Whom-the-Bell-Tolls|For Whom the Bell Tolls]]
 - [[raw/03_Resources/Research/books/Ikigai|Ikigai]]
-- [[raw/03_Resources/Research/books/Jane-Jacobs|Jane Jacobs（书籍笔记）]]
+- [[raw/03_Resources/Research/books/The-Death-and-Life-of-Great-American-Cities-Jane-Jacobs|Jane Jacobs：The Death and Life of Great American Cities（书籍笔记）]]
 - [[raw/03_Resources/Research/books/Mind-Expanding-Books|Mind-Expanding Books]]
 - [[raw/03_Resources/Research/books/2026-09-13-何谓史诗|何谓史诗]]
 - [[raw/03_Resources/Research/books/元小说|元小说]]

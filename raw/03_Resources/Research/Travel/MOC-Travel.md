@@ -2,7 +2,7 @@
 type: moc
 status: active
 created: 2026-06-26
-updated: 2026-12-30
+updated: 2027-01-01
 tags: [moc, travel]
 source:
 ---
@@ -14,7 +14,9 @@ source:
 ## 目的地与脚本
 
 - [[raw/03_Resources/Research/Travel/中国_丹东_鸭绿江畔的凝视|中国·丹东：鸭绿江畔的凝视]]
+- [[raw/03_Resources/Research/Travel/Dandong_Border_Exploration_Script|丹东鸭绿江英文口播脚本]]
 - [[raw/03_Resources/Research/Travel/格鲁吉亚_第比利斯_第1期|格鲁吉亚·第比利斯 第1期]]
+- [[raw/03_Resources/Research/Travel/Visiting-Iraq-in-2026|Visiting Iraq in 2026（巴格达视频转写）]]
 
 ## 拍摄与语言素材
 
