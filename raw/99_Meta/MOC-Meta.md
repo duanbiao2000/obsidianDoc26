@@ -2,7 +2,7 @@
 title: "MOC-Meta"
 type: overview
 created: 2026-07-01
-updated: 2026-12-28
+updated: 2027-01-01
 status: active
 tags: [moc, meta]
 confidence: high
@@ -44,6 +44,13 @@ related:
 
 - [[Knowledge-Explosion-Constraints]]
 - [[Knowledge-Explosion-Workflow]]
+
+### P2 架构优化指导规范（2027-01-01）
+
+- [[P2-01-重复文件名消歧与副本治理规范]]
+- [[P2-02-Stub-MOC与Dataview查询升级规范]]
+- [[P2-03-WIKI-Atomic-OKF知识边界与路由规范]]
+- [[P2-04-Projects边界分流与vault_audit增强规范]]
 
 ### Agent Skill
 
