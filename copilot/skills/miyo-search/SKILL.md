@@ -1,6 +1,6 @@
 ---
 name: miyo-search
-description: Semantic (meaning-based) search over the user's Obsidian vault via the local Miyo app. For any vault-search intent, use it when builtin grep search is too slow or doesn't surface enough relevant notes, or when the user explicitly asks for Miyo search. Needs the Miyo desktop app installed and running.
+description: "Semantic (meaning-based) search over the user's Obsidian vault via the local Miyo app. Use when grep is too slow or doesn't surface enough relevant notes, or when the user asks for Miyo search. Requires the Miyo desktop app running."
 metadata:
   copilot-enabled-agents: claude, codex, opencode
   copilot-builtin-version: "3"
