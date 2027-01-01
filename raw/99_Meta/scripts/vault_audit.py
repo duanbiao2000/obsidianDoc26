@@ -58,6 +58,23 @@ LINK_NOISE_PREFIXES = (
     ("raw", "99_Meta", "archive"),
     ("raw", "01_Projects", "Decision-Profile", "Templates"),
 )
+STRUCTURAL_DUP_STEMS = {"readme", "skill", "00-总索引-moc"}
+IELTS_MATERIALS_PREFIX = ("raw", "01_Projects", "IELTS-Prep", "IELTS-7.5", "materials")
+LEGACY_CLEANUP_PATHS = (
+    "raw/03_Resources/Tools/Prompts技巧",
+    "raw/99_Meta/quickref",
+    "raw/99_Meta/Specs",
+    "raw/02_Areas/transcript",
+    "raw/10_Templates/copilot",
+    "raw/99_Meta/pathtree.txt",
+)
+LEGACY_SCAN_EXCLUDE = (
+    ("raw", "04_Archive"),
+    ("raw", "99_Meta", "archive"),
+    ("raw", "99_Meta", "reports"),
+    ("raw", "05_Journals", "Daily"),
+)
+DATAVIEW_GUIDE_PREFIX = ("raw", "30_WIKI", "Dataview")
 NOTE_EXTS = {".md", ".canvas"}
 ATT_EXTS = {
     ".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".pdf", ".epub", ".zip",
@@ -392,7 +409,15 @@ class Vault:
         for n in self.content_notes:
             stems[n.stem.lower()].append(n)
         dup_names = {k: v for k, v in stems.items() if len(v) > 1}
-        return exact, dup_names
+        semantic_dup_names = {}
+        for k, group in dup_names.items():
+            if k in STRUCTURAL_DUP_STEMS:
+                continue
+            non_ielts = [p for p in group if p.relative_to(self.root).parts[:len(IELTS_MATERIALS_PREFIX)] != IELTS_MATERIALS_PREFIX]
+            if len(non_ielts) <= 1 and len(non_ielts) < len(group):
+                continue
+            semantic_dup_names[k] = group
+        return exact, dup_names, semantic_dup_names
 
     def topology(self, links):
         inbound, outgoing = links["inbound"], links["outgoing"]
@@ -423,15 +448,42 @@ class Vault:
 
     def stub_mocs(self):
         stubs = []
+        broad_dv = []
         for n in self.content_notes:
+            rel_parts = n.relative_to(self.root).parts
+            text = read_text(n)
+            has_from_empty = bool(re.search(r'FROM\s+["\']\s*["\']', text))
+            if has_from_empty:
+                qs = [ln.strip() for ln in text.splitlines() if "FROM" in ln][:2]
+                if rel_parts[:len(DATAVIEW_GUIDE_PREFIX)] != DATAVIEW_GUIDE_PREFIX and rel_parts[:2] != ("raw", "99_Meta") and rel_parts[:2] != ("raw", "04_Archive"):
+                    broad_dv.append((n, qs))
             if not re.search(r"(^|[_-])MOC([_-]|$)|MOC-", n.name):
                 continue
             if stat_path(n).st_size > 8192:
                 continue
-            text = read_text(n)
-            if re.search(r"FROM\s+[\"']\s*[\"']", text) or "FROM \"\"" in text:
+            if has_from_empty:
                 stubs.append((n, [ln.strip() for ln in text.splitlines() if "FROM" in ln][:2]))
-        return stubs
+        return stubs, broad_dv
+
+    def p2_hygiene(self):
+        legacy_hits = []
+        for n in self.content_notes:
+            rel_parts = n.relative_to(self.root).parts
+            if any(rel_parts[:len(pref)] == pref for pref in LEGACY_SCAN_EXCLUDE):
+                continue
+            if n.name.startswith("P2-04-"):
+                continue
+            text = read_text(n)
+            matched = [lp for lp in LEGACY_CLEANUP_PATHS if lp in text]
+            if matched:
+                legacy_hits.append((self.rel[n], matched))
+        books_dir = self.root / "raw" / "03_Resources" / "Research" / "books"
+        ebook_leaks = []
+        if books_dir.is_dir():
+            for p in books_dir.iterdir():
+                if p.is_file() and p.suffix.lower() in (".pdf", ".epub"):
+                    ebook_leaks.append(self.rel.get(p, str(p.relative_to(self.root))))
+        return legacy_hits, ebook_leaks
 
     def config_hygiene(self):
         issues = []
@@ -525,10 +577,11 @@ def main():
     v = Vault(root, include_code=args.no_code_strip,
               include_noise_links=args.include_noise_links)
     links = v.scan_links()
-    exact, dup_names = v.duplicates()
+    exact, dup_names, semantic_dup_names = v.duplicates()
     orphans, floating = v.topology(links)
     tiny, orphan_atts = v.tiny_and_orphan_attachments()
-    stubs = v.stub_mocs()
+    stubs, broad_dv = v.stub_mocs()
+    legacy_hits, ebook_leaks = v.p2_hygiene()
     issues, crlf, stale = v.config_hygiene()
     root_bad = v.root_page_health(links)
     with_fm, without_fm, fm_keys = v.frontmatter()
@@ -649,9 +702,21 @@ def main():
     A(f"- exact content duplicate groups: **{len(exact)}**")
     for h, group in list(exact.items())[:10]:
         A(f"  - x{len(group)}: " + " | ".join(self_rel(v.root, p) for p in group[:4]))
-    A(f"- duplicate note basenames: **{len(dup_names)}** (includes intentional templates/README/SKILL/index files)")
-    for k, group in sorted(dup_names.items(), key=lambda kv: -len(kv[1]))[:15]:
-        A(f"  - `{k}` (x{len(group)}): " + "; ".join(self_rel(v.root, p) for p in group[:4]))
+    A(f"- duplicate note basenames (semantic collisions): **{len(semantic_dup_names)}**  •  all basenames (incl. README/SKILL/templates): {len(dup_names)}")
+    for k, group in sorted(semantic_dup_names.items(), key=lambda kv: -len(kv[1]))[:15]:
+        A(f"  - ⚠️ `{k}` (x{len(group)}): " + "; ".join(self_rel(v.root, p) for p in group[:4]))
+    A("")
+    A("## P2 Hygiene Checks")
+    A("")
+    A(f"- legacy P0/P1 path references in active notes: **{len(legacy_hits)}**")
+    for rel, matched in legacy_hits[:10]:
+        A(f"  - ⚠️ `{rel}` → " + ", ".join(f"`{m}`" for m in matched))
+    A(f"- ebook leaks under `books/` (.pdf/.epub): **{len(ebook_leaks)}**")
+    for rel in ebook_leaks[:10]:
+        A(f"  - ⚠️ `{rel}`")
+    A(f"- non-guide `FROM \"\"` views (excluding `30_WIKI/Dataview/` docs & archives): **{len(broad_dv)}**")
+    for p, qs in broad_dv[:10]:
+        A(f"  - ⚠️ `{v.rel[p]}`: " + " ; ".join(f"`{q}`" for q in qs))
     A("")
     A("## Stub MOCs / broad Dataview queries")
     A("")

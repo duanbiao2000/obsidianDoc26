@@ -10,13 +10,13 @@ completed: false
 due:
 source:
 related:
-  - "[[raw/10_Templates/2026-03-12YouTube-动词短语提示词模板]]"
+  - "[[raw/20_Prompts/2026-03-12YouTube-动词短语提示词模板]]"
   - "[[Youtube提取提示词持续增强]]"
 type: note
 created: 2026-12-30
 updated: 2027-01-01
 ---
-![[raw/10_Templates/2026-03-12YouTube-动词短语提示词模板#1. 主题聚焦版]]
+![[raw/20_Prompts/2026-03-12YouTube-动词短语提示词模板#1. 主题聚焦版]]
 
 ```cardlink
 url: https://www.youtube.com/watch?v=I0lTTk01oyQ&t=1s
