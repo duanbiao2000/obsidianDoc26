@@ -52,6 +52,7 @@ Vault 根目录/
 - 检索顺序：先本地（Obsidian 工具/全文搜索），本地不足再用 Miyo 语义搜索；外部问题才走 web。
 - **最小元数据 schema**：新笔记或迁移笔记的 frontmatter 至少包含 `type`、`status`、`created`、`updated`、`tags`、`source`（不适用可留空；历史笔记逐步补齐，不批量改写）。属性类型见 `.obsidian/types.json`。
 - **30_WIKI 入链规则**：`raw/30_WIKI/` 新笔记必须从至少一个 MOC 入链（`MOC-Wiki`、`MOC-Concepts` 或领域 MOC）；批量生成的概念先做价值审计，低价值的合并或归档，不无限加量。
+- **笔记留存原则**：只存“检索不到的东西”：剔除随时可查的百科细节，只留能指路、能追问的提纲与洞见（具体裁剪细则见本地技能 `note-quality-loop` 红线 11）。
 
 ## 4. 文件操作守则（加固）
 
