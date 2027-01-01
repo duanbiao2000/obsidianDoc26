@@ -1,7 +1,7 @@
 ---
 tags: [moc, home, dashboard]
 created: 2026-06-26
-updated: 2026-12-31
+updated: 2027-01-01
 aliases: [主页, Dashboard, 指挥台]
 cssclasses: [dashboard]
 ---
@@ -18,9 +18,9 @@ cssclasses: [dashboard]
 | 项目 | 领域 | 资源 |
 |------|------|------|
 | [[raw/01_Projects/IELTS-Prep/MOC-IELTS\|🎯 IELTS]] | [[raw/02_Areas/Coding/MOC-Coding\|⚙️ Coding]] | [[raw/03_Resources/Research/People/MOC-People\|👤 People]] |
-| [[raw/01_Projects/Anki-Cards/IELTS-Super-Cards-The-Harvard-Edition\|🃏 Anki]] | [[raw/02_Areas/English/MOC-English\|🗣️ English]] | [[raw/03_Resources/Research/books/MOC-Books\|📖 Books]] |
-| [[raw/01_Projects/Software-Dev/MOC-Software-Dev\|💻 Dev]] | [[raw/02_Areas/Philosophy/MOC-Philosophy\|🧘 Philosophy]] | [[raw/03_Resources/Research/Travel/MOC-Travel\|✈️ Travel]] |
-| [[raw/01_Projects/道德经/MOC-道德经\|☯ 道德经]] | [[raw/02_Areas/PKM/MOC-PKM\|📝 PKM]] | [[raw/03_Resources/Tools/MOC-Tools\|🔧 Tools]] |
+| [[raw/01_Projects/IELTS-Prep/Anki-Cards/IELTS-Super-Cards-The-Harvard-Edition\|🃏 Anki]] | [[raw/02_Areas/English/MOC-English\|🗣️ English]] | [[raw/03_Resources/Research/books/MOC-Books\|📖 Books]] |
+| [[raw/02_Areas/Coding/Software-Dev/MOC-Software-Dev\|💻 Dev]] | [[raw/02_Areas/Philosophy/MOC-Philosophy\|🧘 Philosophy]] | [[raw/03_Resources/Research/Travel/MOC-Travel\|✈️ Travel]] |
+| [[raw/02_Areas/Philosophy/道德经/MOC-道德经\|☯ 道德经]] | [[raw/02_Areas/PKM/MOC-PKM\|📝 PKM]] | [[raw/03_Resources/Tools/MOC-Tools\|🔧 Tools]] |
 | | [[raw/02_Areas/Career/MOC-Career\|💼 Career]] | |
 
 ## ⚡ 速查卡
