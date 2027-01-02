@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-31
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 话题：移民程序与居留（Immigration Procedures & Residency）
 
 ## 话题定位

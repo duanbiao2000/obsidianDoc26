@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 校园生活与教师 · Part 2 话题卡素材
 
 > 核心素材：一位让你印象深刻、对你有影响的老师（人物类，可一材多用）。

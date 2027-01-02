@@ -8,6 +8,7 @@ tags: [quickref, english, speaking]
 confidence: high
 related:
   - "[[Chunk-Based-Speaking]]"
+source: ""
 ---
 
 # B2-High-Frequency-Chunks

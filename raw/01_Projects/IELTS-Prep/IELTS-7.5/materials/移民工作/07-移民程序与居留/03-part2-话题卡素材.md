@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-31
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 移民程序与居留 · Part 2 话题卡素材
 
 > 核心素材：一个具体"办理/注册/申请"过程（课程、许可、注册、搬家手续等），

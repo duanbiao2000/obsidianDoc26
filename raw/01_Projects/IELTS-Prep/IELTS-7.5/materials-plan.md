@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 雅思口语话题素材库 · 规划方案
 
 > 目标：为留学、移民工作两大类语境下的口语话题，设计统一结构的话题素材。

@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 艺术与创造力 · Part 2 话题卡素材
 
 > 核心素材：一件你喜欢的艺术作品（或一个你参与的创作活动），可套多个话题卡（一材多用）。

@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-29
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 服装与时尚 · Part 2 话题卡素材
 
 > 核心素材：一件常穿、合身而且有使用故事的夹克（可换成一双鞋或一件外套），可套多个话题卡（一材多用）。

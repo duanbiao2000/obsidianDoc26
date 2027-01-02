@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 住宿与家乡 · Part 2 话题卡素材
 
 > 核心素材：你的家乡（可一材多用，覆盖地点、经历、感受类话题卡）。

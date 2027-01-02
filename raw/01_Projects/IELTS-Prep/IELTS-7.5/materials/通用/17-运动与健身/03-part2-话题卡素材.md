@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2027-01-01
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 运动与健身 · Part 2 话题卡素材
 
 > 核心素材：一个具体活动/一个坚持锻炼的时期 + 你为什么做、怎么做、效果如何，

@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # GLOSSARY — 教与学的共享语言
 
 > 统一术语，避免"各说各话"。每节课使用这些词时，默认以本表为准。

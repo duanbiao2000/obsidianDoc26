@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-30
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 话题：新闻与信息媒体（News & Information Media）
 
 ## 话题定位

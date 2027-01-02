@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 健康与生活方式 · Part 3 论证语料
 
 > 框架：观点 → 解释 → 举例 → 让步。本话题多涉及健康生活方式、医疗、压力。

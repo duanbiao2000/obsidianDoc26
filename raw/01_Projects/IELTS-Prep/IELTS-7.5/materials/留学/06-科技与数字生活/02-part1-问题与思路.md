@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 科技与数字生活 · Part 1 问题与思路
 
 ## 1. Do you use the internet a lot?

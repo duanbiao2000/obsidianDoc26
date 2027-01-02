@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-31
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 天气与自然 · Part 2 话题卡素材
 
 > 核心素材：一次被天气"改变"的经历（雨/风/高温/寒冷）+ 一个具体地点或活动，

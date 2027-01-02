@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 经历与故事 · Part 3 论证语料
 
 > 通用骨架：观点 → 解释 → 举例 → 让步。本话题常考经历的价值、成长与失败的意义。

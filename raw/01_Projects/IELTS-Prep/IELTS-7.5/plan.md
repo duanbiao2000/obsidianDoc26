@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 雅思 7.5+ 听力/口语 8 周训练规划（基于 teach skill）
 
 > 依据：MISSION.md（1–2 个月、口语短板、每天 2h+）、RESOURCES.md、GLOSSARY.md。

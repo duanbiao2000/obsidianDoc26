@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-31
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 话题：天气与自然（Weather & Nature）
 
 ## 话题定位

@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 校园生活与教师 · Part 1 问题与思路
 
 ## 1. What do you like about your school/campus life?

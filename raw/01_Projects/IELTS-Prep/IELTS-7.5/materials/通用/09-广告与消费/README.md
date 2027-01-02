@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-29
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 话题：广告与消费（Advertising & Consumerism）
 
 ## 话题定位

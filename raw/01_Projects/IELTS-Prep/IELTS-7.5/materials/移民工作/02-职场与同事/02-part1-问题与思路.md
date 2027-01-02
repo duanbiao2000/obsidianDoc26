@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 职场与同事 · Part 1 问题与思路
 
 > 六题共用一套 "The main reason is that..." 会听起来像背模板。这一版让每题换一种展开方式：印象、亲历、折中、主轴、代价、对照。练的时候不求难词，求**具体**。

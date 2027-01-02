@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # MISSION — 雅思 7.5+ 听力与口语训练
 
 ## 为什么学（本教学工作区存在的唯一理由）

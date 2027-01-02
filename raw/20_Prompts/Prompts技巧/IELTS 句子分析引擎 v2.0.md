@@ -1,6 +1,10 @@
 ---
 tags: [ielts]
 created: 2026-06-02
+type: prompt
+status: active
+updated: 2027-01-02
+source: ""
 ---
 
 # IELTS 句子分析引擎 v2.0

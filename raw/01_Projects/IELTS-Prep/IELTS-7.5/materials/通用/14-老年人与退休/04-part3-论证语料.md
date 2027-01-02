@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-30
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 老年人与退休 · Part 3 论证语料
 
 > 框架：观点 → 解释 → 举例 → 让步。没观点时用折中表态或从个人经验切入。

@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 人物与关系 · Part 2 话题卡素材
 
 > 核心素材：一位你钦佩、对你影响深的人（人物类经典素材，最适合练一材多用）。

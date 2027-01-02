@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 地点与空间 · Part 2 话题卡素材
 
 > 核心素材 1：一个你喜欢的安静地点（可一材多用）。

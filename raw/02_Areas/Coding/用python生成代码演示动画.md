@@ -13,7 +13,7 @@ source: ""
 ## Manim（推荐首选：最专业、代码驱动）
 
 Manim 是 3Blue1Brown 风格的数学/代码动画库，用 Python 类定义场景和动画。manim+1  
-核心技术：Mobjects（数学对象，如文本、代码块、箭头）、Transform（变换动画，如代码行高亮、变量更新）、Scene（场景管理）。reddit+1  
+核心技术：Mobjects（数学对象，如文本、代码块、箭头）、Transform（变换动画，如代码行高亮、变量更新）、Scene（场景管理）。  
 渲染成 MP4/GIF：`manim -pql file.py SceneName`，支持 LaTeX 公式。[youtube](https://www.youtube.com/watch?v=Uy7ceou-iVs)  
 示例：动画展示排序算法中数组交换，用 `self.play(Transform(arr[i], arr[j]))`。[github](https://github.com/manimCommunity/manim)
 

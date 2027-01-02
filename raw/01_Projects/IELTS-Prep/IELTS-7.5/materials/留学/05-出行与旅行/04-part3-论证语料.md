@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 出行与旅行 · Part 3 论证语料
 
 > 框架：观点 → 解释 → 举例 → 让步。本话题多涉及旅行意义、交通发展、旅游业。

@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 动物与宠物 · Part 2 话题卡素材
 
 > 核心素材：一只你熟悉的宠物（或一个你观察过的动物），可套多个话题卡（一材多用）。

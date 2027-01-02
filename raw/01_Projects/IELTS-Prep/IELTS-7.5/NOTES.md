@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # NOTES — 教学便签（偏好、节奏、踩过的坑）
 
 ## 学习者画像

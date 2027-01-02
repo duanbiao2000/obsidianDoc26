@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2027-01-01
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 移民财务与税务 · Part 1 问题与思路
 
 > 每题按 A-R-E（回答 → 原因 → 例子/细节）展开 3–4 句。

@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 话题：节日与庆典（Festivals & Celebrations）
 
 ## 话题定位

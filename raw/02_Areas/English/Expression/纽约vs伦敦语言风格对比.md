@@ -222,7 +222,7 @@ source: ""
 
 **伦敦式：** 用语言**定义自己**——说话是为了让人知道你是谁
 
-下面这版对比是基于你刚看的：纽约的 Pentagram / Paula Scher、伦敦的 DixonBaxi 这类创意工作室的气质，做出来的一套「纽约式 vs 伦敦式」风格总结，兼顾中文理解 + 英文可背。整体是抽象总结，没有直接抄原文。youtube+2
+下面这版对比是基于你刚看的：纽约的 Pentagram / Paula Scher、伦敦的 DixonBaxi 这类创意工作室的气质，做出来的一套「纽约式 vs 伦敦式」风格总结，兼顾中文理解 + 英文可背。整体是抽象总结，没有直接抄原文。
 
 ---
 
@@ -230,14 +230,14 @@ source: ""
 
 **纽约式（New York style）**
 
-- 更「loud and proud」：敢说、敢做、信息密度高，画面和人都很“满”。youtube+1
+- 更「loud and proud」：敢说、敢做、信息密度高，画面和人都很“满”。
 - 节奏快、竞争强：强调效率、野心和“现在就要成果”。[youtube](https://www.youtube.com/watch?v=I9znlwQ7JTQ)
 - 情绪更外放：喜欢强对比、大号字体、鲜明态度，街头感重。
 
 适合的英文表达（可背）：
 
 - New York style is loud, dense and unapologetically bold.
-- It thrives on speed, competition and visible ambition.youtube+1
+- It thrives on speed, competition and visible ambition.
 
 **伦敦式（London style）**
 
@@ -259,15 +259,15 @@ source: ""
 1）高冲击视觉 / 城市级品牌
 
 - 戏剧院、博物馆、公共机构的大型视觉系统（如 Public Theater、城市导视等），需要在街头一眼抓住人。
-- 大型媒体、娱乐、体育品牌：追求强烈识别度、情绪张力和「一眼记住」。youtube+1
+- 大型媒体、娱乐、体育品牌：追求强烈识别度、情绪张力和「一眼记住」。
 
 2）节奏快、市场竞争激烈的项目
 
-- 科技公司、初创企业、潮流品牌、时尚活动：需要高频迭代、强营销感和“抢 attention”。youtube+1
+- 科技公司、初创企业、潮流品牌、时尚活动：需要高频迭代、强营销感和“抢 attention”。
 
 一句话总结（可背）：
 
-- New York studios often excel at high‑impact, urban‑scale branding where visibility, noise and cultural attitude matter more than quiet elegance.youtube+1
+- New York studios often excel at high‑impact, urban‑scale branding where visibility, noise and cultural attitude matter more than quiet elegance.
 
 ## 2. 伦敦式更擅长的
 
@@ -291,12 +291,12 @@ source: ""
 ## 纽约式适合的场景
 
 - 当品牌要大声宣布「我们来了」：新品发布、城市级文化活动、潮流品牌升级。
-- 当你需要把「城市噪音」转化成视觉：地铁、街头、剧场、音乐现场、城市展览。youtube+1
+- 当你需要把「城市噪音」转化成视觉：地铁、街头、剧场、音乐现场、城市展览。
 - 当项目需要情绪、态度、对抗感：社会议题、次文化、青年文化相关。
 
 可背句子：
 
-- If a project needs instant impact, strong emotion and a sense of urban chaos, a New York‑style approach is often more effective.youtube+1
+- If a project needs instant impact, strong emotion and a sense of urban chaos, a New York‑style approach is often more effective.
 
 ## 伦敦式适合的场景
 
@@ -320,7 +320,7 @@ New York style is loud, dense and highly expressive; it works best for projects 
 
 By contrast, London style feels calmer and more reflective, focusing on long‑term systems, subtle storytelling and cross‑cultural sensitivity.
 
-If a brand wants to grab attention quickly, a New York‑inspired approach may be more effective, whereas a London‑inspired solution is often better for building trust and consistency over time.youtube+2
+If a brand wants to grab attention quickly, a New York‑inspired approach may be more effective, whereas a London‑inspired solution is often better for building trust and consistency over time.
 
 **中文理解版（别写进考卷）**
 

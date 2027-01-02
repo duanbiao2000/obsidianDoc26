@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2027-01-01
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 交通与出行 · Part 2 话题卡素材
 
 > 核心素材：一次具体出行/旅程（时间、方式、原因、变化、感受），

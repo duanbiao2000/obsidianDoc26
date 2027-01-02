@@ -1,6 +1,10 @@
 ---
 tags: [prompt]
 created: 2026-06-05
+type: prompt
+status: active
+updated: 2027-01-02
+source: ""
 ---
 
 # 雅思口语Part 2 动态串题系统提示词

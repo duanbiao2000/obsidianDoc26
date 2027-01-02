@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 物品与活动 · Part 2 话题卡素材
 
 > 核心素材 1：一件有意义的物品（礼物类经典素材，可一材多用）。

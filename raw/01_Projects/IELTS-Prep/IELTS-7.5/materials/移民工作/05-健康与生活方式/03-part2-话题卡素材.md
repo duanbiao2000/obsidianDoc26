@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 健康与生活方式 · Part 2 话题卡素材
 
 > 核心素材：一个你养成的健康习惯（可一材多用）。

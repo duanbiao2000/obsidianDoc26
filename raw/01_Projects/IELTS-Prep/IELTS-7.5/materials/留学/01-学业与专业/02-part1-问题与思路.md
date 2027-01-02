@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 学业与专业 · Part 1 问题与思路
 
 > 每题按 A-R-E（回答 → 原因 → 例子/细节）展开 3–4 句。

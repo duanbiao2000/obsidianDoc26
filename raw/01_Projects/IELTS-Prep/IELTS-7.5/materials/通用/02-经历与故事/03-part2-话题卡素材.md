@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 经历与故事 · Part 2 话题卡素材
 
 > 核心素材 1：一次克服困难的经历（最通用，可套多张话题卡）。

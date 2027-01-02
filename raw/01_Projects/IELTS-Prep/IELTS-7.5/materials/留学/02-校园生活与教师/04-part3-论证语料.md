@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 校园生活与教师 · Part 3 论证语料
 
 > 框架：观点 → 解释 → 举例 → 让步。本话题多讨论"教育方式与师生关系"类抽象问题。

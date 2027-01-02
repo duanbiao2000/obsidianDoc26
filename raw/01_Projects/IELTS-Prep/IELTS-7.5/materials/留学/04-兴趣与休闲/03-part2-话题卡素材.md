@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 兴趣与休闲 · Part 2 话题卡素材
 
 > 核心素材：一个你坚持了很久的爱好（可一材多用）。

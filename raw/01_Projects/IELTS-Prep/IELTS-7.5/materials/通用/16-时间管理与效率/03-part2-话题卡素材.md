@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-31
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 时间管理与效率 · Part 2 话题卡素材
 
 > 核心素材：一个忙碌期（考试/工作/多项目）+ 你如何计划、优先级和调整，

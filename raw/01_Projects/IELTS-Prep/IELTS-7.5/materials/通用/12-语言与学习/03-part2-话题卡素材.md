@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-30
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 语言与学习 · Part 2 话题卡素材
 
 > 核心素材：一次具体的语言/技能学习经历（从不自信到能用/学会某件事），可套多张话题卡（一材多用）。

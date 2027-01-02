@@ -11,6 +11,9 @@ due:
 source:
 domain:
 core_concepts:
+type: prompt
+created: 2027-01-01
+updated: 2027-01-02
 ---
 
 

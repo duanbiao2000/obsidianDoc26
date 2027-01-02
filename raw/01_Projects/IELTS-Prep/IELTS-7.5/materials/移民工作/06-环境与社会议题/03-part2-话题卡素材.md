@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 环境与社会议题 · Part 2 话题卡素材
 
 > 核心素材：一次你参与的环保/公益活动（可一材多用）。

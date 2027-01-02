@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 出行与旅行 · Part 2 话题卡素材
 
 > 核心素材：一次难忘的旅行（可一材多用，覆盖经历、地点、感受类话题卡）。

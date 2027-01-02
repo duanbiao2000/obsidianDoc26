@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 学业与专业 · Part 2 话题卡素材
 
 > 核心素材：一个"让你有收获的课程/项目"，可套多个话题卡（一材多用）。

@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 节日与庆典 · Part 2 话题卡素材
 
 > 核心素材：一个你参加或庆祝的节日/庆典，可套多个话题卡（一材多用）。

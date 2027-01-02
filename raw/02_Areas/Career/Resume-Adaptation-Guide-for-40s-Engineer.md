@@ -9,6 +9,7 @@ confidence: high
 related:
   - "[[Resume-Version-Strategy]]"
   - "[[Building-Personal-Advantage-Inventory]]"
+source: ""
 ---
 
 # Resume-Adaptation-Guide-for-40s-Engineer

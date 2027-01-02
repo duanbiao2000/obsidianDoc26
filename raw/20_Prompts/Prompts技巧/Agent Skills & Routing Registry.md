@@ -19,6 +19,9 @@ core_concepts:
   - Dynamic Routing
   - Persona Pattern
   - Skill-based Execution
+type: prompt
+created: 2026-07-31
+updated: 2027-01-02
 ---
 
 # Grok 4.5 Agent Skills & Routing Registry

@@ -26,57 +26,57 @@ related:
 
 #### 知识管理类 (KM)
 
-\`\`\`dataview
+```dataview
 TABLE file.link as "提示词"
 FROM "raw/20_Prompts/Copilot"
 WHERE contains(file.name, "KM-")
 SORT file.name ASC
-\`\`\`
+```
 
 #### 思维框架类 (TH)
 
-\`\`\`dataview
+```dataview
 TABLE file.link as "提示词"
 FROM "raw/20_Prompts/Copilot"
 WHERE contains(file.name, "TH-")
 SORT file.name ASC
-\`\`\`
+```
 
 #### 角色扮演类 (RL)
 
-\`\`\`dataview
+```dataview
 TABLE file.link as "提示词"
 FROM "raw/20_Prompts/Copilot"
 WHERE contains(file.name, "RL-")
 SORT file.name ASC
-\`\`\`
+```
 
 #### 技术开发类 (TD)
 
-\`\`\`dataview
+```dataview
 TABLE file.link as "提示词"
 FROM "raw/20_Prompts/Copilot"
 WHERE contains(file.name, "TD-")
 SORT file.name ASC
-\`\`\`
+```
 
 #### 写作表达类 (WR)
 
-\`\`\`dataview
+```dataview
 TABLE file.link as "提示词"
 FROM "raw/20_Prompts/Copilot"
 WHERE contains(file.name, "WR-")
 SORT file.name ASC
-\`\`\`
+```
 
 #### 学习记忆类 (LR)
 
-\`\`\`dataview
+```dataview
 TABLE file.link as "提示词"
 FROM "raw/20_Prompts/Copilot"
 WHERE contains(file.name, "LR-")
 SORT file.name ASC
-\`\`\`
+```
 
 ---
 
@@ -84,14 +84,14 @@ SORT file.name ASC
 
 ### 分类统计
 
-\`\`\`dataview
+```dataview
 TABLE length(rows) as "数量"
 FROM "raw/20_Prompts/Copilot"
 WHERE regexmatch("^(META|MISC|KM|TH|RL|TD|WR|LR|DA)-", file.name)
 FLATTEN regexreplace(file.name, "^(META|MISC|KM|TH|RL|TD|WR|LR|DA)-.*$", "$1") AS category
 GROUP BY category
 SORT category ASC
-\`\`\`
+```
 
 ### 使用记录
 
@@ -99,7 +99,7 @@ SORT category ASC
 
 ### 最近更新的提示词
 
-\`\`\`dataview
+```dataview
 TABLE
   file.link as "提示词",
   update as "更新日期"
@@ -107,7 +107,7 @@ FROM "raw/20_Prompts/Copilot"
 WHERE update AND !contains(file.name, "MOC")
 SORT update DESC
 LIMIT 20
-\`\`\`
+```
 
 ---
 
@@ -115,30 +115,30 @@ LIMIT 20
 
 ### 搜索特定关键词
 
-\`\`\`dataview
+```dataview
 TABLE file.link as "提示词"
 FROM "raw/20_Prompts/Copilot"
 WHERE contains(file.name, "关键词")
 SORT file.name ASC
-\`\`\`
+```
 
 ### 组合分类查询 (多个分类)
 
-\`\`\`dataview
+```dataview
 TABLE file.link as "提示词"
 FROM "raw/20_Prompts/Copilot"
 WHERE contains(file.name, "KM-") OR contains(file.name, "TH-")
 SORT file.name ASC
-\`\`\`
+```
 
 ### 排除特定文件
 
-\`\`\`dataview
+```dataview
 TABLE file.link as "提示词"
 FROM "raw/20_Prompts/Copilot"
 WHERE !contains(file.name, "MOC") AND !contains(file.name, "索引") AND !contains(file.name, "Dataview")
 SORT file.name ASC
-\`\`\`
+```
 
 ---
 
@@ -146,21 +146,21 @@ SORT file.name ASC
 
 ### 简洁列表 - 所有知识管理类
 
-\`\`\`dataview
+```dataview
 LIST
 FROM "raw/20_Prompts/Copilot"
 WHERE contains(file.name, "KM-")
 SORT file.name ASC
-\`\`\`
+```
 
 ### 带分组的列表
 
-\`\`\`dataview
+```dataview
 LIST rows.file.link
 FROM "raw/20_Prompts/Copilot"
 WHERE !contains(file.name, "MOC") AND !contains(file.name, "索引")
 GROUP BY substring(file.name, 0, 2)
-\`\`\`
+```
 
 ---
 
@@ -168,12 +168,12 @@ GROUP BY substring(file.name, 0, 2)
 
 ### 查找待办事项 (如果有)
 
-\`\`\`dataview
+```dataview
 TASK
 FROM "raw/20_Prompts/Copilot"
 WHERE !completed
 GROUP BY file.link
-\`\`\`
+```
 
 ---
 
@@ -181,14 +181,14 @@ GROUP BY file.link
 
 ### 显示有相关链接的提示词
 
-\`\`\`dataview
+```dataview
 TABLE
   file.link as "提示词",
   related as "相关链接"
 FROM "raw/20_Prompts/Copilot"
 WHERE related AND !contains(file.name, "MOC")
 SORT file.name ASC
-\`\`\`
+```
 
 ---
 
@@ -196,27 +196,27 @@ SORT file.name ASC
 
 ### 查找所有角色类提示词
 
-\`\`\`dataview
+```dataview
 LIST
 FROM "raw/20_Prompts/Copilot"
 WHERE contains(file.name, "Role") OR contains(file.name, "RL-")
-\`\`\`
+```
 
 ### 查找所有写作类提示词
 
-\`\`\`dataview
+```dataview
 LIST
 FROM "raw/20_Prompts/Copilot"
 WHERE contains(file.name, "WR-") OR contains(file.name, "写作") OR contains(file.name, "writing")
-\`\`\`
+```
 
 ### 查找所有闪卡相关
 
-\`\`\`dataview
+```dataview
 LIST
 FROM "raw/20_Prompts/Copilot"
 WHERE contains(file.name, "Anki") OR contains(file.name, "闪卡") OR contains(file.name, "LR-")
-\`\`\`
+```
 
 ---
 

@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 人物与关系 · Part 1 问题与思路
 
 > 这一组最容易滑进套话：`unconditional support`、`quality over quantity`、`both are important`。下面的示范把每句话落到**看得见的细节**上——六题六种展开方式，不共用同一个 `The main reason is...`。

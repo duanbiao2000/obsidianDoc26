@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 健康与生活方式 · Part 1 问题与思路
 
 ## 1. Do you exercise regularly?

@@ -1,6 +1,10 @@
 ---
 tags: [prompt]
 created: 2026-06-18
+type: prompt
+status: active
+updated: 2027-01-02
+source: ""
 ---
 
 ```xml

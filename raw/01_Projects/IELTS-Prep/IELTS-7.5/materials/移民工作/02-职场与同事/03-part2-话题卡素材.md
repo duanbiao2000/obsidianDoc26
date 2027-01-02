@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 职场与同事 · Part 2 话题卡素材
 
 > 核心素材：一位与你合作默契的同事（人物类，可一材多用）。

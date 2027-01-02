@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 话题：校园生活与教师（Campus Life & Teachers）
 
 ## 话题定位

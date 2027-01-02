@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2027-01-01
+updated: 2027-01-02
+tags: [ielts]
+source: ""
+---
+
 # 移民财务与税务 · Part 2 话题卡素材
 
 > 核心素材：一个具体财务经历（目标/收入/支出/汇款/银行服务）+ 你怎么做、结果如何，
