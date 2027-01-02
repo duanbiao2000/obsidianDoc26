@@ -2,7 +2,7 @@
 type: changelog
 status: active
 created: 2026-08-27
-updated: 2027-01-01
+updated: 2027-01-02
 tags: [meta, agents]
 source: AGENTS.md
 ---
@@ -29,3 +29,4 @@ source: AGENTS.md
 - 2026-12-31：补齐工具目录清单——§6「工具目录不入库」增列 `.workbuddy/`、`.workbuddy-ai/`（均已在 `.gitignore` 忽略，`git ls-files .workbuddy` 为 0）。
 - 2026-12-31：提交规则统一为「自动提交并暴露结果」——§6 改为日常文档写完可直接 `git add` + `git commit`，回复给出实际命令、提交哈希、变更文件列表与 `git status`；提交后仍按 §6 同步执行 `git push origin main` 并报告；批量改名/移动/删除等高风险变更仍先审后交。
 - 2027-01-01：笔记留存原则——§3 新增“只存检索不到的东西（路标 > 百科）”原则，细则指向本地技能 `note-quality-loop` 红线 11。
+- 2027-01-02：额度消耗与创意触发提醒——§1 新增场景触发约定：用户缺乏创意或需快速消耗剩余 token 余额时，优先提醒查阅 E 盘 `05_总控台/待办与台账/2027-01-02_AI额度消耗_高智能选题池.md` 与 `2026-12-27_总控台_后续事项台账.md`。
