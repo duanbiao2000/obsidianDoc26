@@ -1,3 +1,14 @@
+---
+type: note
+status: active
+created: 2026-12-28
+updated: 2027-01-02
+tags:
+  - ielts
+  - resources
+source: ""
+---
+
 # RESOURCES — 高信任度资源库
 
 > teach skill 原则：每节课的结论必须能回溯到这里的一手资源，不凭记忆讲课。

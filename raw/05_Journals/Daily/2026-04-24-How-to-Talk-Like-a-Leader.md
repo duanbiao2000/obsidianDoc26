@@ -11,8 +11,12 @@ due:
 source:
 type: journal
 created: 2026-04-24
-updated: 2027-01-01
+updated: 2027-01-02
 ---
+
+# How to Talk Like a Leader：12 章速记
+
+> 来源：书名/作者原笔记未记（`source` 待补）；以下为章节要点摘录，非本人实践记录。
 
 ## **MAIN THESIS**
 
@@ -95,9 +99,6 @@ updated: 2027-01-01
 3. **Use intentional pauses** — pause = pressure = power
 4. **End sentences cleanly** — finish strong, then pause, don't trail off
 5. **Listen more than you speak** — the slower you speak, the more wisely you respond
-单词"trait"在此处为拼写错误，正确形式应为"trail"。
-该句中的固定搭配"trail off"意为声音逐渐减弱、变得模糊或断断续续直至停止。
-在语境中，它指说话时因缺乏自信或精力不足而导致语调下降、音量变小或语句未完就结束的现象。
 
 ---
 

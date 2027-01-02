@@ -103,7 +103,7 @@ copilot-command-last-used: 1769233973380
 
 ### 标准输出格式
 
-\`\`\`markdown
+```markdown
 
 # [DSE 5** 双语精进版]
 
@@ -168,7 +168,7 @@ copilot-command-last-used: 1769233973380
 - [ ] **逻辑连贯**: 过渡自然，段落衔接紧密
 - [ ] **精准凝练**: DSE 风格，简洁有力，不堆砌
 - [ ] **双语对照**: 中英文意涵一致，风格匹配
-\`\`\`
+```
 
 ---
 
@@ -225,7 +225,7 @@ copilot-command-last-used: 1769233973380
 
 **输出** (DSE Level 5-5** 双语版本):
 
-\`\`\`markdown
+```markdown
 
 ## Part 1: 双语深度阅读
 
@@ -267,8 +267,8 @@ The **pervasive influence** of social media on adolescents has **precipitated** 
 > *English:* **..., resulting in deteriorating grades.**
 > *Chinese:* **...，导致成绩下滑。**
 > *Analysis:* 逗号后的现在分词短语 "resulting in..." 用作结果状语，避免了使用 "and caused..." 的冗余，使句子更紧凑连贯。
-\`\`\`
+```
 
 ---
 
-> **准备好接收 {activeNote}，开启 DSE 5-5** 双语升维模式。**
+> **准备好接收 {activeNote}，开启 DSE Level 5–5** 双语升维模式。
