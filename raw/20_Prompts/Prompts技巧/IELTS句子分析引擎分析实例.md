@@ -1,3 +1,12 @@
+---
+type: note
+status: active
+created: 2027-01-01
+updated: 2027-01-02
+tags: [prompt]
+source: ""
+---
+
 以下选取演讲约 33:48–34:29 的核心段落：它集中体现了他的语言水平——能自然推进论证、解释抽象概念，并用具体例子支撑观点；但也保留现场演讲常见的重复、填充词和自我修正。 
 
 - **S1**: "So, we can step back a little bit and ask ourselves, well, how does anybody get good at something like **programming** or any sufficiently complex **activity** ↘?"
