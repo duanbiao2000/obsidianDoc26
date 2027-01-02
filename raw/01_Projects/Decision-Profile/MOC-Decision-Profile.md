@@ -2,7 +2,7 @@
 type: moc
 tags: [moc, decision, project]
 created: 2026-08-03
-updated: 2026-12-30
+updated: 2027-01-02
 status: active
 source: ""
 ---
@@ -33,6 +33,7 @@ SORT file.name DESC
 
 ## 🔗 关联
 
+- [[Personal-First-Principles-Axioms|个人第一性原理公理体系 v1.0]]：高于单张决策卡的 15 条底层不可约公理与言行张力基线
 - [[2026-07-11-自我服务]]：红蓝对抗 loop 规格与决策规则
 - [[高非对称性决策]]：非对称决策场景
 - [[知识管理系统]]：决策档案是知识系统的执行层数据

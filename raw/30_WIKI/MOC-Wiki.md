@@ -2,7 +2,7 @@
 title: "MOC-Wiki"
 type: overview
 created: 2026-07-01
-updated: 2026-12-30
+updated: 2027-01-02
 status: active
 tags: [moc, wiki]
 confidence: high
@@ -31,6 +31,7 @@ related:
 
 ### 认知与思维
 
+- [[methods/Personal-First-Principles-Axioms|个人第一性原理公理体系 v1.0]]
 - [[Meta-Cognition-Through-Dialogue]]
 - [[Question-as-Cognitive-Mirror]]
 - [[Seven-Questions-Self-Awareness-Framework]]

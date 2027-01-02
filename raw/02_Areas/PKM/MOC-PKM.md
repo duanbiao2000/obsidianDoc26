@@ -2,7 +2,7 @@
 title: "MOC-PKM"
 type: overview
 created: 2026-07-01
-updated: 2026-12-31
+updated: 2027-01-02
 status: active
 tags: [moc, pkm]
 confidence: medium
@@ -21,6 +21,7 @@ source: ""
 
 ### 已收录页面
 
+- [[Personal-First-Principles-Axioms|个人第一性原理公理体系 v1.0]] — 双源交叉归纳的 5 大域 15 条不可约底层公理、推论拓扑与四大言行张力诊断。
 - [[认知工作流外化与封装复盘]] — 认知工作流、信息组织与英语练习相关的短笔记索引。
 - [[认知熵增管理系统]] — 认知负荷与知识库维护的长期框架。
 - [[2026-12-31-认知投入占比校准法（cognitive_ratio）]] — 用只读脚本校准近 7 天 `OUTPUT / INPUT / BUILDING` 占比的方法论与基线快照。
